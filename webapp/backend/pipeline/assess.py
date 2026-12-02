@@ -52,7 +52,6 @@ from .retrieve import Embedder
 
 MAX_ITEMS = 20
 MAX_ATTEMPTS = 2
-DEFAULT_GOAL = "Assess supplier risk for these items."
 REQUIRED_COLUMNS = ("item", "supplier_id")
 
 Event = dict[str, Any]
@@ -195,7 +194,10 @@ async def assess(
     In parts mode the Cypher LLM is not called (R26): `cypher_llm` is unused and the
     run records no Cypher model. `embedder` replaces the OpenAI embedding model (tests)."""
     items = [{**it, "n": i} for i, it in enumerate(items[:MAX_ITEMS], start=1)]
-    goal = (goal or "").strip() or (None if mode == "describe" else DEFAULT_GOAL)
+    goal = (goal or "").strip() or None
+    if mode == "parts" and goal is None:
+        # R28: a parts list always comes with the buyer's question (no default goal since 2 Dec).
+        raise ValueError("A parts list needs the buyer's question (goal).")
     run: dict[str, Any] = {
         "run_id": new_run_id("assess"),
         "kind": "assess",

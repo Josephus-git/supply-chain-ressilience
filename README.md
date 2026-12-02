@@ -94,11 +94,11 @@ The evaluation scores the app's saved outputs; it does not re-run the app. The p
 
 | File | Purpose |
 |---|---|
-| `evaluation/ask_gold_set.csv` | 35 Ask questions with reference Cypher: 30 answerable, scored by execution accuracy (same rows as the reference query), and 5 unanswerable, where the system should decline |
-| `evaluation/assess_sample.csv` | Risk Assessment sample: 20 in-scope parts lists (catalogue and typed items, random and event dates) and 8 out-of-scope lists for refusal tests |
+| `evaluation/assess_sample.csv` | **The gold set** (Risk Assessment only). 32 in-scope queries: 12 with items (catalogue and typed items), each with the buyer's question about them, and 20 typed questions, each with a reference Cypher query and the suppliers it should find. Plus 13 out-of-scope queries for refusal tests (8 with items and a question, 5 typed). A parts list always comes with a question, in the gold set and in the app. Dates are random or chosen after known events |
+| `evaluation/ask_gold_set.csv` | The earlier Ask the Graph questions. Not run: the typed questions in the gold set were adapted from them (`origin` names the source) |
 | `evaluation/expected_products.csv` | Accepted products for each typed item, for scoring candidate retrieval |
 | `evaluation/embedding_calibration.csv` | Similarity scores used to set the minimum score for product matching |
-| `evaluation/check_gold_set.py` | Runs every reference query against the graph and reports failures |
+| `evaluation/check_gold_set.py` | Runs every typed question's reference query against the graph, checks its suppliers equal the expected ones, and reports failures |
 | `evaluation/calibrate_embedding_threshold.py` | Produces the calibration scores |
 | `evaluation/run_batch.py` | Runs a set of evaluation inputs through the app for one model arm and writes `runs/evaluation/` with a manifest |
 | `evaluation/make_labelling_sheets.py` | Builds one blind labelling round from the finished runs: rater sheets, one readable output per run, and the key that maps blind ids back to runs |
@@ -111,9 +111,9 @@ The evaluation scores the app's saved outputs; it does not re-run the app. The p
 .venv/bin/python -m evaluation.make_labelling_sheets --sets main --author AA --classmate BB   # after all main runs
 ```
 
-Arms: `M1` is OpenAI gpt-5.2, `M2` DeepSeek `deepseek-flash` with thinking mode off (needs `DEEPSEEK_API_KEY`), `M3` claude-sonnet-5-5 with thinking off and JSON-schema structured output (needs `ANTHROPIC_API_KEY`). Every arm uses the OpenAI embedding model for parts-list candidates, so every Risk Assessment run also needs `OPENAI_API_KEY`. Sets: `main`, `out_of_scope`, `stability`, `graph_off` (M1 only) and `ask_gold`. A run already in the manifest is never repeated; a run that failed because the service could not be used stops the batch and runs again next time. The runner refuses uncommitted changes unless `--allow-dirty`.
+Arms: `M1` is OpenAI gpt-5.2, `M2` DeepSeek `deepseek-flash` with thinking mode off (needs `DEEPSEEK_API_KEY`), `M3` claude-sonnet-5-5 with thinking off and JSON-schema structured output (needs `ANTHROPIC_API_KEY`). Every arm uses the OpenAI embedding model for parts-list candidates, so every run with items also needs `OPENAI_API_KEY`. Typed questions find candidates with the arm's own Cypher model, and each such run also stores the reference query's rows. Sets: `main`, `out_of_scope`, `stability` and `graph_off` (M1 only; 10 queries with items and 10 typed questions). A run already in the manifest is never repeated; a run that failed because the service could not be used stops the batch and runs again next time. The runner refuses uncommitted changes unless `--allow-dirty`.
 
-**Status (27 Nov 2026):** the evaluation design and inputs are fixed. Embedding-based candidate retrieval for Risk Assessment's parts list is built (top 3 products per typed item, minimum score 0.69). The batch runner and the labelling-sheet generator are built. Still to build: the notebook (`jupyter_notebooks/evaluation.ipynb`).
+**Status (2 Dec 2026):** one gold set, for Risk Assessment in both modes (items and typed questions). Ask the Graph is no longer evaluated on its own; its Cypher skill is scored as the Cypher stage of the typed questions. Embedding-based candidate retrieval for items is built (top 3 products per typed item, minimum score 0.69). The batch runner and the labelling-sheet generator are built. Still to build: the notebook (`jupyter_notebooks/evaluation.ipynb`).
 
 ## Tests
 

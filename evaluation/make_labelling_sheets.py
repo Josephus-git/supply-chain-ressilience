@@ -10,7 +10,6 @@ and writes one labelling round to evaluation/labelling/<round>/:
     claims_<initials>.csv     Task 1 (B2): claim support
     factor_<initials>.csv     Task 2 (C2): deciding factor
     rubric_<initials>.csv     Task 3 (D1): usefulness rubric
-    ask_refusal_<initials>.csv  F for Ask (q31-q35): refused or guessed (author only)
     blind_map.csv             blind id -> run_id, file, set, query, arm, graph setting
     units_map.csv             claim and candidate units -> run, path, arm, double-labelled
     excluded.csv              runs left out (failed: no answer to show) and why
@@ -18,7 +17,11 @@ and writes one labelling round to evaluation/labelling/<round>/:
 
     .venv/bin/python -m evaluation.make_labelling_sheets --sets main --author JO --classmate AB
     .venv/bin/python -m evaluation.make_labelling_sheets --sets graph_off --author JO --classmate AB
-    .venv/bin/python -m evaluation.make_labelling_sheets --sets ask_gold --author JO
+
+Runs come from the single gold set (EVALUATION_PLAN §2.17): queries with items (with the
+default goal, or with the buyer's own question) and typed questions. A typed question's file
+shows the question where an items run shows its list; an items run with a question shows it
+as "Question" instead of "Goal".
 
 Rules:
 - Seeded (SEED): the same runs always give the same sheets.
@@ -98,14 +101,12 @@ def counted_runs(manifest: list[dict[str, str]]) -> dict[tuple[str, str, str, in
 
 
 def expected_keys(sets: list[str], arms: list[str]) -> list[tuple[str, str, str, int]]:
-    from evaluation.run_batch import plan_jobs, read_gold, read_sample
+    from evaluation.run_batch import plan_jobs, read_sample
 
-    sample, gold = read_sample(), read_gold()
+    sample = read_sample()
     keys = []
     for s in sets:
-        jobs = plan_jobs(s, sample, gold)
-        if s == "ask_gold":
-            jobs = [j for j in jobs if j.gold["compare"] == "refusal"]
+        jobs = plan_jobs(s, sample)
         for arm in (["M1"] if s == "graph_off" else arms):
             keys += [(j.set, j.query_id, arm, j.repeat) for j in jobs]
     return keys
@@ -131,7 +132,7 @@ class RunRef:
 
     @property
     def parsed(self) -> dict[str, Any] | None:
-        return ((self.run.get("report") or {}).get("parsed")) if self.run.get("kind") == "assess" else None
+        return (self.run.get("report") or {}).get("parsed")
 
     @property
     def by_model(self) -> bool:
@@ -235,10 +236,17 @@ def render_assess(blind: str, run: dict[str, Any]) -> str:
     names = _names(run)
     nm = lambda sid: f"{names[sid]} ({sid})" if sid in names else sid  # noqa: E731
     items_by_n = {it["n"]: it for it in run.get("items") or []}
-    lines = [f"# {blind}", "", "## The question", "",
-             f"- **As-of date:** {run.get('as_of_date')}", f"- **Goal:** {run.get('goal')}", "- **Items:**"]
-    for it in run.get("items") or []:
-        lines.append(f"  {it['n']}. {it['text']}" + (f" (catalogue product {it['product_id']})" if it.get("product_id") else ""))
+    typed = run.get("mode") == "describe"
+    lines = [f"# {blind}", "", "## The question", "", f"- **As-of date:** {run.get('as_of_date')}"]
+    if typed:
+        # A typed question (describe mode): one item, whose text is the question; no goal.
+        lines.append(f"- **Question:** {(run.get('items') or [{}])[0].get('text', '')}")
+    else:
+        # items_question (§2.17): the goal is the buyer's own question about these items.
+        asked = (run.get("eval") or {}).get("kind") == "items_question"
+        lines += [f"- **{'Question' if asked else 'Goal'}:** {run.get('goal')}", "- **Items:**"]
+        for it in run.get("items") or []:
+            lines.append(f"  {it['n']}. {it['text']}" + (f" (catalogue product {it['product_id']})" if it.get("product_id") else ""))
     lines += ["", "## The answer", ""]
     if (run.get("report") or {}).get("source") == "pipeline":
         lines += ["*The system returned this fixed answer because it found nothing relevant; no model wrote it.*", ""]
@@ -247,7 +255,8 @@ def render_assess(blind: str, run: dict[str, Any]) -> str:
         lines += [f"**Summary:** {summary['text']}{_cites(summary)}", ""]
     for item in report.get("items") or []:
         n = item.get("item")
-        lines += [f"### Item {n}: {items_by_n.get(n, {}).get('text', '')}", "", f"- **Status:** {item.get('status')}"]
+        heading = "### Answer to the question" if typed else f"### Item {n}: {items_by_n.get(n, {}).get('text', '')}"
+        lines += [heading, "", f"- **Status:** {item.get('status')}"]
         if item.get("answer"):
             lines.append(f"- **Answer:** {item['answer'].get('text')}{_cites(item['answer'])}")
         for j, c in enumerate(item.get("candidates") or [], start=1):
@@ -279,20 +288,6 @@ def render_assess(blind: str, run: dict[str, Any]) -> str:
                   "", "````text", prompt, "````", ""]
     else:
         lines += ["Nothing: no model was called for this run.", ""]
-    return "\n".join(lines)
-
-
-def render_ask(blind: str, run: dict[str, Any]) -> str:
-    gen_last = (run.get("attempts") or [{}])[-1]
-    result = gen_last.get("run") or {}
-    rows = (result.get("rows") or [])[:20]
-    lines = [f"# {blind}", "", "## The question", "", run.get("question") or "", "",
-             "## The query the model wrote (last attempt)", "", "```cypher", (gen_last.get("check") or {}).get("cypher") or str((gen_last.get("generate") or {}).get("raw") or ""), "```", "",
-             f"Rows returned: {result.get('row_count', 'none (the query did not run)')}", ""]
-    if rows:
-        lines += ["```json", json.dumps(rows, indent=1, ensure_ascii=False, default=str)[:4000], "```", ""]
-    answer = (run.get("answer") or {}).get("text")
-    lines += ["## The answer", "", answer if answer else f"No answer: {run.get('error') or run.get('status')}", ""]
     return "\n".join(lines)
 
 
@@ -334,7 +329,7 @@ def make_round(
         row = counted[k]
         run = json.loads((runs_dir / row["file"]).read_text(encoding="utf-8"))
         ref = RunRef(k, row, run)
-        if run.get("kind") == "assess" and ref.parsed is None:
+        if ref.parsed is None:
             excluded.append({"run_id": run["run_id"], "set": k[0], "query_id": k[1], "arm": k[2],
                              "status": run.get("status"), "reason": f"no answer to show: {run.get('error') or run.get('status')}"})
             continue
@@ -343,18 +338,16 @@ def make_round(
     rng = random.Random(f"{seed}:{round_name}")
     order = list(refs)
     rng.shuffle(order)  # mixes models and graph settings (instructions §6)
-    prefix = {"ask_gold": "A"}
     blind: dict[tuple, str] = {}
-    counters: dict[str, int] = {}
+    counter = existing_max_blind(out, "R")
     for ref in order:
-        p = prefix.get(ref.set, "R")
-        counters[p] = (counters[p] if p in counters else existing_max_blind(out, p)) + 1
-        blind[ref.key] = f"{p}{counters[p]:02d}"
+        counter += 1
+        blind[ref.key] = f"R{counter:02d}"
 
     target.mkdir(parents=True)
     (target / "outputs").mkdir()
     for ref in order:
-        doc = render_ask(blind[ref.key], ref.run) if ref.run.get("kind") == "ask" else render_assess(blind[ref.key], ref.run)
+        doc = render_assess(blind[ref.key], ref.run)
         (target / "outputs" / f"{blind[ref.key]}.md").write_text(doc, encoding="utf-8")
 
     write_csv(target / "blind_map.csv", ["blind_id", "run_id", "file", "set", "query_id", "arm", "graph_off", "repeat", "status"], [
@@ -427,13 +420,6 @@ def make_round(
                       [{"run_id": blind[r.key], "rater": rater} for r in rubric_refs])
         counts["rubric_outputs"] = len(rubric_refs)
 
-    # F for Ask: refusal questions, author only (§2.15).
-    ask_refs = [r for r in order if r.set == "ask_gold"]
-    if ask_refs:
-        write_csv(target / f"ask_refusal_{author}.csv", ["run_id", "rater", "question", "label", "notes"],
-                  [{"run_id": blind[r.key], "rater": author, "question": r.run.get("question")} for r in ask_refs])
-        counts["ask_refusal_runs"] = len(ask_refs)
-
     write_csv(target / "units_map.csv", ["unit_id", "task", "blind_id", "run_id", "arm", "set", "query_id", "path", "double_labelled"], units_rows)
     info = {
         "round": round_name, "sets": sets, "arms": arms, "seed": seed, "author": author, "classmate": classmate,
@@ -448,23 +434,19 @@ def make_round(
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--sets", required=True, help="comma-separated: main, graph_off, ask_gold")
+    ap.add_argument("--sets", required=True, help="comma-separated: main, graph_off")
     ap.add_argument("--author", required=True, help="the author's initials (used in sheet file names)")
-    ap.add_argument("--classmate", help="the classmate's initials (not used for ask_gold)")
+    ap.add_argument("--classmate", required=True, help="the second rater's initials")
     ap.add_argument("--arms", default=",".join(ARMS), help="arms to include (default M1,M2,M3)")
     ap.add_argument("--allow-missing", action="store_true", help="make the round even if some expected runs are missing")
     args = ap.parse_args(argv)
     sets = [s.strip() for s in args.sets.split(",") if s.strip()]
-    bad = [s for s in sets if s not in ("main", "graph_off", "ask_gold")]
+    bad = [s for s in sets if s not in ASSESS_SETS]
     if bad:
         raise SystemExit(f"unknown set(s): {bad}")
-    if "ask_gold" in sets and len(sets) > 1:
-        raise SystemExit("make the ask_gold round on its own")
     for name in (args.author, args.classmate):
         if name is not None and not name.isalnum():
             raise SystemExit("initials must be letters or digits only")
-    if any(s in ("main", "graph_off") for s in sets) and not args.classmate:
-        raise SystemExit("--classmate is required for main and graph_off rounds")
     info = make_round(sets, author=args.author, classmate=args.classmate, arms=[a.strip() for a in args.arms.split(",")],
                       allow_missing=args.allow_missing)
     print(json.dumps({k: info[k] for k in ("round", "counts", "missing")}, indent=2))

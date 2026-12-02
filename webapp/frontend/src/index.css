@@ -124,6 +124,9 @@
   body {
     @apply bg-background text-foreground;
     }
+  select option, select optgroup {
+    @apply bg-popover text-popover-foreground;
+    }
   button:not(:disabled), [role="button"]:not(:disabled) {
     cursor: pointer;
     }

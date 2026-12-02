@@ -56,6 +56,9 @@ class AssessRequest(BaseModel):
             self.items = [i for i in self.items if i.text.strip()]
             if not self.items:
                 raise ValueError("Add at least one item to the parts list.")
+            # R28: a parts list always comes with the buyer's question; there is no default goal.
+            if len((self.goal or "").strip()) < 3:
+                raise ValueError("Say what you want to know about these items (at least 3 characters).")
         else:
             if not (self.description or "").strip() or len(self.description.strip()) < 3:
                 raise ValueError("Describe what you need in at least 3 characters.")

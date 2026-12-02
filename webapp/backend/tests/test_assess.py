@@ -326,6 +326,12 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(run["models"]["embedding"], "text-embedding-3-small")
         self.assertEqual(run["status"], "answered")
 
+    def test_parts_list_needs_a_question(self):
+        """R28: no default goal; a parts list without the buyer's question is refused."""
+        for goal in (None, "", "   "):
+            with self.assertRaises(ValueError):
+                self.run_assess(FakeStructuredLLM([]), FakeStructuredLLM([]), goal=goal)
+
     def test_retry_after_write_clause(self):
         """Describe mode keeps the Cypher LLM and its one retry."""
         c_llm = FakeStructuredLLM([candidate("MATCH (n) DETACH DELETE n RETURN 1 AS item"), candidate(AIRWRAP_QUERY)])
@@ -427,7 +433,7 @@ class ApiTests(unittest.TestCase):
     def test_sse_and_history(self):
         self.r_llm.responses = [report_from_prompt()]
         body = {
-            "mode": "parts", "items": [{"text": "Airwrap", "source": "typed"}], "goal": "",
+            "mode": "parts", "items": [{"text": "Airwrap", "source": "typed"}], "goal": "Which risks should I watch for this item?",
             "as_of_date": "2026-04-01", "date_mode": "random", "arm": "M2",
         }
         with self.http.stream("POST", "/api/assess", json=body) as r:
@@ -437,7 +443,7 @@ class ApiTests(unittest.TestCase):
         run = events[-1]["run"]
         self.assertEqual(run["date_mode"], "random")
         self.assertEqual(run["arm"], "M2")  # the chosen arm is recorded (fakes stand in for the model)
-        self.assertEqual(run["goal"], "Assess supplier risk for these items.")
+        self.assertEqual(run["goal"], "Which risks should I watch for this item?")
         runs = self.http.get("/api/runs").json()["runs"]
         self.assertEqual(runs[0]["run_id"], run["run_id"])
         self.assertEqual(runs[0]["tokens"], 120)  # one LLM call: the Cypher LLM is not used in parts mode
@@ -457,7 +463,10 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(health["openai"]["status"], "not_checked")
 
     def test_validation(self):
-        base = {"mode": "parts", "items": [{"text": "fan"}], "as_of_date": "2026-01-01"}
+        base = {"mode": "parts", "items": [{"text": "fan"}], "goal": "Best supplier per item", "as_of_date": "2026-01-01"}
+        # R28: a parts list needs the buyer's question.
+        self.assertEqual(self.http.post("/api/assess", json={**base, "goal": None}).status_code, 422)
+        self.assertEqual(self.http.post("/api/assess", json={**base, "goal": "  "}).status_code, 422)
         self.assertEqual(self.http.post("/api/assess", json={**base, "as_of_date": "2027-01-01"}).status_code, 422)
         self.assertEqual(self.http.post("/api/assess", json={**base, "items": []}).status_code, 422)
         self.assertEqual(self.http.post("/api/assess", json={**base, "arm": "M9"}).status_code, 422)
