@@ -28,7 +28,7 @@ ask_router = APIRouter(prefix="/api/ask", tags=["ask"])
 
 class AskRequest(BaseModel):
     question: str = Field(min_length=3, max_length=500)
-    arm: Literal["M1", "M2", "M3"] | None = None
+    arm: Literal["M1", "M3", "M4"] | None = None
 
 
 def _sse(event: dict[str, Any]) -> str:

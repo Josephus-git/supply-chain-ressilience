@@ -28,14 +28,12 @@ class Arm:
 
 ARMS: dict[str, Arm] = {
     "M1": Arm("M1", "openai", "gpt-5.2", "OPENAI_API_KEY", "OpenAI gpt-5.2", "Baseline: the model the app was built with."),
-    "M2": Arm("M2", "deepseek", "deepseek-flash", "DEEPSEEK_API_KEY", "DeepSeek V4.1 Flash",
-              "Open-weight model through DeepSeek's API; thinking off."),
     "M3": Arm("M3", "anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY", "Claude Sonnet 5.5",
               "Anthropic's API; thinking off; JSON-schema structured output."),
-    # Added 2 Dec after the M1-M3 runs (author): DeepSeek's larger tier, for a same-tier
-    # comparison. Supplementary arm; M2 stays the planned DeepSeek arm.
+    # Added 2 Dec after the M1-M3 runs (author): DeepSeek's larger tier. It replaced M2
+    # (deepseek-flash, archived in runs/evaluation/archive_m2_flash/) the same day.
     "M4": Arm("M4", "deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY", "DeepSeek V4 Pro",
-              "Supplementary arm; thinking off; one extra closing brace removed from the API's tool-call JSON."),
+              "Thinking off; one extra closing brace removed from the API's tool-call JSON."),
 }
 DEFAULT_ARM = "M1"
 

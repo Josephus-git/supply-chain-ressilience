@@ -65,7 +65,7 @@ interface RunRow {
   gold_rows?: number | null
 }
 
-const ARMS: ArmId[] = ['M1', 'M2', 'M3', 'M4']
+const ARMS: ArmId[] = ['M1', 'M3', 'M4']
 const SOURCE_LABEL: Record<Source, string> = { pilot: 'Pilot', evaluation: 'Evaluation' }
 
 const useHistory = () =>
@@ -295,8 +295,8 @@ export default function History() {
         <div className="space-y-1">
           <h2 className="flex items-center gap-2 text-xl font-semibold tracking-tight"><HistoryIcon className="size-5" /> Run History</h2>
           <p className="max-w-3xl text-sm text-muted-foreground">
-            Every saved run, compared by model. M1 is OpenAI gpt-5.2 (the baseline), M2 DeepSeek V4.1 Flash (open weights, through its
-            API) and M3 Claude Sonnet 5.5; all three run without thinking, with the same prompts, evidence and limits. For a parts list,
+            Every saved run, compared by model. M1 is OpenAI gpt-5.2 (the baseline), M3 Claude Sonnet 5.5 and M4 DeepSeek V4 Pro (open
+            weights, through its API); all three run without thinking, with the same prompts, evidence and limits. For a parts list,
             candidates come from the same product matching for every model, so differences here come from the model.
           </p>
         </div>

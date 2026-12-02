@@ -26,7 +26,7 @@ def assess(run_id, *, arm=None, model="gpt-5.2", status="answered", source="llm"
 class HistoryTests(unittest.TestCase):
     def test_models_never_include_keys(self):
         d = describe()
-        self.assertEqual([a["name"] for a in d["arms"]], ["M1", "M2", "M3", "M4"])
+        self.assertEqual([a["name"] for a in d["arms"]], ["M1", "M3", "M4"])
         self.assertTrue(all("key_env" not in a for a in d["arms"]))
 
     def test_arm_inferred_for_old_runs(self):

@@ -63,7 +63,7 @@ EVAL_DIR = Path(__file__).resolve().parent
 RUNS = RUNS_DIR / "evaluation"
 OUT = EVAL_DIR / "labelling"
 SEED = 20261127
-ARMS = ("M1", "M2", "M3")
+ARMS = ("M1", "M3", "M4")  # 2 Dec: M4 (V4 Pro) replaced M2 (Flash, archived)
 
 CLAIMS_PER_ARM = 40
 CANDIDATES_PER_ARM = 20
@@ -437,7 +437,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sets", required=True, help="comma-separated: main, graph_off")
     ap.add_argument("--author", required=True, help="the author's initials (used in sheet file names)")
     ap.add_argument("--classmate", required=True, help="the second rater's initials")
-    ap.add_argument("--arms", default=",".join(ARMS), help="arms to include (default M1,M2,M3)")
+    ap.add_argument("--arms", default=",".join(ARMS), help="arms to include (default M1,M3,M4)")
     ap.add_argument("--allow-missing", action="store_true", help="make the round even if some expected runs are missing")
     args = ap.parse_args(argv)
     sets = [s.strip() for s in args.sets.split(",") if s.strip()]

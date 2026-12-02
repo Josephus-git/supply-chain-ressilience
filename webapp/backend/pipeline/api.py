@@ -1,7 +1,7 @@
 """Risk Assessment endpoints.
 
     POST /api/assess          run one assessment; Server-Sent Events, one per step
-                              (optional `arm`: M1, M2 or M3, the model arm; see arms.py)
+                              (optional `arm`: M1, M3 or M4, the model arm; see arms.py)
     GET  /api/runs            stored assessment runs, newest first (summaries; ?mode=)
     GET  /api/runs/{run_id}   one stored run with its full trace (app runs, then batch runs)
 
@@ -46,7 +46,7 @@ class AssessRequest(BaseModel):
     as_of_date: date
     date_mode: Literal["chosen", "random"] = "chosen"
     rerun_of: str | None = None
-    arm: Literal["M1", "M2", "M3"] | None = None
+    arm: Literal["M1", "M3", "M4"] | None = None
 
     @model_validator(mode="after")
     def _check(self) -> "AssessRequest":
