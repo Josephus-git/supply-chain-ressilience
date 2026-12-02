@@ -85,6 +85,9 @@ def _raw_text(raw: Any) -> Any:
     calls = getattr(raw, "tool_calls", None)
     if calls:
         return [{"name": c.get("name"), "args": c.get("args")} for c in calls]
+    invalid = getattr(raw, "invalid_tool_calls", None)
+    if invalid:  # tool-call JSON LangChain could not parse: kept verbatim (M4 repair, failed runs)
+        return [{"name": c.get("name"), "args": c.get("args"), "error": c.get("error")} for c in invalid]
     return getattr(raw, "content", raw)
 
 
@@ -103,6 +106,7 @@ async def generate_candidates(
         "feedback": previous,
         "raw": _raw_text(out.get("raw")),
         "parsing_error": str(out["parsing_error"]) if out.get("parsing_error") else None,
+        "repaired": out.get("repaired"),
         "cypher": parsed.cypher if parsed else "",
         "suggested_countries": [s.model_dump() for s in parsed.suggested_countries] if parsed else [],
         "interpretation": parsed.interpretation if parsed else None,
@@ -374,6 +378,7 @@ async def assess(
                 "raw": _raw_text(out.get("raw")),
                 "parsed": parsed,
                 "parsing_error": str(out["parsing_error"]) if out.get("parsing_error") else None,
+                "repaired": out.get("repaired"),
                 "elapsed_ms": _ms(started),
             }
             if parsed is None:

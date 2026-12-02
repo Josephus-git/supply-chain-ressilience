@@ -25,6 +25,8 @@ Arms (§2.11; METHODOLOGY_NOTES M1-M3). The same model plays both LLM roles:
     M1  openai     gpt-5.2
     M2  deepseek   deepseek-flash (DeepSeek-V4.1-Flash), open weights, through DeepSeek's API; thinking mode off
     M3  anthropic  claude-sonnet-5-5, thinking off; structured output by JSON schema
+    M4  deepseek   deepseek-v4-pro, thinking off; supplementary arm added 2 Dec after the M1-M3 runs;
+                   one extra closing brace removed from the API's tool-call JSON (llm_factory.py)
 Parts-list candidates always use the OpenAI embedding model (R26), whatever the arm. Typed
 questions find candidates with the arm's own Cypher LLM (R3).
 
@@ -67,7 +69,7 @@ from webapp.backend.config import (
     CANDIDATE_MIN_SCORE, CANDIDATE_TOP_K, CYPHER_MAX_TOKENS, CYPHER_TIMEOUT_S, EMBEDDING_MODEL,
     LLM_MAX_RETRIES, REPO_ROOT, REPORT_MAX_TOKENS, REPORT_TIMEOUT_S, RUNS_DIR,
 )
-from webapp.backend.arms import Arm
+from webapp.backend.arms import ARMS, Arm
 from webapp.backend.arms import arm_for as _arm_for
 from webapp.backend.llm_factory import model_kwargs, structured_method
 from webapp.backend.runs_store import now_iso, save_run
@@ -427,7 +429,7 @@ async def run_batch(
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--arm", required=True, choices=["M1", "M2", "M3"])
+    ap.add_argument("--arm", required=True, choices=list(ARMS))
     ap.add_argument("--set", required=True, choices=SETS, dest="set_name")
     ap.add_argument("--only", help="comma-separated query ids")
     ap.add_argument("--limit", type=int, help="run at most this many new runs")

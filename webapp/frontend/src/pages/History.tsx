@@ -65,7 +65,7 @@ interface RunRow {
   gold_rows?: number | null
 }
 
-const ARMS: ArmId[] = ['M1', 'M2', 'M3']
+const ARMS: ArmId[] = ['M1', 'M2', 'M3', 'M4']
 const SOURCE_LABEL: Record<Source, string> = { pilot: 'Pilot', evaluation: 'Evaluation' }
 
 const useHistory = () =>

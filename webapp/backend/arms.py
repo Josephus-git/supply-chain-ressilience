@@ -32,6 +32,10 @@ ARMS: dict[str, Arm] = {
               "Open-weight model through DeepSeek's API; thinking off."),
     "M3": Arm("M3", "anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY", "Claude Sonnet 5.5",
               "Anthropic's API; thinking off; JSON-schema structured output."),
+    # Added 2 Dec after the M1-M3 runs (author): DeepSeek's larger tier, for a same-tier
+    # comparison. Supplementary arm; M2 stays the planned DeepSeek arm.
+    "M4": Arm("M4", "deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY", "DeepSeek V4 Pro",
+              "Supplementary arm; thinking off; one extra closing brace removed from the API's tool-call JSON."),
 }
 DEFAULT_ARM = "M1"
 
