@@ -1,6 +1,6 @@
 """Run History and the model picker.
 
-    GET /api/models    the model arms (M1-M3) and whether each has a key; never the key
+    GET /api/models    the model arms (M1, M3, M4) and whether each has a key; never the key
     GET /api/history   every saved run, summarised by the automatic measures of the
                        evaluation plan, in two groups:
                          pilot       trial runs before the evaluation: runs made by hand

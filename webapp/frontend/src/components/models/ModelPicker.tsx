@@ -30,7 +30,7 @@ export function ModelPicker({ value, onChange, disabled, compact }: {
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
-          {(arms ?? (['M1', 'M2', 'M3'] as ArmId[]).map((name) => ({ name, label: ARM_FALLBACK_LABEL[name], note: '', available: true, model: '' }))).map((a) => (
+          {(arms ?? (['M1', 'M3', 'M4'] as ArmId[]).map((name) => ({ name, label: ARM_FALLBACK_LABEL[name], note: '', available: true, model: '' }))).map((a) => (
             <SelectItem key={a.name} value={a.name} disabled={!a.available}>
               <span className={cn('rounded border px-1 text-[10px] font-semibold', ARM_TONE[a.name])}>{a.name}</span>
               <span>{a.label}</span>

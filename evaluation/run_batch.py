@@ -3,7 +3,7 @@ pipelines and stores each run with an `eval` block (EVALUATION_PLAN §2.9, §2.1
 
     .venv/bin/python -m evaluation.run_batch --arm M1 --set main --dry-run
     .venv/bin/python -m evaluation.run_batch --arm M1 --set main --limit 5
-    .venv/bin/python -m evaluation.run_batch --arm M2 --set main --only d01,d02
+    .venv/bin/python -m evaluation.run_batch --arm M4 --set main --only d01,d02
 
 The input is the single gold set, evaluation/assess_sample.csv (EVALUATION_PLAN §2.17).
 Two kinds of query (R28: a parts list always comes with the buyer's question):
@@ -23,9 +23,9 @@ ids, run at run time through the same check as check_gold_set, and the expected 
 
 Arms (§2.11; METHODOLOGY_NOTES M1-M3). The same model plays both LLM roles:
     M1  openai     gpt-5.2
-    M2  deepseek   deepseek-flash (DeepSeek-V4.1-Flash), open weights, through DeepSeek's API; thinking mode off
     M3  anthropic  claude-sonnet-5-5, thinking off; structured output by JSON schema
-    M4  deepseek   deepseek-v4-pro, thinking off; supplementary arm added 2 Dec after the M1-M3 runs;
+    M4  deepseek   deepseek-v4-pro, thinking off; added 2 Dec after the first runs, replacing M2
+                   (deepseek-flash; its runs are archived in runs/evaluation/archive_m2_flash/);
                    one extra closing brace removed from the API's tool-call JSON (llm_factory.py)
 Parts-list candidates always use the OpenAI embedding model (R26), whatever the arm. Typed
 questions find candidates with the arm's own Cypher LLM (R3).
