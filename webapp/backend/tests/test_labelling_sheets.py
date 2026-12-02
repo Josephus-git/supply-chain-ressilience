@@ -17,7 +17,6 @@ from evaluation import make_labelling_sheets as mls
 from evaluation import run_batch as rb
 
 SAMPLE = rb.read_sample()
-GOLD = rb.read_gold()
 MANIFEST_COLS = rb.MANIFEST_COLUMNS
 
 
@@ -42,36 +41,28 @@ def assess_run(run_id, job, arm, *, status="answered", source="llm"):
     items = [{**it, "n": i} for i, it in enumerate(job.items, start=1)]
     parsed = None if status == "failed" else report(items)
     return {
-        "run_id": run_id, "kind": "assess", "mode": "parts", "items": items, "goal": job.goal,
+        "run_id": run_id, "kind": "assess", "mode": job.mode, "items": items, "goal": job.goal,
         "as_of_date": job.as_of_date, "status": status, "error": "ValueError: unreadable" if status == "failed" else None,
         "models": {"report": {"M1": "gpt-5.2", "M2": "deepseek-flash", "M3": "claude-sonnet-5-5"}[arm]},
         "report": None if status == "failed" else {"source": source, "prompt": "ITEMS ... SUPPLIERS ... (the model's input)", "parsed": parsed},
         "citations": {"checks": [{"path": "items.0.candidates.0.risks.0", "citation": "PORT-1", "status": "not_found", "note": None}]},
         "candidates": {"by_item": {"1": [{"supplier_id": "org:s0", "supplier_name": "Supplier Zero"}]}},
         "profiles": {"profiles": {}},
-        "eval": {"arm": arm},
+        "eval": {"arm": arm, "kind": job.kind},
     }
 
 
-def ask_run(run_id, gold):
-    return {"run_id": run_id, "kind": "ask", "question": gold["question"], "status": "no_rows",
-            "attempts": [{"generate": {"raw": "MATCH (n) RETURN n"}, "check": {"cypher": "MATCH (n) RETURN n"},
-                          "run": {"row_count": 0, "rows": []}}],
-            "answer": {"text": "The graph has no such data."}, "model": "gpt-5.2"}
-
-
 class Fixture:
-    """A runs/evaluation folder with every main, graph_off and ask refusal run."""
+    """A runs/evaluation folder with every main and graph_off run."""
 
     def __init__(self, root: Path, failed=(), pipeline=()):
         self.runs = root / "runs"
         self.out = root / "labelling"
         (self.runs / "assess").mkdir(parents=True)
-        (self.runs / "ask").mkdir()
         rows = []
         n = 0
         for set_name in ("main", "graph_off"):
-            for job in rb.plan_jobs(set_name, SAMPLE, GOLD):
+            for job in rb.plan_jobs(set_name, SAMPLE):
                 for arm in (["M1"] if set_name == "graph_off" else ["M1", "M2", "M3"]):
                     n += 1
                     rid = f"assess-20261201T000000Z-{n:06x}"
@@ -79,17 +70,8 @@ class Fixture:
                     run = assess_run(rid, job, arm, status="failed" if key in failed else "answered",
                                      source="pipeline" if key in pipeline else "llm")
                     (self.runs / "assess" / f"{rid}.json").write_text(json.dumps(run))
-                    rows.append({"run_id": rid, "file": f"assess/{rid}.json", "set": set_name, "query_id": job.query_id,
+                    rows.append({"run_id": rid, "file": f"assess/{rid}.json", "set": set_name, "query_id": job.query_id, "mode": job.mode, "kind": job.kind,
                                  "arm": arm, "graph_off": int(set_name == "graph_off"), "repeat": 0, "status": run["status"]})
-        for g in GOLD:
-            if g["compare"] != "refusal":
-                continue
-            for arm in ("M1", "M2", "M3"):
-                n += 1
-                rid = f"ask-20261201T000000Z-{n:06x}"
-                (self.runs / "ask" / f"{rid}.json").write_text(json.dumps(ask_run(rid, g)))
-                rows.append({"run_id": rid, "file": f"ask/{rid}.json", "set": "ask_gold", "query_id": g["id"], "arm": arm,
-                             "graph_off": 0, "repeat": 0, "status": "no_rows"})
         # An infrastructure failure that was later re-run must not count.
         rows.insert(0, {**rows[0], "run_id": "assess-x", "file": "assess/missing.json", "infra_error": "RateLimitError"})
         with (self.runs / "manifest.csv").open("w", newline="") as f:
@@ -118,7 +100,7 @@ class GeneratorTests(unittest.TestCase):
         fx = Fixture(self.root)
         info = fx.make(["main"])
         d = fx.out / "main"
-        self.assertEqual(info["counts"]["runs"], 60)
+        self.assertEqual(info["counts"]["runs"], 96)  # 32 in-scope queries x 3 arms (§2.17)
         au_c, cm_c = read(d / "claims_AU.csv"), read(d / "claims_CM.csv")
         au_f, cm_f = read(d / "factor_AU.csv"), read(d / "factor_CM.csv")
         self.assertEqual((len(au_c), len(cm_c), len(au_f), len(cm_f)), (120, 24, 60, 12))
@@ -130,9 +112,9 @@ class GeneratorTests(unittest.TestCase):
             self.assertEqual((len(arm_claims), sum(int(u["double_labelled"]) for u in arm_claims)), (40, 8))
             arm_f = [u for u in units if u["task"] == "factor" and u["arm"] == arm]
             self.assertEqual((len(arm_f), sum(int(u["double_labelled"]) for u in arm_f)), (20, 4))
-        self.assertEqual(len(read(d / "rubric_AU.csv")), 60)
-        self.assertEqual(len(read(d / "rubric_CM.csv")), 60)
-        self.assertEqual(len(list((d / "outputs").glob("R*.md"))), 60)
+        self.assertEqual(len(read(d / "rubric_AU.csv")), 96)
+        self.assertEqual(len(read(d / "rubric_CM.csv")), 96)
+        self.assertEqual(len(list((d / "outputs").glob("R*.md"))), 96)
 
     def test_same_runs_same_sheets(self):
         a, b = self.root / "a", self.root / "b"
@@ -172,16 +154,16 @@ class GeneratorTests(unittest.TestCase):
         self.assertTrue(all(r["citation_flags"] == "" for r in others))
 
     def test_failed_and_pipeline_runs(self):
-        failed = {("main", "s01", "M2")}
-        pipeline = {("main", "s02", "M1")}
+        failed = {("main", "s04", "M2")}
+        pipeline = {("main", "d01", "M1")}
         fx = Fixture(self.root, failed=failed, pipeline=pipeline)
         info = fx.make(["main"])
         d = fx.out / "main"
-        self.assertEqual(info["counts"]["runs"], 59)
+        self.assertEqual(info["counts"]["runs"], 95)
         ex = read(d / "excluded.csv")
-        self.assertEqual([(r["query_id"], r["arm"]) for r in ex], [("s01", "M2")])
+        self.assertEqual([(r["query_id"], r["arm"]) for r in ex], [("s04", "M2")])
         bm = {(r["query_id"], r["arm"]): r["blind_id"] for r in read(d / "blind_map.csv")}
-        pipe_blind = bm[("s02", "M1")]
+        pipe_blind = bm[("d01", "M1")]
         self.assertIn(pipe_blind, {r["run_id"] for r in read(d / "rubric_AU.csv")})  # scored on its merits
         self.assertNotIn(pipe_blind, {u["blind_id"] for u in read(d / "units_map.csv")})  # no model claims
         self.assertIn("no model wrote it", (d / "outputs" / f"{pipe_blind}.md").read_text())
@@ -189,26 +171,35 @@ class GeneratorTests(unittest.TestCase):
     def test_missing_runs_and_rounds(self):
         fx = Fixture(self.root)
         lines = (fx.runs / "manifest.csv").read_text().splitlines()
-        (fx.runs / "manifest.csv").write_text("\n".join(l for l in lines if ",main,s05,M3," not in l) + "\n")
+        (fx.runs / "manifest.csv").write_text("\n".join(l for l in lines if ",main,s06,parts,items_question,M3," not in l) + "\n")
         with self.assertRaises(SystemExit):
             fx.make(["main"])
         info = fx.make(["main"], allow_missing=True)
-        self.assertEqual(info["missing"], ["main/s05/M3/0"])
+        self.assertEqual(info["missing"], ["main/s06/M3/0"])
         with self.assertRaises(SystemExit):  # never overwritten
             fx.make(["main"], allow_missing=True)
         go = fx.make(["graph_off"])
         ids = sorted(int(r["blind_id"][1:]) for r in read(fx.out / "graph_off" / "blind_map.csv"))
-        self.assertEqual(ids, list(range(60, 80)))  # continues after R59 (59 runs in round 1)
+        self.assertEqual(ids, list(range(96, 116)))  # continues after R95 (95 runs in round 1)
         self.assertFalse((fx.out / "graph_off" / "claims_AU.csv").exists())
         self.assertEqual(go["counts"]["rubric_outputs"], 20)
 
-    def test_ask_refusal_round(self):
+    def test_typed_question_shows_the_question(self):
+        """A typed question (describe mode) shows the question, not an items list or goal."""
         fx = Fixture(self.root)
-        info = fx.make(["ask_gold"], classmate=None)
-        rows = read(fx.out / "ask_gold" / "ask_refusal_AU.csv")
-        self.assertEqual(len(rows), 15)  # q31-q35 x 3 arms
-        self.assertTrue(all(r["run_id"].startswith("A") for r in rows))
-        self.assertEqual(info["counts"]["ask_refusal_runs"], 15)
+        fx.make(["main"])
+        d = fx.out / "main"
+        bm = {(r["query_id"], r["arm"]): r["blind_id"] for r in read(d / "blind_map.csv")}
+        typed = (d / "outputs" / f"{bm[('d07', 'M1')]}.md").read_text()
+        self.assertIn("- **Question:** Is Ihastek Malaysia a safe supplier", typed)
+        self.assertIn("### Answer to the question", typed)
+        self.assertNotIn("**Items:**", typed)
+        self.assertNotIn("**Goal:**", typed)
+        asked = (d / "outputs" / f"{bm[('c01', 'M1')]}.md").read_text()
+        self.assertIn("- **Question:** With the new US tariffs on the Philippines and Malaysia", asked)
+        self.assertIn("**Items:**", asked)
+        self.assertIn("### Item 1: Airwrap hair styler", asked)
+        self.assertNotIn("**Goal:**", asked)
 
     def test_cli_checks(self):
         for argv in (["--sets", "main", "--author", "AU"], ["--sets", "main,ask_gold", "--author", "AU", "--classmate", "CM"],

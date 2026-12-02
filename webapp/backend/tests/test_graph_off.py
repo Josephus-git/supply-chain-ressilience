@@ -74,7 +74,7 @@ class GraphOffTests(unittest.TestCase):
                     mode="parts",
                     items=[{"text": "cordless vacuum battery", "source": "typed", "product_id": None},
                            {"text": "Airwrap hair styler", "source": "catalogue", "product_id": "hs:851632"}],
-                    goal=None,
+                    goal="Best supplier per item",
                     as_of=date(2026, 6, 30),
                     date_mode="chosen",
                     rerun_of=None,

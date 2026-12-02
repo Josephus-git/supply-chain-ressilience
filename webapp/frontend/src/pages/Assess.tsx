@@ -2,7 +2,7 @@
  * Risk Assessment: the main workflow.
  *
  * Input: a parts list (up to 20 items, typed or from the product catalogue)
- * with an optional goal, or a free-text description; plus a simulated
+ * with the buyer's question (required, R28), or a free-text description; plus a simulated
  * as-of date (chosen, or drawn at random from the study window).
  * Output, one click deeper each time: layer 1 summary -> layer 2 reasoning
  * per item -> layer 3 "How this answer was reached" (the live timeline).
@@ -120,7 +120,7 @@ export default function Assess() {
   useEffect(() => () => abort.current?.abort(), [])
 
   const ready =
-    inWindow(asOf) && (mode === 'parts' ? items.some((i) => i.text.trim()) : description.trim().length >= 3)
+    inWindow(asOf) && (mode === 'parts' ? items.some((i) => i.text.trim()) && goal.trim().length >= 3 : description.trim().length >= 3)
 
   const submit = useCallback(async () => {
     if (!ready || busy) return
@@ -135,7 +135,7 @@ export default function Assess() {
         {
           mode,
           items: mode === 'parts' ? items.filter((i) => i.text.trim()) : [],
-          goal: mode === 'parts' ? goal.trim() || null : null,
+          goal: mode === 'parts' ? goal.trim() : null,
           description: mode === 'describe' ? description.trim() : null,
           as_of_date: asOf,
           date_mode: dateMode,
@@ -227,10 +227,10 @@ export default function Assess() {
                       <ItemsEditor items={items} setItems={setItems} asOf={inWindow(asOf) ? asOf : null} disabled={busy} />
                     </div>
                     <div className="space-y-1.5">
-                      <label htmlFor="goal" className="text-xs font-medium text-muted-foreground">What do you want to know? (optional)</label>
+                      <label htmlFor="goal" className="text-xs font-medium text-muted-foreground">What do you want to know about these items?</label>
                       <Textarea
                         id="goal" value={goal} onChange={(e) => setGoal(e.target.value)} maxLength={500} disabled={busy}
-                        placeholder="Assess supplier risk for these items." className="min-h-14 resize-none text-sm"
+                        placeholder="e.g. Which risks should I watch for these items?" className="min-h-14 resize-none text-sm"
                       />
                       <Chips options={GOAL_EXAMPLES} onPick={setGoal} disabled={busy} />
                     </div>
