@@ -25,16 +25,25 @@ rejects a forced tool choice with a 400, so its structured output uses LangChain
 schema-enforced like M1's OpenAI default. `structured()` picks the method; every other
 provider keeps its LangChain default, unchanged.
 
+DeepSeek V4 Pro (M4, added 2 Dec after the M1-M3 runs; METHODOLOGY_NOTES M4): its API
+returns tool-call JSON with one extra closing brace at the end (27 Nov and 2 Dec trials,
+seen in the raw reply), so LangChain can never parse it. For that model only,
+`structured()` removes exactly one trailing "}" when that alone makes the JSON valid,
+validates the result against the same schema, and marks the output `repaired`; any
+other fault is left as a failure.
+
 Temperature is never set: each model runs at its provider default (Q7), and the
 evaluation records that.
 """
 
 from __future__ import annotations
 
+import json
 from typing import Any
 
 from langchain.chat_models import init_chat_model
 from langchain_core.language_models import BaseChatModel
+from langchain_core.runnables import RunnableLambda
 
 from .config import LLM_MAX_RETRIES, OLLAMA_NUM_CTX
 
@@ -61,12 +70,54 @@ def structured_method(llm: Any) -> str | None:
     return "json_schema" if type(llm).__name__ == "ChatAnthropic" else None
 
 
+# Models whose API adds one closing brace to the tool-call JSON (M4; see the docstring).
+TRAILING_BRACE_MODELS = frozenset({"deepseek-v4-pro"})
+TRAILING_BRACE_REPAIR = "removed one extra closing brace at the end of the tool-call JSON (DeepSeek V4 Pro API fault, M4)"
+
+
+def _model_name(llm: Any) -> str:
+    return str(getattr(llm, "model_name", None) or getattr(llm, "model", None) or "")
+
+
+def repair_trailing_brace(schema: type, out: dict[str, Any]) -> dict[str, Any]:
+    """If parsing failed only because the tool-call JSON ends with one extra '}', parse it
+    without that brace. Anything else, including a schema mismatch, stays a failure."""
+    if out.get("parsed") is not None:
+        return out
+    raw = out.get("raw")
+    for call in getattr(raw, "invalid_tool_calls", None) or []:
+        args = call.get("args")
+        if not isinstance(args, str):
+            continue
+        text = args.rstrip()
+        if not text.endswith("}"):
+            continue
+        try:
+            json.loads(text)
+            continue  # valid as it is: not this fault
+        except json.JSONDecodeError as e:
+            if not e.msg.startswith("Extra data"):
+                continue
+        try:
+            obj = json.loads(text[:-1])
+            parsed = schema.model_validate(obj)
+        except Exception:  # noqa: BLE001 - not repairable: leave the failure as it is
+            continue
+        return {**out, "parsed": parsed, "parsing_error": None, "repaired": TRAILING_BRACE_REPAIR}
+    return out
+
+
 def structured(llm: Any, schema: type) -> Any:
-    """`llm.with_structured_output(schema, include_raw=True)`, with the method Claude needs."""
+    """`llm.with_structured_output(schema, include_raw=True)`, with the method Claude needs
+    and, for M4 only, the trailing-brace repair."""
     method = structured_method(llm)
     if method is None:
-        return llm.with_structured_output(schema, include_raw=True)
-    return llm.with_structured_output(schema, include_raw=True, method=method)
+        chain = llm.with_structured_output(schema, include_raw=True)
+    else:
+        chain = llm.with_structured_output(schema, include_raw=True, method=method)
+    if _model_name(llm) in TRAILING_BRACE_MODELS:
+        chain = chain | RunnableLambda(lambda out: repair_trailing_brace(schema, out))
+    return chain
 
 
 def build_chat_model(model: str, provider: str, *, max_tokens: int, timeout: float, stream_usage: bool = False) -> BaseChatModel:

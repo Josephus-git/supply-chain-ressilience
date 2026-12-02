@@ -317,3 +317,41 @@ class EndToEndTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TrailingBraceRepairTests(unittest.TestCase):
+    """M4 (DeepSeek V4 Pro): only one extra closing brace is ever removed (llm_factory.py)."""
+
+    def _out(self, args: str):
+        from types import SimpleNamespace
+        raw = SimpleNamespace(invalid_tool_calls=[{"name": "T", "args": args, "error": "bad"}])
+        return {"raw": raw, "parsed": None, "parsing_error": None}
+
+    def test_repairs_one_extra_brace_and_marks_it(self):
+        from pydantic import BaseModel
+        from webapp.backend.llm_factory import repair_trailing_brace
+
+        class T(BaseModel):
+            a: int
+
+        out = repair_trailing_brace(T, self._out('{"a": 1}}'))
+        self.assertEqual(out["parsed"], T(a=1))
+        self.assertTrue(out["repaired"])
+
+    def test_leaves_other_faults_as_failures(self):
+        from pydantic import BaseModel
+        from webapp.backend.llm_factory import repair_trailing_brace
+
+        class T(BaseModel):
+            a: int
+
+        for bad in ('{"a": 1}}}', '{"a": 1', '{"b": 1}}', '{"a": 1} x'):
+            out = repair_trailing_brace(T, self._out(bad))
+            self.assertIsNone(out["parsed"], bad)
+            self.assertNotIn("repaired", out)
+
+    def test_only_m4_gets_the_repair(self):
+        from webapp.backend.arms import ARMS
+        from webapp.backend.llm_factory import TRAILING_BRACE_MODELS
+
+        self.assertEqual({a.name for a in ARMS.values() if a.model in TRAILING_BRACE_MODELS}, {"M4"})
