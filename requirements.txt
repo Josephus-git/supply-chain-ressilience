@@ -66,3 +66,12 @@ starlette                ==1.10.0
 uvicorn                  ==0.54.0
 sse-starlette            ==3.6.0
 searoute                 ==1.6.0
+
+# Notebooks (jupyter_notebooks/). pandas is held at 2.3.3: it reproduces data/processed byte for byte
+# (pandas 3 parses some source floats more precisely, e.g. 1918.6000000000001 instead of 1918.6).
+pandas                   ==2.3.3
+matplotlib               ==3.11.2
+plotly                   ==7.2.0
+ipykernel                ==7.4.0
+nbconvert                ==7.17.2
+nbformat                 ==5.11.1

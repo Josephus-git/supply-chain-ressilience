@@ -30,7 +30,7 @@ Risk evidence store (dated JSON) ──► risk evidence engine ──►  web a
 | Path | What it holds |
 |---|---|
 | `data/` | Raw ImportYeti responses, per-supplier CSVs, cleaned CSVs, and `processed/combined/combined.csv` (the graph's source) |
-| `jupyter_notebooks/` | Data preparation: `yeti_json_to_csv`, `yeti_response_data_analysis`, `yeti_csv_cleaning_for_knowledge_graph`, `processed_csv_combine` |
+| `jupyter_notebooks/` | `01_data_preparation` (raw ImportYeti JSON → cleaned CSVs → `combined.csv`), `02_data_exploration` (the supplier base described from `combined.csv`), `03_evaluation` (scores the saved evaluation runs). Run with the `.venv` kernel; they never run the app |
 | `neo4j_base/` | How the graph was built: Data Importer model, database dump, embeddings script. See [neo4j_base/README.md](neo4j_base/README.md) |
 | `supplier_risk_engine/` | Risk evidence engine, its evidence database (`risk_evidence/database/`), CLI, example payloads and tests. See [risk_evidence/README.md](supplier_risk_engine/risk_evidence/README.md) |
 | `webapp/backend/` | FastAPI app: graph, home, evidence and product APIs; `ask/` (Ask the Graph); `pipeline/` (Risk Assessment); `reference/` (map locations, product catalogue); tests |
