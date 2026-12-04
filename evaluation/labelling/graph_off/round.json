@@ -1,0 +1,28 @@
+{
+  "round": "graph_off",
+  "sets": [
+    "graph_off"
+  ],
+  "arms": [
+    "M1",
+    "M3",
+    "M4"
+  ],
+  "seed": 20261127,
+  "author": "JO",
+  "classmate": "GM",
+  "manifest_sha256": "de26937835520c1b899ae24e461971837d9150e12e6046e00b3bda0fa6ae056e",
+  "counts": {
+    "runs": 20,
+    "excluded": 0,
+    "missing": 0,
+    "rubric_outputs": 20
+  },
+  "missing": [],
+  "rules": {
+    "claims_per_arm": 40,
+    "candidates_per_arm": 20,
+    "double_share": 0.2,
+    "double_labelled_drawn": "per arm, from that arm's sampled units"
+  }
+}

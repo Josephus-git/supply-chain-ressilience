@@ -1,0 +1,38 @@
+{
+  "round": "main",
+  "sets": [
+    "main"
+  ],
+  "arms": [
+    "M1",
+    "M3",
+    "M4"
+  ],
+  "seed": 20261127,
+  "author": "JO",
+  "classmate": "GM",
+  "manifest_sha256": "de26937835520c1b899ae24e461971837d9150e12e6046e00b3bda0fa6ae056e",
+  "counts": {
+    "runs": 95,
+    "excluded": 1,
+    "missing": 0,
+    "claims_M1": "40 of 623",
+    "candidates_M1": "20 of 112",
+    "claims_M3": "40 of 528",
+    "candidates_M3": "20 of 78",
+    "claims_M4": "40 of 576",
+    "candidates_M4": "20 of 124",
+    "claims_sheet_JO": 120,
+    "factor_sheet_JO": 60,
+    "claims_sheet_GM": 24,
+    "factor_sheet_GM": 12,
+    "rubric_outputs": 95
+  },
+  "missing": [],
+  "rules": {
+    "claims_per_arm": 40,
+    "candidates_per_arm": 20,
+    "double_share": 0.2,
+    "double_labelled_drawn": "per arm, from that arm's sampled units"
+  }
+}

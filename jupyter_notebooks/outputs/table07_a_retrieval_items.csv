@@ -1,0 +1,9 @@
+Query,Item,Products kept (judgement),Best accepted product in the top 3,Precision,Recall
+s08,hair curling tool,none,hs:851632 at 0.683,,0.0
+s11,cleaner head for a vacuum,"hs:850811 (accepted), hs:960390 (accepted), hs:850870 (accepted)",hs:850811 at 0.742,1.0,1.0
+s12,hair dryer spare parts,"hs:850870 (accepted), hs:851690 (accepted), hs:841490 (accepted)",hs:850870 at 0.753,1.0,1.0
+s14,wiring harness,hs:854449 (accepted),hs:854449 at 0.761,1.0,0.5
+c02,upright vacuum,none,hs:853710 at 0.677,,0.0
+c04,hard floor mop,"hs:392490 (neutral), hs:960390 (neutral), hs:960329 (wrong)",none,0.0,0.0
+c06,lithium battery pack for vacuums,"hs:850760 (accepted), hs:850811 (neutral), hs:853710 (wrong)",hs:850760 at 0.787,0.5,1.0
+c06,mains lead,none,hs:842199 at 0.644,,0.0
