@@ -82,7 +82,7 @@ function spanLabel(s: TypeStats): string | null {
   if (!s.from) return null
   const a = monthLabel(s.from.slice(0, 7))
   const b = s.to ? monthLabel(s.to.slice(0, 7)) : a
-  return a === b ? a : `${a} – ${b}`
+  return a === b ? a : `${a} - ${b}`
 }
 
 function StatLine({ stats, className }: { stats: TypeStats; className?: string }) {
@@ -205,7 +205,7 @@ export default function Evidence() {
             <div>
               <span className="text-sm font-medium tabular-nums text-foreground">{data.count}</span> of {plural(data.total, 'record')}
             </div>
-            {studyWindow && <div>Study window {dateLabel(studyWindow.start)} – {dateLabel(studyWindow.end)}</div>}
+            {studyWindow && <div>Study window {dateLabel(studyWindow.start)} - {dateLabel(studyWindow.end)}</div>}
           </div>
         )}
       </header>

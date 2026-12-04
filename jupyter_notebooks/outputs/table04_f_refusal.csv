@@ -1,4 +1,4 @@
-Arm,Out-of-scope items,Refused,Forced by the pipeline (R7),By the model (R6),Answered,Failed
-M1,13,11/13 (85%; CI 58–96%),6,5,"2: o03, o10",0
-M3,13,9/13 (69%; CI 42–87%),5,4,"4: o03, o10, o11, o13",0
-M4,13,11/13 (85%; CI 58–96%),9,2,"2: o03, o12",0
+Model,Out-of-scope items,Refused,Forced by the pipeline (R7),By the model (R6),Answered,Failed
+M1,13,11/13 (85%; CI 58-96%),6,5,"2: o03, o10",0
+M3,13,9/13 (69%; CI 42-87%),5,4,"4: o03, o10, o11, o13",0
+M4,13,11/13 (85%; CI 58-96%),9,2,"2: o03, o12",0

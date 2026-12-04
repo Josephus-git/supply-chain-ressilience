@@ -32,7 +32,7 @@ export function DateLine({ dates, className }: { dates: EvidenceDates; className
   }
   const tip = dates.undated
     ? `No ${dates.start_field} recorded. The date filter uses the search window${
-        dates.filter_range ? ` (${dateLabel(dates.filter_range.start)} – ${dateLabel(dates.filter_range.end)})` : ''
+        dates.filter_range ? ` (${dateLabel(dates.filter_range.start)} - ${dateLabel(dates.filter_range.end)})` : ''
       }.`
     : dates.open_end
       ? `${dates.open_end}. Filtered as in effect to the end of the study window.`

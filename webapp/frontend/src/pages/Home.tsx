@@ -70,7 +70,7 @@ export default function Home() {
         <p className="mt-1 max-w-3xl text-sm text-muted-foreground">
           Ten supplier companies shipping to Dyson's US sites, from US import records (ImportYeti) loaded into a Neo4j
           knowledge graph.
-          {stats.data && <> Study window {dateLabel(stats.data.study_window.start)} – {dateLabel(stats.data.study_window.end)}.</>}
+          {stats.data && <> Study window {dateLabel(stats.data.study_window.start)} - {dateLabel(stats.data.study_window.end)}.</>}
         </p>
       </div>
 

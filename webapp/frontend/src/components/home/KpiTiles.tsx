@@ -28,7 +28,7 @@ export function KpiTiles({ stats }: { stats?: HomeStats }) {
   }
   const tiles = [
     { icon: Factory, label: 'Suppliers', value: fmt(stats.supplier_companies), sub: `companies (${fmt(stats.suppliers)} graph nodes)` },
-    { icon: Ship, label: 'Shipments', value: fmt(stats.shipments), sub: `${dateLabel(stats.first_arrival)} – ${dateLabel(stats.last_arrival)}` },
+    { icon: Ship, label: 'Shipments', value: fmt(stats.shipments), sub: `${dateLabel(stats.first_arrival)} - ${dateLabel(stats.last_arrival)}` },
     { icon: Package, label: 'Products', value: fmt(stats.products), sub: 'HS-6 product codes' },
     { icon: Anchor, label: 'Ports', value: fmt(stats.ports), sub: `${fmt(stats.exit_ports)} exit · ${fmt(stats.entry_ports)} entry` },
     { icon: Truck, label: 'Carriers', value: fmt(stats.carriers), sub: `${fmt(stats.vessels)} vessels` },
