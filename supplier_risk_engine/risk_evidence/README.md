@@ -150,8 +150,8 @@ than treating templates as evidence.
   against authoritative sources before using a restriction.
 - `scenario_recovery`, when non-null, is a low-confidence hypothetical
   handling-delay assumption with a scope, anchor, severity, minimum and maximum
-  elapsed days. The illustrative subjective buckets are minor 1–3, moderate
-  3–7 and severe 7–14 days; they are not calibrated or inferred recovery
+  elapsed days. The illustrative subjective buckets are minor 1-3, moderate
+  3-7 and severe 7-14 days; they are not calibrated or inferred recovery
   observations. Explicitly opt in and review the scope before using one.
   A null assumption means no estimate, not zero duration. Currency, price,
   report-only and unverified-claim records have no recovery estimates.

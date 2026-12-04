@@ -1,7 +1,7 @@
 Criterion,Pairs,Mean difference (on − off),Wilcoxon p,Graph higher / equal / lower
-Completeness,20,–,–,–
-Accuracy,20,–,–,–
-Relevance,20,–,–,–
-Actionability,20,–,–,–
-Clarity,20,–,–,–
-Insightfulness,20,–,–,–
+Completeness,20,-,-,-
+Accuracy,20,-,-,-
+Relevance,20,-,-,-
+Actionability,20,-,-,-
+Clarity,20,-,-,-
+Insightfulness,20,-,-,-

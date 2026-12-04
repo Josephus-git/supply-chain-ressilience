@@ -144,7 +144,7 @@ function DetailBody({ data, search }: { data: Detail; search: string }) {
             <>
               <dt className="text-muted-foreground">Date filter uses</dt>
               <dd>
-                {dateLabel(d.filter_range.start)} – {dateLabel(d.filter_range.end)}
+                {dateLabel(d.filter_range.start)} - {dateLabel(d.filter_range.end)}
                 <span className="ml-1 text-xs text-muted-foreground">
                   ({d.filter_range.basis === 'search_window' ? 'search window: undated record' : d.open_end ? 'open to study end' : 'stored dates'})
                 </span>

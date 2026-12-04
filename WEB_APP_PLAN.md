@@ -1,6 +1,6 @@
 # App plan: Dyson supply-chain risk decision-support web app
 
-**Status (2026-11-16):** phases 1–5 are built: backend, Home, Graph Explorer, Ask the
+**Status (2026-11-16):** phases 1-5 are built: backend, Home, Graph Explorer, Ask the
 Graph, the Evidence Library (shown as **Risk Library**; committed up to f2a0cfd) and
 Risk Assessment with its History tab (phase 5, built 2026-11-16, not yet committed).
 Tests: 78 backend, 157 engine, all passing; `tsc` clean, oxlint warnings only. Next:
@@ -153,7 +153,7 @@ runs/       one JSON file per assessment run (payload, retrieved context, Cypher
    - **Dates:** each risk type has its own date fields (`DATE_FAMILY` / `FAMILY_FIELDS` in
      `engine/dates.py`: event, observation point, observation window, effective interval).
      The card shows that family's start and end, plus `source.published_at`. The date
-     filter keeps a record whose start–end range overlaps the chosen range. A record with
+     filter keeps a record whose start-end range overlaps the chosen range. A record with
      no end date counts as a single day, except effective intervals, which stay open to
      the end of the study window (the same rule as the engine).
    - **Card:** id, risk type, scope, countries, dates, measure (name, value, unit),
@@ -288,7 +288,7 @@ a plain Python async generator in `ask/pipeline.py`, which yields one SSE event 
     the whole result to the Explorer.
 - **Stored:** each question, its Cypher attempts, rows and answer go to `runs/ask/`
   (`runs/` is git-ignored; the user curates what to keep), to be
-  used in the evaluation (for example, scoring against hand-written Cypher for 20–30
+  used in the evaluation (for example, scoring against hand-written Cypher for 20-30
   questions).
 - **Known data quirk (left as is, by user decision 2026-11-16):** Hi-P's single plant
   (Bldg X2, Lot 11A, First Philippine Industrial Park, Tanauan, PH) has two

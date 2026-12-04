@@ -14,7 +14,7 @@ src/
   components/home/           KpiTiles, WorldMap, TopSuppliersChart, SupplierCard
   components/graph/          GraphCanvas (Cytoscape), Inspector, useGraphState, KindBadge
   components/ui/             shadcn components (add more with `npx shadcn@latest add …`)
-  pages/                     Home, Explorer, Placeholder (phases 3–5)
+  pages/                     Home, Explorer, Placeholder (phases 3-5)
 ```
 
 Colours come from `lib/palette.ts`: the validated categorical palette, stepped
