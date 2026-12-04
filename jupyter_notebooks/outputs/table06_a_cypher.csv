@@ -1,0 +1,4 @@
+Arm,Questions,"Exact, first attempt","Exact, after the retry","Precision, mean","Recall, mean"
+M1,20,9/20 (45%; CI 26–66%),10/20 (50%; CI 30–70%),0.78 (n = 19),0.90
+M3,20,14/20 (70%; CI 48–85%),14/20 (70%; CI 48–85%),0.85 (n = 20),1.00
+M4,20,9/20 (45%; CI 26–66%),12/20 (60%; CI 39–78%),0.84 (n = 18),0.88
