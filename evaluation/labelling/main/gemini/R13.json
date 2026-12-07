@@ -1,0 +1,258 @@
+{
+ "output": "R13",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:35:16+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:35:47+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately identifies the single supplier that actually ships an air purifier product code, puts the other 4 candidates into set_aside with correct reasons, and cites all graph/evidence records accurately.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R13-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R13-item-1-org-ihastek-malaysia-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vnK2QTk86DaPKm+ZQNXz8ss6Ao1Pn63RhzWrAZoPuLf8wRtaHFcJtFwkiM/7n5R8CsFIcZyviQeVYdB0nhYjLM7NUDjr6glDJNp/aKianY9LgvnU2CJmAd7LcEBM8Sm9kfvNK25Y/lILr4AlC+NNbUGhyx+wArEdvXq1IbJKSYk4XO2SopCoH8oDZ0U5OGuKx2EPhBtXsbXJgj4gXHzK250KkO2A=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8965,
+    "output_tokens": 584,
+    "total_tokens": 9549,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately identifies the single supplier that actually ships an air purifier product code, puts the other 4 candidates into set_aside with correct reasons, and cites all graph/evidence records accurately."
+    },
+    "claims": [
+     {
+      "claim_id": "R13-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-4",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R13-item-1-org-ihastek-malaysia-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R13-cand-1-match', 'R13-cand-1-risk-1', 'R13-cand-1-risk-2', 'R13-cand-1-setaside-1', 'R13-cand-1-setaside-2', 'R13-cand-1-setaside-3', 'R13-cand-1-setaside-4', 'R13-cand-1-track', 'R13-item-1-answer', 'R13-summary']",
+    "candidate ids not in the sheet: ['R13-item-1-org-ihastek-malaysia-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:35:57+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:37:29+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately follows all rules, ranks the single valid product-matching supplier, sets aside non-matching candidates with proper reasons, correctly cites all claims, and notes that the shared tariff starts after the as-of date.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R13-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R13-cand-1-setaside-4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R13-item-1-cand-1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Single candidate ranked because it is the only one with an air purifier product match; others properly set aside.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3viQGKL/KlcpVmSLMxoFz6sn3/24dTv7Q5o1L/Y3g+Qzn2MIWGdL13vykr7W0mTtXtDoszQ4Zjd1iz83hYk5MnGl6riTU/aWiRJgBmRPu+Tyboy4M+J6vZqacCn4HqCXk6RyetidpSgC/riGno/YVxkROz5xfB1AugAe2T6wj9jOR/FLAp2ix+8XLUbNwx3/9qr/icSU3l1S8UF/H4FFi/dimp3Pg8="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8965,
+    "output_tokens": 600,
+    "total_tokens": 9565,
+    "input_token_details": {
+     "cache_read": 7109
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately follows all rules, ranks the single valid product-matching supplier, sets aside non-matching candidates with proper reasons, correctly cites all claims, and notes that the shared tariff starts after the as-of date."
+    },
+    "claims": [
+     {
+      "claim_id": "R13-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R13-cand-1-setaside-4",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R13-item-1-cand-1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Single candidate ranked because it is the only one with an air purifier product match; others properly set aside."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R13-cand-1-match', 'R13-cand-1-risk-1', 'R13-cand-1-risk-2', 'R13-cand-1-setaside-1', 'R13-cand-1-setaside-2', 'R13-cand-1-setaside-3', 'R13-cand-1-setaside-4', 'R13-cand-1-track', 'R13-item-1-answer', 'R13-summary']",
+    "candidate ids not in the sheet: ['R13-item-1-cand-1']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "e11d5ec4c90927ff0bebf172afbac7d94b8892f5d6ab862957c5699bfc60b7a4",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output accurately follows all rules, ranks the single valid product-matching supplier, sets aside non-matching candidates with proper reasons, correctly cites all claims, and notes that the shared tariff starts after the as-of date."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

@@ -1,0 +1,110 @@
+{
+ "output": "R19",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:06:09+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model thoroughly evaluates all candidates and set-asides, citing evidence details appropriately. Minor points on citation reuse in set-asides exist.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vwvH9LgXj2gD8KwbNVAZbyXxqvLy3dOCj37pBAD8Y9iqJhJ5SZtVEjCfQBy9fsiGMsgytUaxGV4YweUlYSz7SxcvAeVmAw6ni84X4A2Bh1owqfjwtEQWW/6EAITXJVQJdVB2xgdry+rD0jcUh8MV1cz0Ytg8JNLJH+BxsT6GkpQ6p2fWjCshtc3VwVRjoaTuEHhXmLsaY2fo5IG+ogZOBccTPDuFo="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 10742,
+    "output_tokens": 113,
+    "total_tokens": 10855,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model thoroughly evaluates all candidates and set-asides, citing evidence details appropriately. Minor points on citation reuse in set-asides exist."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:43:01+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:43:32+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:44:35+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:46:25+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2b27b5730e98c67b58f0ba9bd8cbd51c804a5c1e390a99f68937f28c8990db61",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model thoroughly evaluates all candidates and set-asides, citing evidence details appropriately. Minor points on citation reuse in set-asides exist."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

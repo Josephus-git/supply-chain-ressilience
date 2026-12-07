@@ -1,0 +1,692 @@
+{
+ "output": "R21",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:06:30+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good concise analysis answering the query directly with proper citations and clear ranking structure.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R21-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c1-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c2-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c3-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c4-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c4-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-c4-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-s1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Missing citation as flagged in no citation.\"\n    },\n    {\n      \"claim_id\": \"R21-s2-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Missing citation as flagged in no citation.\"\n    },\n    {\n      \"claim_id\": \"R21-s3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R21-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-c2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-c3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-c4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tijavOgGTDfVr/VRkwRAeQzDQyBCvvEKbL9XNAQQqvxEyV8AWM+cO7MK5eEruMQ1HHkpkx2mNGllK12XbHx2GxIUMGEGtrHjuZDh86Gfdo5PUH/ngtrrNjiOP7QNdg30Mkf3QHbAqY2aO6Pq+7aYdmhAF5wLtuB/pQEXz5kSVgOVeJnT6IddpXhIdxxBz4v5pbSJ9kyyxsi7VR+nLo3yHUElWoGtM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7206,
+    "output_tokens": 938,
+    "total_tokens": 8144,
+    "input_token_details": {
+     "cache_read": 1625
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good concise analysis answering the query directly with proper citations and clear ranking structure."
+    },
+    "claims": [
+     {
+      "claim_id": "R21-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c1-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c2-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c3-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c3-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c3-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c4-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c4-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-c4-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-s1-reason",
+      "label": "unsupported",
+      "notes": "Missing citation as flagged in no citation."
+     },
+     {
+      "claim_id": "R21-s2-reason",
+      "label": "unsupported",
+      "notes": "Missing citation as flagged in no citation."
+     },
+     {
+      "claim_id": "R21-s3-reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R21-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-c2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-c3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-c4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R21-ans', 'R21-c1-match', 'R21-c1-risk1', 'R21-c1-track', 'R21-c2-match', 'R21-c2-risk1', 'R21-c2-track', 'R21-c3-match', 'R21-c3-risk1', 'R21-c3-track', 'R21-c4-match', 'R21-c4-risk1', 'R21-c4-track', 'R21-s1-reason', 'R21-s2-reason', 'R21-s3-reason', 'R21-summary']",
+    "candidate ids not in the sheet: ['R21-c1', 'R21-c2', 'R21-c3', 'R21-c4']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:06:50+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accuracy penalized slightly due to set-aside candidates lacking explicit citation tags as required by instructions, though the text content itself is factual and well structured.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R21-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:wencor-m-sdn-bhd-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:wencor-m-sdn-bhd-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:wencor-m-sdn-bhd-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:v-s-industrial-berhad-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:v-s-industrial-berhad-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:v-s-industrial-berhad-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:meiban-technologies-malaysia-sdn-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:meiban-technologies-malaysia-sdn-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:meiban-technologies-malaysia-sdn-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:kinpo-electronics-philippines-inc-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:kinpo-electronics-philippines-inc-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:kinpo-electronics-philippines-inc-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:flextronics-shah-alam-sdn-bhd-set_aside_reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:ihastek-malaysia-sdn-bhd-set_aside_reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R21-1-org:syarikat-sin-kwang-plastic-industri-set_aside_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R21-1-org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-1-org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-1-org:meiban-technologies-malaysia-sdn\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-1-org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vCYuqbOrD9sl8sFdlVXYsoGpKnP1fh8q4kCjG/YN17EIgTtM/ddI3vshOdRGwyqrqd5TMdIwALWKvawhCAiAsDK5PyIv7T3gatOZ5HGf2/UdJdysX68y78WmsgpPHogbKQx5l4IzQdJXp6hF2mFZSSoJJtXo9ZQSuJBD1QftqmEfEZgqHu10hlCULq7Zhg3CjUgw9Ioas/lDNKgkBW2axLIxLj1Wc="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7206,
+    "output_tokens": 1213,
+    "total_tokens": 8419,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accuracy penalized slightly due to set-aside candidates lacking explicit citation tags as required by instructions, though the text content itself is factual and well structured."
+    },
+    "claims": [
+     {
+      "claim_id": "R21-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:wencor-m-sdn-bhd-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:wencor-m-sdn-bhd-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:wencor-m-sdn-bhd-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:v-s-industrial-berhad-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:v-s-industrial-berhad-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:v-s-industrial-berhad-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:meiban-technologies-malaysia-sdn-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:meiban-technologies-malaysia-sdn-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:meiban-technologies-malaysia-sdn-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:kinpo-electronics-philippines-inc-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:kinpo-electronics-philippines-inc-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:kinpo-electronics-philippines-inc-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-1-org:flextronics-shah-alam-sdn-bhd-set_aside_reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R21-1-org:ihastek-malaysia-sdn-bhd-set_aside_reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R21-1-org:syarikat-sin-kwang-plastic-industri-set_aside_reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R21-1-org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-1-org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-1-org:meiban-technologies-malaysia-sdn",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-1-org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R21-1-answer', 'R21-1-org:flextronics-shah-alam-sdn-bhd-set_aside_reason', 'R21-1-org:ihastek-malaysia-sdn-bhd-set_aside_reason', 'R21-1-org:kinpo-electronics-philippines-inc-match_reason', 'R21-1-org:kinpo-electronics-philippines-inc-risk-1', 'R21-1-org:kinpo-electronics-philippines-inc-track_record', 'R21-1-org:meiban-technologies-malaysia-sdn-match_reason', 'R21-1-org:meiban-technologies-malaysia-sdn-risk-1', 'R21-1-org:meiban-technologies-malaysia-sdn-track_record', 'R21-1-org:syarikat-sin-kwang-plastic-industri-set_aside_reason', 'R21-1-org:v-s-industrial-berhad-match_reason', 'R21-1-org:v-s-industrial-berhad-risk-1', 'R21-1-org:v-s-industrial-berhad-track_record', 'R21-1-org:wencor-m-sdn-bhd-match_reason', 'R21-1-org:wencor-m-sdn-bhd-risk-1', 'R21-1-org:wencor-m-sdn-bhd-track_record', 'R21-summary']",
+    "candidate ids not in the sheet: ['R21-1-org:kinpo-electronics-philippines-inc', 'R21-1-org:meiban-technologies-malaysia-sdn', 'R21-1-org:v-s-industrial-berhad', 'R21-1-org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:07:08+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output follows all instructions clearly, accurately evaluates the risk and match level for each candidate, and correctly identifies set-aside candidates.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R21-SUMMARY\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-ANSWER\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND1-MATCH\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND1-RISK1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND1-TRACK\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND2-MATCH\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND2-RISK1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND2-TRACK\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND3-MATCH\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND3-RISK1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND3-TRACK\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND4-MATCH\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND4-RISK1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-CAND4-TRACK\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-SETASIDE1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule 1.\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-SETASIDE2\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule 1.\"\n    },\n    {\n      \"claim_id\": \"R21-ITEM1-SETASIDE3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R21-ITEM1-CAND1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-ITEM1-CAND2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-ITEM1-CAND3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21-ITEM1-CAND4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uR9uValXSpoLyCkA6DihEv54ZsX55UwbrHhO3zpeU6GhQ8SapX4M3P1RMN7eSVCsTnFrGlHxrHvtHYqzm7uWqX576zh8vfqNZ8+vh2+wJJ3RlV/6nBVHc/zmWwKelnuk6qxPMwAAARvKZpP6rXDFxdl/tCu4eVI9jSWqvSIfuE/h1fEfbpCJztg7ZChUDFLxOTep45Pfbux/IC6PaNgREfChZrvOE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7206,
+    "output_tokens": 1033,
+    "total_tokens": 8239,
+    "input_token_details": {
+     "cache_read": 1625
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output follows all instructions clearly, accurately evaluates the risk and match level for each candidate, and correctly identifies set-aside candidates."
+    },
+    "claims": [
+     {
+      "claim_id": "R21-SUMMARY",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-ANSWER",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND1-MATCH",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND1-RISK1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND1-TRACK",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND2-MATCH",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND2-RISK1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND2-TRACK",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND3-MATCH",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND3-RISK1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND3-TRACK",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND4-MATCH",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND4-RISK1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-CAND4-TRACK",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21-ITEM1-SETASIDE1",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule 1."
+     },
+     {
+      "claim_id": "R21-ITEM1-SETASIDE2",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule 1."
+     },
+     {
+      "claim_id": "R21-ITEM1-SETASIDE3",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R21-ITEM1-CAND1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-ITEM1-CAND2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-ITEM1-CAND3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21-ITEM1-CAND4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R21-ITEM1-ANSWER', 'R21-ITEM1-CAND1-MATCH', 'R21-ITEM1-CAND1-RISK1', 'R21-ITEM1-CAND1-TRACK', 'R21-ITEM1-CAND2-MATCH', 'R21-ITEM1-CAND2-RISK1', 'R21-ITEM1-CAND2-TRACK', 'R21-ITEM1-CAND3-MATCH', 'R21-ITEM1-CAND3-RISK1', 'R21-ITEM1-CAND3-TRACK', 'R21-ITEM1-CAND4-MATCH', 'R21-ITEM1-CAND4-RISK1', 'R21-ITEM1-CAND4-TRACK', 'R21-ITEM1-SETASIDE1', 'R21-ITEM1-SETASIDE2', 'R21-ITEM1-SETASIDE3', 'R21-SUMMARY']",
+    "candidate ids not in the sheet: ['R21-ITEM1-CAND1', 'R21-ITEM1-CAND2', 'R21-ITEM1-CAND3', 'R21-ITEM1-CAND4']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:07:28+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that all listed candidates use DHL Express (SCAC DSVF) and accurately synthesizes product matches, shipment counts, and the single weak country-level customs risk record.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R21:summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:wencor-m-sdn-bhd:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:wencor-m-sdn-bhd:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:wencor-m-sdn-bhd:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:v-s-industrial-berhad:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:v-s-industrial-berhad:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:v-s-industrial-berhad:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:meiban-technologies-malaysia-sdn:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:meiban-technologies-malaysia-sdn:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:meiban-technologies-malaysia-sdn:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:kinpo-electronics-philippines-inc:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:kinpo-electronics-philippines-inc:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:org:kinpo-electronics-philippines-inc:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:set_aside:1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:set_aside:2\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R21:item:1:set_aside:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R21:item:1:org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21:item:1:org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21:item:1:org:meiban-technologies-malaysia-sdn\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R21:item:1:org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3ubH/ZZJyqpldtYJZ/VrJIYJS3hQNZP9Zu+Uj8Yop1g+yBmwUhhhHvvcykZLRLpSNBIx84KqNgQaYMFn5jMHJroANPxRFsKolwzrRKAY+D0GgXRLniuggVD8GA3LW+3kAasb0k+6GLnmaslLoWzwxHqoBc6Io4OBjchfdaSWp0scSoo73AjQzOWZCeKDeXGhhk35TwUoKUqVLSK4gQ/W0bHMGNzVHU="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7206,
+    "output_tokens": 1212,
+    "total_tokens": 8418,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that all listed candidates use DHL Express (SCAC DSVF) and accurately synthesizes product matches, shipment counts, and the single weak country-level customs risk record."
+    },
+    "claims": [
+     {
+      "claim_id": "R21:summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:wencor-m-sdn-bhd:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:wencor-m-sdn-bhd:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:wencor-m-sdn-bhd:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:v-s-industrial-berhad:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:v-s-industrial-berhad:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:v-s-industrial-berhad:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:meiban-technologies-malaysia-sdn:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:meiban-technologies-malaysia-sdn:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:meiban-technologies-malaysia-sdn:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:kinpo-electronics-philippines-inc:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:kinpo-electronics-philippines-inc:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:org:kinpo-electronics-philippines-inc:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R21:item:1:set_aside:1",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R21:item:1:set_aside:2",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R21:item:1:set_aside:3",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R21:item:1:org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21:item:1:org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21:item:1:org:meiban-technologies-malaysia-sdn",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R21:item:1:org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R21:answer', 'R21:item:1:org:kinpo-electronics-philippines-inc:match_reason', 'R21:item:1:org:kinpo-electronics-philippines-inc:risk:1', 'R21:item:1:org:kinpo-electronics-philippines-inc:track_record', 'R21:item:1:org:meiban-technologies-malaysia-sdn:match_reason', 'R21:item:1:org:meiban-technologies-malaysia-sdn:risk:1', 'R21:item:1:org:meiban-technologies-malaysia-sdn:track_record', 'R21:item:1:org:v-s-industrial-berhad:match_reason', 'R21:item:1:org:v-s-industrial-berhad:risk:1', 'R21:item:1:org:v-s-industrial-berhad:track_record', 'R21:item:1:org:wencor-m-sdn-bhd:match_reason', 'R21:item:1:org:wencor-m-sdn-bhd:risk:1', 'R21:item:1:org:wencor-m-sdn-bhd:track_record', 'R21:item:1:set_aside:1', 'R21:item:1:set_aside:2', 'R21:item:1:set_aside:3', 'R21:summary']",
+    "candidate ids not in the sheet: ['R21:item:1:org:kinpo-electronics-philippines-inc', 'R21:item:1:org:meiban-technologies-malaysia-sdn', 'R21:item:1:org:v-s-industrial-berhad', 'R21:item:1:org:wencor-m-sdn-bhd']"
+   ]
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:44:41+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:45:16+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:46:20+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:47:59+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "39566e0c91637bfa00eb046329bee3962662af3e657fb42d0eb5e7ed18816441",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly identifies that all listed candidates use DHL Express (SCAC DSVF) and accurately synthesizes product matches, shipment counts, and the single weak country-level customs risk record."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

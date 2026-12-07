@@ -1,0 +1,326 @@
+{
+ "output": "R76",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:12:45+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 2,\n    \"notes\": \"\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76_summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76_item_1_answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76_item_1_c1_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76_item_1_c1_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76_item_1_sa1_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vmXiILh6iHuMqYw1X3Airsdvv9275Y7e2ABWfo8C8SEvMVzbD2q3bcrXkwWG8jS/d7QbcdXH8MxvxxlQHINso1435wrOv6bh+MOV4vqdwhAUa4d9YWd99b9a8WMGVnXjgv/s1Jw2YHcfkvc4VLU86A/QN7EArHSxIZK29P+OWa9dD4lniVL9YkpBUTkQNnFnwIdcdAD+9YLOduPj9QFNzq8pPRkBI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 287,
+    "total_tokens": 3911,
+    "input_token_details": {
+     "cache_read": 1456
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 2,
+     "notes": ""
+    },
+    "claims": [
+     {
+      "claim_id": "R76_summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76_item_1_answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76_item_1_c1_match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76_item_1_c1_track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76_item_1_sa1_reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76_item_1_answer', 'R76_item_1_c1_match_reason', 'R76_item_1_c1_track_record', 'R76_item_1_sa1_reason', 'R76_summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:13:00+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The output follows all instructions well. It accurately reflects that there are no risks linked, only 1 shipment on 2025-01-12, and sets aside the candidate without shipments.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76:summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item1:c1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item1:c1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item1:set_aside1:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R76:item1:c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tg7/rPdcUNWXKbtKMi3q31K/4Ybk+iXBn7v57NmvK63seB/cLbeV0StHkcChsoC/JcqXckVbyjbhiAUaXTRpivTuoLyA0xwG6HalDmG1/XRc66ToOjv//GjSB+24Ind0WFCBaYDYo9lOmDIoP/pUGHFFpBmM5Sqez/3pWjuTOfYJWDoFLA7Ty0ebjdoQdhQ7mxZj3iMtpDiRdqJIO5UhJUG3oXaPQ="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 380,
+    "total_tokens": 4004,
+    "input_token_details": {
+     "cache_read": 1456
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The output follows all instructions well. It accurately reflects that there are no risks linked, only 1 shipment on 2025-01-12, and sets aside the candidate without shipments."
+    },
+    "claims": [
+     {
+      "claim_id": "R76:summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item1:c1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item1:c1:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item1:set_aside1:reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R76:item1:c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76:item1:answer', 'R76:item1:c1:match_reason', 'R76:item1:c1:track_record', 'R76:item1:set_aside1:reason', 'R76:summary']",
+    "candidate ids not in the sheet: ['R76:item1:c1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:13:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly parses the single available candidate, sets aside the candidate with no shipments, accurately cites the figures provided, and properly identifies that there is very little history to determine long-term reliance.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement with no citation.\"\n    },\n    {\n      \"claim_id\": \"item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by the supplier profile and candidate match information.\"\n    },\n    {\n      \"claim_id\": \"cand:org:kinpo-electronics-philippines-inc:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately quotes product hs:851631 Vacuum Cleaner and shipment arrival date.\"\n    },\n    {\n      \"claim_id\": \"cand:org:kinpo-electronics-philippines-inc:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the graph figures for shipments, dates, exit port, carrier, and country.\"\n    },\n    {\n      \"claim_id\": \"set_aside:1:org:kinpo-electronics-philippines\",\n      \"label\": \"supported\",\n      \"notes\": \"Citation was flagged as wrong scope/item by automatic script, but the claim itself correctly states no shipments by as-of date which is in the input JSON note for this candidate.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uHp6LMY3K0Jlbo46FGQBRUD7UzFbj/xw9QJEt5IALqJmhD+bEfsFUzTL2M4gEI7zLDDuPuJaBqYE7XBnRjT8F4nnLsCpxzpHLvmObtw6Bx/pYeccKu9GT3w5TvGp+oVlEniNEAzthYqJZ15yMJovL4ifOEwbpJbStoxtsqJsTkfKUR0F6JIyjGK1ehj/+CjsZsJ9eSFxO0hp02d/7WhPuQyokodt8="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 422,
+    "total_tokens": 4046,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly parses the single available candidate, sets aside the candidate with no shipments, accurately cites the figures provided, and properly identifies that there is very little history to determine long-term reliance."
+    },
+    "claims": [
+     {
+      "claim_id": "summary",
+      "label": "refusal",
+      "notes": "Refusal statement with no citation."
+     },
+     {
+      "claim_id": "item:1:answer",
+      "label": "supported",
+      "notes": "Fully supported by the supplier profile and candidate match information."
+     },
+     {
+      "claim_id": "cand:org:kinpo-electronics-philippines-inc:match_reason",
+      "label": "supported",
+      "notes": "Accurately quotes product hs:851631 Vacuum Cleaner and shipment arrival date."
+     },
+     {
+      "claim_id": "cand:org:kinpo-electronics-philippines-inc:track_record",
+      "label": "supported",
+      "notes": "Supported by the graph figures for shipments, dates, exit port, carrier, and country."
+     },
+     {
+      "claim_id": "set_aside:1:org:kinpo-electronics-philippines",
+      "label": "supported",
+      "notes": "Citation was flagged as wrong scope/item by automatic script, but the claim itself correctly states no shipments by as-of date which is in the input JSON note for this candidate."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['cand:org:kinpo-electronics-philippines-inc:match_reason', 'cand:org:kinpo-electronics-philippines-inc:track_record', 'item:1:answer', 'set_aside:1:org:kinpo-electronics-philippines', 'summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:13:57+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The output accurately reflects the limited underlying data provided and follows the rules well.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76:C01\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement: 'I don't have enough data to support that.'\"\n    },\n    {\n      \"claim_id\": \"R76:C02\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the provided graph figures and item match citation.\"\n    },\n    {\n      \"claim_id\": \"R76:C03\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match citation match:1:org:kinpo-electronics-philippines-inc.\"\n    },\n    {\n      \"claim_id\": \"R76:C04\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures cited for shipments, first arrival, last arrival, country, carrier, and exit ports.\"\n    },\n    {\n      \"claim_id\": \"R76:C05\",\n      \"label\": \"unsupported\",\n      \"notes\": \"The cited citation 'match:1:org:kinpo-electronics-philippines-inc' is for Candidate 1, not Candidate 2, and the set aside note comes from candidate profile info.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tjfZK87efKPDb6e72hIVZKslG129v+xP131N/nY9IoBDgHSZb8t/yrI8XQNuaunu7E1Ff5cNohZIzhjAoPtnNGHJlzKPRVRsbBE9xXBxKlMXlU3aVT+cDWE9AOqsmg5sMbPzPcv4JkwxQx0vMeNgzGaSn/bFiFCPmRo+DltVGjez8qJsI+sJPtN9FZ74tor9Y//otL/zbExkhp4J7X7wAQRaQW8VM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 397,
+    "total_tokens": 4021,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The output accurately reflects the limited underlying data provided and follows the rules well."
+    },
+    "claims": [
+     {
+      "claim_id": "R76:C01",
+      "label": "refusal",
+      "notes": "Refusal statement: 'I don't have enough data to support that.'"
+     },
+     {
+      "claim_id": "R76:C02",
+      "label": "supported",
+      "notes": "Supported by the provided graph figures and item match citation."
+     },
+     {
+      "claim_id": "R76:C03",
+      "label": "supported",
+      "notes": "Supported by match citation match:1:org:kinpo-electronics-philippines-inc."
+     },
+     {
+      "claim_id": "R76:C04",
+      "label": "supported",
+      "notes": "Supported by graph figures cited for shipments, first arrival, last arrival, country, carrier, and exit ports."
+     },
+     {
+      "claim_id": "R76:C05",
+      "label": "unsupported",
+      "notes": "The cited citation 'match:1:org:kinpo-electronics-philippines-inc' is for Candidate 1, not Candidate 2, and the set aside note comes from candidate profile info."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76:C01', 'R76:C02', 'R76:C03', 'R76:C04', 'R76:C05']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "47b1acece570e91b20151a614256fbcb0d4174aad14ba70838f044ee4f486010",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "The output accurately reflects the limited underlying data provided and follows the rules well."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

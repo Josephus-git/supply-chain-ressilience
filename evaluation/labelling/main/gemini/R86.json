@@ -1,0 +1,80 @@
+{
+ "output": "R86",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:51:10+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly analyzes the match strength and distinguishes between product matches, tariffs, and country-level risks to address the user's core question.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3twJ1mojSi0+1vQd40gDlvhcGAn33ikMQbZLy52lcJniKgMJe/9HZ489HjbND5aWqNoWZi+/fBmlkDuZ2fcKMJJ9rv4VQPpgeFU4AVsaZRfBzzfimnKeuN0SM3C5fDPpm20yMyZ7X4yAQYm3qUqk567kgKlUR5tERHqjHiE7XhA/Avqyn2rXsfsewMiIrBBzRoh7P2lryk3DGnijV0JNyGOnwqCEzE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8180,
+    "output_tokens": 113,
+    "total_tokens": 8293,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly analyzes the match strength and distinguishes between product matches, tariffs, and country-level risks to address the user's core question."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "6cbdf6c59da054a7a2b12a8e4efe2294115e300f088a458f7a4115f8054826c8",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly analyzes the match strength and distinguishes between product matches, tariffs, and country-level risks to address the user's core question."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

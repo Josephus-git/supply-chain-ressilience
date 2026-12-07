@@ -1,0 +1,110 @@
+{
+ "output": "R53",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:09:06+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"Excellent, highly accurate response that correctly identifies the discrepancy between the requested name ('Ihastek Malaysia') and the actual country code filed in the graph (CN/China), while properly analysing the product mismatch and country risks.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uLtOiJgRRzcNoMHQm+Go9rQ8TNiPLS9ax4crVGYNH1pz0nyaAkFDX3muh9Ky089OptRs7wVT86rsY6k8BmmNABLJCvHP6i3baRQYPxt+HrJY8gMnQJH1xlmPfQX7q6EF+xfnYKuMiEVzabA7XirJCJ4OVJGBdllKFO1jyPyXLA5o4b6zTCNeccA8R2Le9AcSWBGfIQhODVjfLj5mbHe1Z6qDY2gLg="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6607,
+    "output_tokens": 128,
+    "total_tokens": 6735,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "Excellent, highly accurate response that correctly identifies the discrepancy between the requested name ('Ihastek Malaysia') and the actual country code filed in the graph (CN/China), while properly analysing the product mismatch and country risks."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:26:30+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:27:01+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:28:10+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:29:41+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "22468d28d7c5ecd9825d5c2c2d1883ffb695f356d81b37f76bdbfaeb149ff575",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "Excellent, highly accurate response that correctly identifies the discrepancy between the requested name ('Ihastek Malaysia') and the actual country code filed in the graph (CN/China), while properly analysing the product mismatch and country risks."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

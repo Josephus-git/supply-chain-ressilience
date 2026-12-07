@@ -1,0 +1,94 @@
+{
+ "output": "R22",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:11:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The answer provides detailed candidate rankings, proper set-asides, and clear match reasoning. Slight hallucination in automatic citation check for set-aside missing IDs, but claims accuracy is very strong overall.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C062\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3t3RHqhGcLz4BHQkqga3ncXLpcxnG/vqt3DSn0lVCmAUT/YRyHoRT1eGWTTqmWFPP5na7lhHaubFLjfSUrjC9o1Krlym9xMDiTkA4pD2q1jPwYkASkq8mOFTTr2VeZUx0CcbVlZAqrsp6imgQG7D1rrxetJFv8Uy5zoPWW7S4R+3AetB+ugR/sp5DZKbNVtyYaiFCQ1BM/O/BSReX5DpEDd8Jf3X60="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 20095,
+    "output_tokens": 160,
+    "total_tokens": 20255,
+    "input_token_details": {
+     "cache_read": 1758
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The answer provides detailed candidate rankings, proper set-asides, and clear match reasoning. Slight hallucination in automatic citation check for set-aside missing IDs, but claims accuracy is very strong overall."
+    },
+    "claims": [
+     {
+      "claim_id": "C062",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b63464137cd6cb86a89fad6e466ec8f14958fa12c5cc61e6be9fa40223c8957e",
+ "requested": {
+  "claims": [
+   "C062"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The answer provides detailed candidate rankings, proper set-asides, and clear match reasoning. Slight hallucination in automatic citation check for set-aside missing IDs, but claims accuracy is very strong overall."
+  },
+  "claims": {
+   "C062": {
+    "claim_id": "C062",
+    "label": "supported",
+    "notes": ""
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

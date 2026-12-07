@@ -1,0 +1,80 @@
+{
+ "output": "R59",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:33:16+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model accurately identified the single supplier candidate, accurately summarized its risks, track record, and matched product details, and correctly cited all supporting data.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3srgxIbMEWhKpi8fxGS+6gvA4j6gvq3GT7OP8/8LEHttkG9kWTtevk8Gkjg9YnW1/+x2T21GoTfSU4mABwwP1Xt52qVvloM7ccNSOfXZhiIYXFYaX+jr6JD8EtiecQGDYiodzZ1We4/6jvQ/FsvGU17+LgE27VR9MwQyAZ1pHmDbs0veq/+8Dsw3ErVuvw8teIZ4Kzr4bF9iC2AIg48jHYpKprZQ0U="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5335,
+    "output_tokens": 113,
+    "total_tokens": 5448,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model accurately identified the single supplier candidate, accurately summarized its risks, track record, and matched product details, and correctly cited all supporting data."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b90f4306f43607cb296599750ad1bf72ff8306e270cdc369d0efb4b6d2360101",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "The model accurately identified the single supplier candidate, accurately summarized its risks, track record, and matched product details, and correctly cited all supporting data."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

@@ -1,0 +1,126 @@
+{
+ "output": "R69",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:09:55+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly ranked all candidates according to match precision, risks, and track record. Three set-aside citations were hallucinated/invalid IDs, slightly impacting accuracy, but the overall analysis and adherence to instructions are strong.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F004\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Comparing Penang to Syarikat Sin Kwang, both have identical cited risk counts/types, so track record correctly decides rank 7 vs rank 5.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3u53dirkJ26dSmJXwKgyLyZKR9L6J6NOKQ+vvhceFIGMrZxFu/qOQpoE7Puo5CkjmJTUd39SZf6dzEN19z8UW8Zy9ZqzCElzZP8AT8iKfBj7iompVHuPEDToy782h/t1YhFbcBEpUU3U0DdfApmLuEdIoCbk06sND8nojGSiz4Aq+MbLMHK1bH9pBa29uAbU3+5PxxUeFY7te/VOVUo1QdonFgSHQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 20331,
+    "output_tokens": 207,
+    "total_tokens": 20538,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly ranked all candidates according to match precision, risks, and track record. Three set-aside citations were hallucinated/invalid IDs, slightly impacting accuracy, but the overall analysis and adherence to instructions are strong."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F004",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Comparing Penang to Syarikat Sin Kwang, both have identical cited risk counts/types, so track record correctly decides rank 7 vs rank 5."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F004"
+  ]
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:41:58+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:42:29+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:43:35+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:45:47+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "55ef62d9b24078501825e748bcc18dcdadb6d79889757bdcd6664c15777510a1",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly ranked all candidates according to match precision, risks, and track record. Three set-aside citations were hallucinated/invalid IDs, slightly impacting accuracy, but the overall analysis and adherence to instructions are strong."
+  },
+  "claims": {},
+  "candidates": {
+   "F004": {
+    "unit_id": "F004",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Comparing Penang to Syarikat Sin Kwang, both have identical cited risk counts/types, so track record correctly decides rank 7 vs rank 5."
+   }
+  }
+ },
+ "unlabelled": []
+}

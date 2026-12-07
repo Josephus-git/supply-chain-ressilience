@@ -1,0 +1,80 @@
+{
+ "output": "R77",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:48:21+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Solid analysis that directly addresses the core prompt question about ports.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3ubbMQMyCKKgUnssrFd3lcpGLRMP/q8nZBJSeGl1Brl57R759RcQeK3cqGr7fH9PP909SqMrLNlFxYLZ7tYBrka+jdTauB1GotAJgAPs6Db1gcIvbYndkv58o207ZqcauuoKd9EBjOCiK21dsEqJOwOQ9njYyYNNgfR6d5vPkLdKPXPaXpOwRz8k8rHm07/Ga9p89W1eEjzAeSD4KN8BdvpZJVOCg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 10098,
+    "output_tokens": 97,
+    "total_tokens": 10195,
+    "input_token_details": {
+     "cache_read": 2311
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Solid analysis that directly addresses the core prompt question about ports."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "30e07e7416be769948987b3a33cda531e12573d364698874d9868e8422efbbce",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Solid analysis that directly addresses the core prompt question about ports."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

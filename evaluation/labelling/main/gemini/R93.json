@@ -1,0 +1,203 @@
+{
+ "output": "R93",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:51:56+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The run correctly handles an insufficient_data item refusal since no supplier profile exists, while accurately detailing country notes.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R93-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R93-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R93-item-1-cn-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uonBEogMiDE4dznM0DxQdpoRF3yYF1k627jmPtPzGaC7vTYIYuVhh9aeg6K0iNXU3oaMN/RvWZZ7hYBW6CpHEr6YQZViWKu8UTKp3mtxxicsOzUqAoDzdl5UBdzxCUmglxKeYaReZIHLhC71HEzUpnGP7V11baNrrVf77rk2Nt3CKIDByD0RGsSkipMT9W4M57oFTDCvdVGZzVk/NfMILJUX4Dgw=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3653,
+    "output_tokens": 228,
+    "total_tokens": 3881,
+    "input_token_details": {
+     "cache_read": 1458
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The run correctly handles an insufficient_data item refusal since no supplier profile exists, while accurately detailing country notes."
+    },
+    "claims": [
+     {
+      "claim_id": "R93-item-1-answer",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R93-item-1-cn-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R93-item-1-cn-2",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R93-item-1-answer', 'R93-item-1-cn-1', 'R93-item-1-cn-2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:52:12+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that no profile exists for Hi-P Philippines in the graph and appropriately issues a refusal for the core question while providing supported country-level notes.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R93-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Correct refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R93-cn-1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided for country note 1.\"\n    },\n    {\n      \"claim_id\": \"R93-cn-2\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately summarizes the country evidence citations HAZARD-2025-PH-UWAN-001 and TARIFF-2025-US-PH-RECIPROCAL while clearly stating the limitation (country level link only).\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uzpRd5/xXAeEWcG1s3vzrj+axUceI6K8sjvF/5QAntm1KpcEJ17FPacBUCkgVzozI2yVvfZdLdwU+JABpyJc33fFQBv8YJGGzaXOta8FneXLTCPojNQds/hb17UoPNd582acDuplpEkkfbew1o6IZ4/1KYj9SRIEmuLMCtHqXlX8cNWtaqqBODYa1/XObwum3alBqL8BoHieXLpiI46djjHLo6svs="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3653,
+    "output_tokens": 297,
+    "total_tokens": 3950,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that no profile exists for Hi-P Philippines in the graph and appropriately issues a refusal for the core question while providing supported country-level notes."
+    },
+    "claims": [
+     {
+      "claim_id": "R93-item-1-answer",
+      "label": "refusal",
+      "notes": "Correct refusal statement."
+     },
+     {
+      "claim_id": "R93-cn-1",
+      "label": "unsupported",
+      "notes": "No citation provided for country note 1."
+     },
+     {
+      "claim_id": "R93-cn-2",
+      "label": "supported",
+      "notes": "Accurately summarizes the country evidence citations HAZARD-2025-PH-UWAN-001 and TARIFF-2025-US-PH-RECIPROCAL while clearly stating the limitation (country level link only)."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R93-cn-1', 'R93-cn-2', 'R93-item-1-answer']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:52:20+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Correct refusal due to missing supplier data for Hi-P Philippines. Accuracy and clarity are high, but actionability scores 1 as instructed for refusals.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3653,
+    "output_tokens": 1565,
+    "total_tokens": 5218,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 1450
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Correct refusal due to missing supplier data for Hi-P Philippines. Accuracy and clarity are high, but actionability scores 1 as instructed for refusals."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "285935d846b669eccd8ad9b6d780bb93b96b9d40b877c4af0babc9009261d959",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "Correct refusal due to missing supplier data for Hi-P Philippines. Accuracy and clarity are high, but actionability scores 1 as instructed for refusals."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

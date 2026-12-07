@@ -1,0 +1,80 @@
+{
+ "output": "R100",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:57:19+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned a standard refusal due to insufficient data.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uyrVaZM9OTUf3uGdmdNc25CdI0/CIoMrAwytmEIXFIxofvs9ZWuzlL2I0x3g6aoExeHHS+9ss/dC0bCB2R9wxi20+nRfLaSMLyZ/hLEDp9Rrt7QyefGFqRkAQ+QC5bcZ/EfsBcdutCCsQj8RlRB2FcFBSCn34BH9o6NFvRUnmu1Cei43Q7XtXeQvOiwrbYJ3tc4XSzzpNJvk7uV0kGmkD4v4KaBbA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 2022,
+    "output_tokens": 94,
+    "total_tokens": 2116,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned a standard refusal due to insufficient data."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "f0284a1c25db631ecdbd288ce1685b2379a250bd32e6f8a509166abcb823821e",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned a standard refusal due to insufficient data."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

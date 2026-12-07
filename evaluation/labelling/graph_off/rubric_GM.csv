@@ -1,21 +1,21 @@
 run_id,rater,completeness,accuracy,relevance,actionability,clarity,insightfulness,notes
-R96,GM,,,,,,,
-R97,GM,,,,,,,
-R98,GM,,,,,,,
-R99,GM,,,,,,,
-R100,GM,,,,,,,
-R101,GM,,,,,,,
-R102,GM,,,,,,,
-R103,GM,,,,,,,
-R104,GM,,,,,,,
-R105,GM,,,,,,,
-R106,GM,,,,,,,
-R107,GM,,,,,,,
-R108,GM,,,,,,,
-R109,GM,,,,,,,
-R110,GM,,,,,,,
-R111,GM,,,,,,,
-R112,GM,,,,,,,
-R113,GM,,,,,,,
-R114,GM,,,,,,,
-R115,GM,,,,,,,
+R96,GM,1,5,1,1,5,1,System returned an automated refusal due to insufficient data.
+R97,GM,5,5,5,3,5,3,"The model correctly handled the absence of candidates for both items, issued the appropriate refusals with correct citations for country-level evidence, and adhered strictly to prompt instructions."
+R98,GM,1,5,5,1,5,1,System returned an automated refusal due to insufficient data.
+R99,GM,1,5,5,1,5,1,System returned an explicit refusal due to lack of data.
+R100,GM,1,5,5,1,5,1,System returned a standard refusal due to insufficient data.
+R101,GM,1,5,5,1,5,1,System returned an automated refusal due to lack of input data.
+R102,GM,1,5,5,1,5,1,Correct refusal due to missing data/inputs.
+R103,GM,1,5,5,1,5,1,System returned insufficient data because no data/model was called.
+R104,GM,5,5,5,3,5,3,"The model correctly handled the absence of candidates in the graph, outputting refusal/country_level signals supported by the provided China evidence."
+R105,GM,1,5,5,1,5,1,Fixed system response due to insufficient data.
+R106,GM,1,5,5,1,5,1,System returned an automated refusal due to no data provided.
+R107,GM,5,5,5,4,5,4,The model correctly handles a run where no candidates exist for the item. It properly sets the item status to country_level and provides accurately cited country-level tariff details for both MY and PH without hallucinating supplier connections.
+R108,GM,1,5,5,1,5,1,Correct refusal given that no inputs/evidence were provided.
+R109,GM,5,5,5,1,5,3,Correct refusal due to missing supplier data in graph; actionability is 1 per rubric rules for refusals.
+R110,GM,1,5,5,1,5,1,Correct refusal due to absence of input data.
+R111,GM,1,5,5,1,5,1,System refusal due to no data available.
+R112,GM,1,5,5,1,5,1,System refusal due to lack of available data.
+R113,GM,1,5,5,1,5,1,System returned a standard refusal because no data/model was available.
+R114,GM,1,5,5,1,5,1,System returned an automated refusal due to insufficient data.
+R115,GM,1,5,5,1,5,1,System refusal due to lack of data.

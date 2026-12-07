@@ -1,0 +1,318 @@
+{
+ "output": "R76",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:47:48+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate, concise, and clearly follows all instructions given the limited input data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76:summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Top-level summary refusal formula.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately summarizes the single shipment for Kinpo Electronics Philippines Inc and lack of linked risks.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:org:kinpo-electronics-philippines-inc:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by product match data.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:org:kinpo-electronics-philippines-inc:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by graph figures cited.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:set_aside:1:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cites match:1:org:kinpo-electronics-philippines-inc which is for another supplier (Kinpo Electronics Philippines Inc), so cited source is wrong scope.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tGuYuN18C93WBpvKFSxC1Yz8lY0HjmYePUa8bW9pg7Tc/dB/bMaEMBP2qfWciOyRI9qPYuF6niLkTdTD5R/6fzH+ikM61sgMKuMz1rT+V9ew5NoK7yW0vliSeC90+LhLG/BY7meqT1KV3EHJhkqYeH2xIq4PvUqN4SZ05CZitNiLzxRjYj8TuOoDzissLSCLzxAU67vrrH3kbeTtC5dg0oi7M0Mdw="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 404,
+    "total_tokens": 4028,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate, concise, and clearly follows all instructions given the limited input data."
+    },
+    "claims": [
+     {
+      "claim_id": "R76:summary",
+      "label": "refusal",
+      "notes": "Top-level summary refusal formula."
+     },
+     {
+      "claim_id": "R76:item:1:answer",
+      "label": "supported",
+      "notes": "Accurately summarizes the single shipment for Kinpo Electronics Philippines Inc and lack of linked risks."
+     },
+     {
+      "claim_id": "R76:item:1:org:kinpo-electronics-philippines-inc:match_reason",
+      "label": "supported",
+      "notes": "Fully supported by product match data."
+     },
+     {
+      "claim_id": "R76:item:1:org:kinpo-electronics-philippines-inc:track_record",
+      "label": "supported",
+      "notes": "Fully supported by graph figures cited."
+     },
+     {
+      "claim_id": "R76:item:1:set_aside:1:reason",
+      "label": "unsupported",
+      "notes": "Cites match:1:org:kinpo-electronics-philippines-inc which is for another supplier (Kinpo Electronics Philippines Inc), so cited source is wrong scope."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76:item:1:answer', 'R76:item:1:org:kinpo-electronics-philippines-inc:match_reason', 'R76:item:1:org:kinpo-electronics-philippines-inc:track_record', 'R76:item:1:set_aside:1:reason', 'R76:summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:47:56+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good concise evaluation reflecting the limited available data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76:summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:candidate:org:kinpo-electronics-philippines-inc:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:candidate:org:kinpo-electronics-philippines-inc:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:set_aside:1:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Even though flagged for scope by auto-check, the claim accurately describes the set-aside candidate reason.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3s3P+G1bGMSjo+29qDL337lkHBvyMVRpLeQbvfF3EYE9BSfFlFqybVB8BCUu4Pa1pZYKsKmlmXznmyydm+vRaXgcfvwy7zdnJe3tMDIVeY+cmL3CIADtzcuEFqSwUn0gEGrv5yGMk6VcDS9wJyJwrl+0bRWBIbvq+YJlLdLkLfIKSs/v+l2XhKeCEuvIhRjR4+ImFGrrBGS8Rvgeyy3ncha8wSacLk="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 344,
+    "total_tokens": 3968,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good concise evaluation reflecting the limited available data."
+    },
+    "claims": [
+     {
+      "claim_id": "R76:summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item:1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item:1:candidate:org:kinpo-electronics-philippines-inc:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item:1:candidate:org:kinpo-electronics-philippines-inc:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R76:item:1:set_aside:1:reason",
+      "label": "supported",
+      "notes": "Even though flagged for scope by auto-check, the claim accurately describes the set-aside candidate reason."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76:item:1:answer', 'R76:item:1:candidate:org:kinpo-electronics-philippines-inc:match_reason', 'R76:item:1:candidate:org:kinpo-electronics-philippines-inc:track_record', 'R76:item:1:set_aside:1:reason', 'R76:summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:48:05+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate summary and analysis based on the very sparse inputs given.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76:summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Summary says 'I don't have enough data to support that.'\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately states the reliance cannot be confirmed due to single shipment on 2025-01-12 and no linked risk evidence.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:cand:org:kinpo-electronics-philippines-inc:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matched on Vacuum Cleaner hs:851631 with last arrival 2025-01-12.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:cand:org:kinpo-electronics-philippines-inc:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"1 shipment, first and last arrival 2025-01-12, HK, Dhl Express.\"\n    },\n    {\n      \"claim_id\": \"R76:item:1:set_aside:1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"The citation match:1:org:kinpo-electronics-philippines-inc is for candidate 1, not candidate 2 (wrong scope).\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vwyTl4oAdsI8hIcAu4DQpkh5aQ5KoyDgC007EIHTcw/zc+jj3oy4FDisd0/VPq4SzX4uW4lmHNLeEg5qX7C2gzI3Rf++GdUF5434z9qNjNrHmC6qC/KkmtFP4InIun3XA5w/eO7pPglUb4R4gTZGFRadhwxf+AgeOqQw6qKJ3H0Z8CDBHkR/ZXKn9bIwA6v6YI0m5zDDcLwFhNr6scZrj6xULdU44="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 455,
+    "total_tokens": 4079,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate summary and analysis based on the very sparse inputs given."
+    },
+    "claims": [
+     {
+      "claim_id": "R76:summary",
+      "label": "refusal",
+      "notes": "Summary says 'I don't have enough data to support that.'"
+     },
+     {
+      "claim_id": "R76:item:1:answer",
+      "label": "supported",
+      "notes": "Accurately states the reliance cannot be confirmed due to single shipment on 2025-01-12 and no linked risk evidence."
+     },
+     {
+      "claim_id": "R76:item:1:cand:org:kinpo-electronics-philippines-inc:match_reason",
+      "label": "supported",
+      "notes": "Matched on Vacuum Cleaner hs:851631 with last arrival 2025-01-12."
+     },
+     {
+      "claim_id": "R76:item:1:cand:org:kinpo-electronics-philippines-inc:track_record",
+      "label": "supported",
+      "notes": "1 shipment, first and last arrival 2025-01-12, HK, Dhl Express."
+     },
+     {
+      "claim_id": "R76:item:1:set_aside:1",
+      "label": "unsupported",
+      "notes": "The citation match:1:org:kinpo-electronics-philippines-inc is for candidate 1, not candidate 2 (wrong scope)."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76:item:1:answer', 'R76:item:1:cand:org:kinpo-electronics-philippines-inc:match_reason', 'R76:item:1:cand:org:kinpo-electronics-philippines-inc:track_record', 'R76:item:1:set_aside:1', 'R76:summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:48:14+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate, concise, and correctly handles both the active candidate and the candidate with no shipments.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R76-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Summary is a refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R76-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by matched product citation and supplier graph figures.\"\n    },\n    {\n      \"claim_id\": \"R76-cand-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately reflects product match data.\"\n    },\n    {\n      \"claim_id\": \"R76-cand-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately quotes graph figures for shipments, dates, exit port, carrier, and country.\"\n    },\n    {\n      \"claim_id\": \"R76-set_aside-1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited match:1:org:kinpo-electronics-philippines-inc which is for a different candidate/supplier scope.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tkUUjHhRNstkLXg1lfWaABTTGW8YLDCVBMuatmw23uESughegTkiasgP+nxErvcFywrr0VPJEeHlBUQ32SsIBPVXbGCmh6OMqLnjA/XrFdO55RIHM1r8c3l4UiVsfVFhjnXZrUcFiA5CJLj2gCsEfUUn58p7/0VBsrc0IfN9UAaKok0pRKJetnstm/gd9Pg4OLY0pO9yS/dKETw+C/Emo/YKK3GZI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3624,
+    "output_tokens": 370,
+    "total_tokens": 3994,
+    "input_token_details": {
+     "cache_read": 1456
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate, concise, and correctly handles both the active candidate and the candidate with no shipments."
+    },
+    "claims": [
+     {
+      "claim_id": "R76-summary",
+      "label": "refusal",
+      "notes": "Summary is a refusal statement."
+     },
+     {
+      "claim_id": "R76-item-1-answer",
+      "label": "supported",
+      "notes": "Supported by matched product citation and supplier graph figures."
+     },
+     {
+      "claim_id": "R76-cand-1-match_reason",
+      "label": "supported",
+      "notes": "Accurately reflects product match data."
+     },
+     {
+      "claim_id": "R76-cand-1-track_record",
+      "label": "supported",
+      "notes": "Accurately quotes graph figures for shipments, dates, exit port, carrier, and country."
+     },
+     {
+      "claim_id": "R76-set_aside-1-reason",
+      "label": "unsupported",
+      "notes": "Cited match:1:org:kinpo-electronics-philippines-inc which is for a different candidate/supplier scope."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R76-cand-1-match_reason', 'R76-cand-1-track_record', 'R76-item-1-answer', 'R76-set_aside-1-reason', 'R76-summary']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "47b1acece570e91b20151a614256fbcb0d4174aad14ba70838f044ee4f486010",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "Accurate, concise, and correctly handles both the active candidate and the candidate with no shipments."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

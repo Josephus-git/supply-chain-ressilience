@@ -1,0 +1,388 @@
+{
+ "output": "R18",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:41:39+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:42:49+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate, structured, and compliant output adhering to given rules and citations.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R18:item-1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-1:candidate-1:match-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-1:candidate-1:track-record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-1:set-aside-1:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:candidate-1:match-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:candidate-1:track-record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:set-aside-1:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation missing [no citation].\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:set-aside-2:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:set-aside-3:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:set-aside-4:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R18:item-2:set-aside-5:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R18:item-1:org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R18:item-2:org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tDMXZxepRyiYpOzeGQWg+BCR6mTPqR5iJ2YevA+lypFsXsXv5hkuQtg8MMlas3H01pGDUOwaApVoEec77dqDFcOusk7mKz8ohWBXs7sYOWgHML+k1rLhLRn+W3ZxVbvnjNR5WOWgCbpnVuIy90SI0/z/nQUO0NJuK+yvW1vfkyPqvfHlRkhmiy9TOMW6f3s+0v+D2cCGiOlLKIqbYX6SSrPodefZA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6584,
+    "output_tokens": 753,
+    "total_tokens": 7337,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate, structured, and compliant output adhering to given rules and citations."
+    },
+    "claims": [
+     {
+      "claim_id": "R18:item-1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-1:candidate-1:match-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-1:candidate-1:track-record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-1:set-aside-1:reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:candidate-1:match-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:candidate-1:track-record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:set-aside-1:reason",
+      "label": "unsupported",
+      "notes": "Citation missing [no citation]."
+     },
+     {
+      "claim_id": "R18:item-2:set-aside-2:reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:set-aside-3:reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:set-aside-4:reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R18:item-2:set-aside-5:reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R18:item-1:org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R18:item-2:org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R18:item-1:answer', 'R18:item-1:candidate-1:match-reason', 'R18:item-1:candidate-1:track-record', 'R18:item-1:set-aside-1:reason', 'R18:item-2:answer', 'R18:item-2:candidate-1:match-reason', 'R18:item-2:candidate-1:track-record', 'R18:item-2:set-aside-1:reason', 'R18:item-2:set-aside-2:reason', 'R18:item-2:set-aside-3:reason', 'R18:item-2:set-aside-4:reason', 'R18:item-2:set-aside-5:reason']",
+    "candidate ids not in the sheet: ['R18:item-1:org:hi-p-philippines-technology-corpora', 'R18:item-2:org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:44:46+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate summary based strictly on the provided inputs. Sets aside non-matching candidates properly.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c_item_1_ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_1_cand_1_match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_1_cand_1_track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_1_setaside_1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_cand_1_match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_cand_1_track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_setaside_1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided for this claim.\"\n    },\n    {\n      \"claim_id\": \"c_item_2_setaside_2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_setaside_3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_setaside_4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_item_2_setaside_5\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3saHoYVBm+gwJvqg+/RmEd+ZKEl/JhxH6FV0CpxBh4wInZ2R8q7r44DxMhhMLCho4w7xw34o1I8pXyjtquPRzw/mtM3bSpxy8pKJANKx8hLpfFZMoTqZNQGG1JYjgZ+LFIop99boRn1Kj8HfTvxWYCjuOAShyoiz5IQ/5zto/mISVPcl2goss/R+hNw7C3+OlyS0xZJrckHRGaIW+z2viraPRtXCZM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6584,
+    "output_tokens": 579,
+    "total_tokens": 7163,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate summary based strictly on the provided inputs. Sets aside non-matching candidates properly."
+    },
+    "claims": [
+     {
+      "claim_id": "c_item_1_ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_1_cand_1_match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_1_cand_1_track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_1_setaside_1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_cand_1_match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_cand_1_track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_setaside_1",
+      "label": "unsupported",
+      "notes": "No citation provided for this claim."
+     },
+     {
+      "claim_id": "c_item_2_setaside_2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_setaside_3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_setaside_4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_item_2_setaside_5",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c_item_1_ans', 'c_item_1_cand_1_match', 'c_item_1_cand_1_track', 'c_item_1_setaside_1', 'c_item_2_ans', 'c_item_2_cand_1_match', 'c_item_2_cand_1_track', 'c_item_2_setaside_1', 'c_item_2_setaside_2', 'c_item_2_setaside_3', 'c_item_2_setaside_4', 'c_item_2_setaside_5']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:47:53+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurate, structured answer. Correctly sets aside non-matching candidates and identifies the single active supplier for each item.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c_001\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_002\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_003\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_004\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_005\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_006\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_007\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_008\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided for Flextronics Shah Alam set aside.\"\n    },\n    {\n      \"claim_id\": \"c_009\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_010\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_011\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c_012\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"u_001\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"u_002\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uEpoJJ6AyjgFyBn4nKudA6AQyhImw03K/d3I02B7pmIRrzqCgg7fzDQmBKnH0pr8eMmipqHMAcE4/bgzKcjRZ0jwA7DDUjj3M21s0GxCGaFrXDTSxpiEju1A5QGZsMnlFZQ/R9cn5e4aIggL5wxk7pqh5XD/zjQu9J5vMWjZYOuUlKcen6eP/9CA/JZlHR5smZVevo6MQQa/L/ZrdHFA6RNVKiwg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6584,
+    "output_tokens": 627,
+    "total_tokens": 7211,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurate, structured answer. Correctly sets aside non-matching candidates and identifies the single active supplier for each item."
+    },
+    "claims": [
+     {
+      "claim_id": "c_001",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_002",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_003",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_004",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_005",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_006",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_007",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_008",
+      "label": "unsupported",
+      "notes": "No citation provided for Flextronics Shah Alam set aside."
+     },
+     {
+      "claim_id": "c_009",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_010",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_011",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c_012",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "u_001",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "u_002",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c_001', 'c_002', 'c_003', 'c_004', 'c_005', 'c_006', 'c_007', 'c_008', 'c_009', 'c_010', 'c_011', 'c_012']",
+    "candidate ids not in the sheet: ['u_001', 'u_002']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "63a14d99dd67a26f4c1a08ec83174afc0d36e184c05208ac73453cdcb65418ab",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurate, structured answer. Correctly sets aside non-matching candidates and identifies the single active supplier for each item."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

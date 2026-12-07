@@ -1,0 +1,135 @@
+{
+ "output": "R34",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:11:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal due to insufficient data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R34-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R34-item1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uvCZV4ym0FVrYbmPV1N5NtwAoRC+9q3imurhoTMYXuZL2WWzRu8g9rXisAXl+JENoNahYBFB4MdyXxbNzHl327fi3dCH+q7gC7ZMTjkfXfAziGKWdeIP74NQ0VLlPEydALlGp4fJCUWucXH/bz8l1g0KLTniG1xZg3X+6gf2UpiSH5nfmWWVXwpRVNkz8Iwx9jYZRnbHp5mMSEHKGKLTTThL+W9w=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 167,
+    "total_tokens": 2133,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal due to insufficient data."
+    },
+    "claims": [
+     {
+      "claim_id": "R34-summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R34-item1-answer",
+      "label": "refusal",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R34-item1-answer', 'R34-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:11:54+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an appropriate fixed refusal due to no relevant input data available.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sm1JONUfo9gxvwP/UI5jBOvYQDwqwWM1YnG9coXhi6X8VrmxwaJZoXo5WhyTMYWl0pECfRSqImLs5Ce4RymrZQGTOLT3vEO4GrwNy+xivklmZ8mKjDepQp0mPY7/GZnWjxQudtxlaiwJqdjonTk99gWV/tKUMAs5cSo0etQ3NNb2ah4B+G2hM19SOwd6na7mj8jfZeGsZgeVM0zq6KHtw0arsduwE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 98,
+    "total_tokens": 2064,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an appropriate fixed refusal due to no relevant input data available."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "36a010bd3e887cbd4c7f0df237a89aeed78297d13b10ac476d2b169d87d9086d",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned an appropriate fixed refusal due to no relevant input data available."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

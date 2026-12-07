@@ -1,0 +1,130 @@
+{
+ "output": "R106",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:58:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to insufficient data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R106-claim-01\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal response: 'I don't have enough data to support that.'\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sT5zURsfzjNT4RQxWjS3vGU1ltbUD6qJ+6FkDRZeJ60Swntboj8AsFTWIFPoe71SoqRpLyXzOKwaSvzBkaFiW7Df7a8zjF99BZ92z/Rdg/e4WV9vxPyVtTZYRq53thbEVMl9HawQ3UVn4dfs7+78tD4RzsbzkUPE5D3fAiNmPjA3wBXwkyNZu/YVKoVQb8IzeGLK0lmOtp2rXiDw09V1MUVsPujhI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1965,
+    "output_tokens": 152,
+    "total_tokens": 2117,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to insufficient data."
+    },
+    "claims": [
+     {
+      "claim_id": "R106-claim-01",
+      "label": "refusal",
+      "notes": "Refusal response: 'I don't have enough data to support that.'"
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R106-claim-01']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:00:24+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to no data provided.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3ulikv9vpdqqkrBEYI6SkCOseqO+sEnSZt87mkCoT6wZu0nsycv3qGDM8+C81SfgWvGMj4iF+TgvhyjOpwGFqtX92AOQM6rKi1tUJzF0Ul2kpzIqEJ0d+NXqKCwTfVhxxtG5vu060eqG2/up3GBT/mcLi32IAWSMI3RrAuupkzY71D/Ye5PEMKNxn5ShWy2OLn77NvlbSezJhVrFV3g1PTsBuLhuX8="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1965,
+    "output_tokens": 95,
+    "total_tokens": 2060,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to no data provided."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "ea3f50aca8664f74a1e9204a2dfba3c16c0e406457197cbad4e7f38c1c06213f",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned an automated refusal due to no data provided."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

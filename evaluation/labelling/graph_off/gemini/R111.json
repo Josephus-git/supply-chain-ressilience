@@ -1,0 +1,83 @@
+{
+ "output": "R111",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:01:38+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal due to no data available.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1963,
+    "output_tokens": 431,
+    "total_tokens": 2394,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 339
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal due to no data available."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "af8a3b0f2a5261b5f40417ce297caceed686a5e3b18278a7ebbc814579cc44a0",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System refusal due to no data available."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

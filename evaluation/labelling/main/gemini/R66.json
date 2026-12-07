@@ -1,0 +1,502 @@
+{
+ "output": "R66",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:37:39+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly notes that the dataset does not contain vessel-level shipping records for CMA CGM Georgia, so it provides a clear refusal on that specific entity while ranking all candidates appropriately based on match, risk, and track record.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R66-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-2-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-3-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-4-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-4-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-4-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-5-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-5-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-5-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-6-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-6-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-6-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-7-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-7-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-7-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-8-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-8-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R66-item-1-cand-8-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R66-item-1-cand-1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-5\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-6\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-7\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R66-item-1-cand-8\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3v2iQvRE5svHUnCTrP4vO9vWUI0UT3E4gGxkGoccpwb/LRkqxRmtV/1sAO/3l78oN1FZ5nJp7kCIh73HK0G3EV1tnuseHUtosiMeMgPLN80+kf+UyxlYmCMY4HxEIe7sR9FsyZsSCezdQsubbWhWJmRnHDIshmTV0scBK6aG/GwYoCkXsYjUXSLn2sW/frOe0r1pCubUgt8ILCUNX7PCGX7f6xY3nA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 11012,
+    "output_tokens": 1647,
+    "total_tokens": 12659,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly notes that the dataset does not contain vessel-level shipping records for CMA CGM Georgia, so it provides a clear refusal on that specific entity while ranking all candidates appropriately based on match, risk, and track record."
+    },
+    "claims": [
+     {
+      "claim_id": "R66-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-2-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-3-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-3-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-3-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-4-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-4-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-4-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-5-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-5-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-5-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-6-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-6-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-6-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-7-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-7-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-7-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-8-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-8-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R66-item-1-cand-8-track",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R66-item-1-cand-1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-5",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-6",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-7",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R66-item-1-cand-8",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R66-item-1-ans', 'R66-item-1-cand-1-match', 'R66-item-1-cand-1-risk-1', 'R66-item-1-cand-1-track', 'R66-item-1-cand-2-match', 'R66-item-1-cand-2-risk-1', 'R66-item-1-cand-2-track', 'R66-item-1-cand-3-match', 'R66-item-1-cand-3-risk-1', 'R66-item-1-cand-3-track', 'R66-item-1-cand-4-match', 'R66-item-1-cand-4-risk-1', 'R66-item-1-cand-4-track', 'R66-item-1-cand-5-match', 'R66-item-1-cand-5-risk-1', 'R66-item-1-cand-5-track', 'R66-item-1-cand-6-match', 'R66-item-1-cand-6-risk-1', 'R66-item-1-cand-6-track', 'R66-item-1-cand-7-match', 'R66-item-1-cand-7-risk-1', 'R66-item-1-cand-7-track', 'R66-item-1-cand-8-match', 'R66-item-1-cand-8-risk-1', 'R66-item-1-cand-8-track', 'R66-summary']",
+    "candidate ids not in the sheet: ['R66-item-1-cand-1', 'R66-item-1-cand-2', 'R66-item-1-cand-3', 'R66-item-1-cand-4', 'R66-item-1-cand-5', 'R66-item-1-cand-6', 'R66-item-1-cand-7', 'R66-item-1-cand-8']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:37:55+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:39:06+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output correctly notes that there is insufficient evidence in the dataset to link any supplier specifically to the vessel Cma Cgm Georgia (though some candidate product lines mention Cma Cgm Virginia), and appropriately ranks candidates based on match relevance and country risk factors.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c0\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c5\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c6\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c7\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c8\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c9\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c10\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c11\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c12\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c13\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c14\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c15\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c16\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c17\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c18\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c19\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c20\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c21\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c22\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c23\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c24\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c25\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item:1:org:vs-industrial-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:flextronics-shah-alam-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:flextronics-shah-alam\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:ihastek-malaysia-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:org:syarikat-sin-kwang-plastic\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sKYFHKDzahq1qS4s+2FsZsoxtBffj3a0KMVNAMqjcl8Bpt8UVEcl2PFTvl/THnSFnAUgXxdgUsmZEz/1aYV4+l+AeKJDCbHA//9UsYtDFnHhrayQ5QdNGWCeUre9DOFlAGuUC2Ns3eysifVHLxwGqhM2tyxftgW/VTR8jvNGHR59P7dMmQOa7ONTpuvrQgAk4FfNihlfAu9dyQjvSItyXD1FQ+FHc="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 11012,
+    "output_tokens": 1422,
+    "total_tokens": 12434,
+    "input_token_details": {
+     "cache_read": 9122
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output correctly notes that there is insufficient evidence in the dataset to link any supplier specifically to the vessel Cma Cgm Georgia (though some candidate product lines mention Cma Cgm Virginia), and appropriately ranks candidates based on match relevance and country risk factors."
+    },
+    "claims": [
+     {
+      "claim_id": "c0",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c5",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c6",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c7",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c8",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c9",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c10",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c11",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c12",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c13",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c14",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c15",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c16",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c17",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c18",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c19",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c20",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c21",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c22",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c23",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c24",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c25",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "item:1:org:vs-industrial-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:flextronics-shah-alam-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:flextronics-shah-alam",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:ihastek-malaysia-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:org:syarikat-sin-kwang-plastic",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c0', 'c1', 'c10', 'c11', 'c12', 'c13', 'c14', 'c15', 'c16', 'c17', 'c18', 'c19', 'c2', 'c20', 'c21', 'c22', 'c23', 'c24', 'c25', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8', 'c9']",
+    "candidate ids not in the sheet: ['item:1:org:flextronics-shah-alam', 'item:1:org:flextronics-shah-alam-sdn-bhd', 'item:1:org:hi-p-philippines-technology-corpora', 'item:1:org:ihastek-malaysia-sdn-bhd', 'item:1:org:kinpo-electronics-philippines-inc', 'item:1:org:syarikat-sin-kwang-plastic', 'item:1:org:vs-industrial-philippines-inc', 'item:1:org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:39:52+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "95fe0d9e5f25d3abbddac5452b83b32c5eed028d380e2e60ecbd22cffa51d150",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output correctly notes that there is insufficient evidence in the dataset to link any supplier specifically to the vessel Cma Cgm Georgia (though some candidate product lines mention Cma Cgm Virginia), and appropriately ranks candidates based on match relevance and country risk factors."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

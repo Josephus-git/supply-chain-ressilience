@@ -1,0 +1,124 @@
+{
+ "output": "R30",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:06:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly points out that the available data does not state which supplier shipped on the vessel Cma Cgm Georgia, appropriately handling the missing vessel data while correctly ranking the candidates based on match, risk, and track record.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C049\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sQGGsEagb/rLZ6rKazk+FQWuGo1xnnmftg3+dfZ19NUHUeCzS9RO7GjaOzrWdbD7ypK7PfXaqnnRdbxeVUWoHiJ2hjzH0Savpunl4H5z/fxeY8KTG74i63W6nUZIcB7tZ1sTZakspA3WcLuMtDLOgb0Zdru9D92XY3jLnTc2HitkdKBHCLPLJ7NEUVP7dWGi2egdH2ZqqIq1J58BunjJZghG2vUfQ="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 10633,
+    "output_tokens": 165,
+    "total_tokens": 10798,
+    "input_token_details": {
+     "cache_read": 1689
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly points out that the available data does not state which supplier shipped on the vessel Cma Cgm Georgia, appropriately handling the missing vessel data while correctly ranking the candidates based on match, risk, and track record."
+    },
+    "claims": [
+     {
+      "claim_id": "C049",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C049"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:56:12+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:56:43+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:58:36+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:00:11+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "fc4330739f803ccbeaf17f902a9a57d4a5760143aa55c2c3719c20d22410f38c",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly points out that the available data does not state which supplier shipped on the vessel Cma Cgm Georgia, appropriately handling the missing vessel data while correctly ranking the candidates based on match, risk, and track record."
+  },
+  "claims": {
+   "C049": {
+    "claim_id": "C049",
+    "label": "supported",
+    "notes": ""
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

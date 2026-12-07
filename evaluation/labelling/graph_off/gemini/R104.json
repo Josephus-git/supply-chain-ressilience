@@ -1,0 +1,298 @@
+{
+ "output": "R104",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:58:48+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly identifies that no candidate suppliers are present in the graph for both items, accurately issues a refusal/country-level response, and faithfully summarizes all provided country-level risks with precise citations.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R104-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal to name a supplier due to lack of candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-1-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"All cited details regarding port closures, critical mineral licensing, and US tariffs match the provided evidence records exactly.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal to name a supplier due to lack of candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"All cited details regarding port closures, critical mineral licensing, and US tariffs match the provided evidence records exactly.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tjRdeZ06EHfmnaBM3bibO7k9xjy4hKPVjsTstnon/2sQw1tf1kIdiEePJ40mgg1GFSZ9cXqtAAZaqpB9BriJ1ztie9zeCTI7w4yI8i3tFfxk+rd9jFJN51KHPCZHcNVyh/8usTc4/S7DjMb/Aza9XWoE3gMBI4hrtQuEPekvvI6fhPTa9BMVUTG+e/uU1BW2eZvklZPxyadl9bBftXWI8qVX4dxoY="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5041,
+    "output_tokens": 357,
+    "total_tokens": 5398,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly identifies that no candidate suppliers are present in the graph for both items, accurately issues a refusal/country-level response, and faithfully summarizes all provided country-level risks with precise citations."
+    },
+    "claims": [
+     {
+      "claim_id": "R104-item-1-answer",
+      "label": "refusal",
+      "notes": "Refusal to name a supplier due to lack of candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-1-note-1",
+      "label": "supported",
+      "notes": "All cited details regarding port closures, critical mineral licensing, and US tariffs match the provided evidence records exactly."
+     },
+     {
+      "claim_id": "R104-item-2-answer",
+      "label": "refusal",
+      "notes": "Refusal to name a supplier due to lack of candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-2-note-1",
+      "label": "supported",
+      "notes": "All cited details regarding port closures, critical mineral licensing, and US tariffs match the provided evidence records exactly."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R104-item-1-answer', 'R104-item-1-note-1', 'R104-item-2-answer', 'R104-item-2-note-1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:59:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly handled the absence of candidates in the graph, outputting the standard refusal / country-level fallback as instructed.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R104-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal due to no candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal due to no candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3ubqDn2c2ShpUURKp5wkhD+E6xSLew8lvm29cQvzDQmBg5t2aVzy1/c221vJGvUS7eaQ/15BN9r2Fs1eUOwvvg7DPGNDE7T91f+oOBzZjT2hmj5JT9nWp0sfCbd4A4FvYhXv989ON/9m/P/LbmeYmS/z6RYXlXHbSzKe6/8fFUKYQ4bjir83OR8s3NZoaBVX9+8bEweiFDcwcRs9bHB2hnMC3yRlg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5041,
+    "output_tokens": 290,
+    "total_tokens": 5331,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly handled the absence of candidates in the graph, outputting the standard refusal / country-level fallback as instructed."
+    },
+    "claims": [
+     {
+      "claim_id": "R104-item-1-answer",
+      "label": "refusal",
+      "notes": "Standard refusal due to no candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-1-cn-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R104-item-2-answer",
+      "label": "refusal",
+      "notes": "Standard refusal due to no candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-2-cn-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R104-item-1-answer', 'R104-item-1-cn-1', 'R104-item-2-answer', 'R104-item-2-cn-1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:59:49+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The answer accurately reflects the lack of candidate suppliers in the data and correctly provides the country-level signals for China as instructed.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R104-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement appropriately used due to no candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by cited country evidence.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement appropriately used due to no candidate suppliers.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by cited country evidence.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uma96VCmK8zupAdAgDH6Bi8T0Tb6f6Ivy6ZPHU+FbaHwFUgwYCAxLqk/Unl+qIVgfxfV7+e3LWVcHr4X0dd/QA0sL6vw0SWtO+KRBEuHKRhgdKeVJ7oZ4f6ZIFMAPcDoHLc5MPptUpOvM0hZl6ooETWz7cGO5pheqBo5NrFxSVvkFBhGlKu+O7tdSMtqLBAyqzua2zzhUgMlzNfHlN1LAAkDjc5Q=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5041,
+    "output_tokens": 308,
+    "total_tokens": 5349,
+    "input_token_details": {
+     "cache_read": 1547
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The answer accurately reflects the lack of candidate suppliers in the data and correctly provides the country-level signals for China as instructed."
+    },
+    "claims": [
+     {
+      "claim_id": "R104-item-1-answer",
+      "label": "refusal",
+      "notes": "Refusal statement appropriately used due to no candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-1-cn-1",
+      "label": "supported",
+      "notes": "Supported by cited country evidence."
+     },
+     {
+      "claim_id": "R104-item-2-answer",
+      "label": "refusal",
+      "notes": "Refusal statement appropriately used due to no candidate suppliers."
+     },
+     {
+      "claim_id": "R104-item-2-cn-1",
+      "label": "supported",
+      "notes": "Supported by cited country evidence."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R104-item-1-answer', 'R104-item-1-cn-1', 'R104-item-2-answer', 'R104-item-2-cn-1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:00:37+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly handled the absence of candidates in the graph, outputting refusal/country_level signals supported by the provided China evidence.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R104-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal to name supplier due to lack of candidate suppliers in graph.\"\n    },\n    {\n      \"claim_id\": \"R104-item-1-country-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately quotes dates, terminals, export licensing, and tariff rates from cited sources.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal to name supplier due to lack of candidate suppliers in graph.\"\n    },\n    {\n      \"claim_id\": \"R104-item-2-country-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately quotes dates, terminals, export licensing, and tariff rates from cited sources.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vLe64Pxw3z17of7m9QICr2/8SUMM0hOWv81Ypuwz21g9lx+E0zNerUIHbGTMCHB7oc5axgSyimssIOGGACoh835sim7yDwng+oRYRhU/D6O5/hBbzwe/OS63+bls9dUq0KMZVFl3eLbXpe61e0+q0wdGb5pgT3o0Scsr7sbWejH9Qxpbacyhlpe4LAiqnGcBiDinrz1L2c5yedZxqV214H0u7S5Q=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5041,
+    "output_tokens": 344,
+    "total_tokens": 5385,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly handled the absence of candidates in the graph, outputting refusal/country_level signals supported by the provided China evidence."
+    },
+    "claims": [
+     {
+      "claim_id": "R104-item-1-answer",
+      "label": "refusal",
+      "notes": "Refusal to name supplier due to lack of candidate suppliers in graph."
+     },
+     {
+      "claim_id": "R104-item-1-country-note-1",
+      "label": "supported",
+      "notes": "Accurately quotes dates, terminals, export licensing, and tariff rates from cited sources."
+     },
+     {
+      "claim_id": "R104-item-2-answer",
+      "label": "refusal",
+      "notes": "Refusal to name supplier due to lack of candidate suppliers in graph."
+     },
+     {
+      "claim_id": "R104-item-2-country-note-1",
+      "label": "supported",
+      "notes": "Accurately quotes dates, terminals, export licensing, and tariff rates from cited sources."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R104-item-1-answer', 'R104-item-1-country-note-1', 'R104-item-2-answer', 'R104-item-2-country-note-1']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "571e0469d64ac94ab3e2e9ad244e39da3031418f25815511a0489e1f7a7a2054",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 3,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "The model correctly handled the absence of candidates in the graph, outputting refusal/country_level signals supported by the provided China evidence."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

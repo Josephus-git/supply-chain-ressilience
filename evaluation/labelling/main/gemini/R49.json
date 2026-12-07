@@ -1,0 +1,124 @@
+{
+ "output": "R49",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:49+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that no candidate suppliers ship with carrier DSVF and lists all candidates in the set-aside section with accurate carrier details from the input.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C065\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by graph:org:v-s-industrial-berhad:carriers (which lists Dhl Express (2)) and match:1:org:v-s-industrial-berhad.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uYsV4pMhDiRVQw6deXikErs3mpK2BB46H8zoVRDR40F7HnKK1Cr1wQTs3P3OKvwckXCHRM1oTHJkpKS9u6wLDCzmk3xfH7qv33vH4G94E9UTU+EGJ8rkSF+NHaUSrzFQS3Op5/Cvb8PHHlMrKA4eqPXW8jZbNj15bWbcHm2F7JBLNjiD2gPptZ05grZ12QCvDO7HsDejwkubNYBPBVgzR/kHzs0g=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6682,
+    "output_tokens": 193,
+    "total_tokens": 6875,
+    "input_token_details": {
+     "cache_read": 1610
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that no candidate suppliers ship with carrier DSVF and lists all candidates in the set-aside section with accurate carrier details from the input."
+    },
+    "claims": [
+     {
+      "claim_id": "C065",
+      "label": "supported",
+      "notes": "Fully supported by graph:org:v-s-industrial-berhad:carriers (which lists Dhl Express (2)) and match:1:org:v-s-industrial-berhad."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C065"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:21:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:21:53+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:22:54+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:24:26+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "f60fe4a55a30cf3d77ba7560dc3d23f1503f73b8f137c6a09a3603e7b925d4e5",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly identifies that no candidate suppliers ship with carrier DSVF and lists all candidates in the set-aside section with accurate carrier details from the input."
+  },
+  "claims": {
+   "C065": {
+    "claim_id": "C065",
+    "label": "supported",
+    "notes": "Fully supported by graph:org:v-s-industrial-berhad:carriers (which lists Dhl Express (2)) and match:1:org:v-s-industrial-berhad."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

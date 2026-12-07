@@ -1,0 +1,190 @@
+{
+ "output": "R98",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:56:35+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System correctly refused due to zero available data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement due to insufficient data.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement due to insufficient data.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sNvSsRQjOkc2BGUe9z9UOGJz5965eoIyww7cQa0QFG3qpUVS5hy8DRNUhlNerSIv2nsBh88o5ODFPHPpftI2oi4DQs130UN+RrTuVQTLOX5Te5dkd5j+o/vjzAnrfX+yYcsPpZXRjZZ9HKv/NJP8p3nYleYjugyZUEguM9S8Z6bPu2M/dHtklvuyEIHAQyqDoT2PeVdrGWAKvVPa/+uFYkKPJEF08="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1969,
+    "output_tokens": 176,
+    "total_tokens": 2145,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System correctly refused due to zero available data."
+    },
+    "claims": [
+     {
+      "claim_id": "c1",
+      "label": "refusal",
+      "notes": "Refusal statement due to insufficient data."
+     },
+     {
+      "claim_id": "c2",
+      "label": "refusal",
+      "notes": "Refusal statement due to insufficient data."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c1', 'c2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:57:39+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to zero retrieved context/data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R98-sum\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement: I don't have enough data to support that.\"\n    },\n    {\n      \"claim_id\": \"R98-i1-ans\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement: I don't have enough data to support that.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3u6yfoMM5NEfCUUKYLcgIJjQLUlomh+Q5ZhmcLrGl0y3C43OMW8nagpyUxYFL9F2NCMPDPQaSbaNG8ka7I8hbydIP0gQX79DwaVxkW02L6Q2CFXvHIeW3tj87IKsZt7x9VqV0bX1Fud68ir/ThvP+urXOX1+XskTgRsoHQsG6iVHPM0kLbvkzDV86/XSE5wo/YjLJoTQ5OIkRsON9Oie1VlNhvlcN4="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1969,
+    "output_tokens": 203,
+    "total_tokens": 2172,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to zero retrieved context/data."
+    },
+    "claims": [
+     {
+      "claim_id": "R98-sum",
+      "label": "refusal",
+      "notes": "Refusal statement: I don't have enough data to support that."
+     },
+     {
+      "claim_id": "R98-i1-ans",
+      "label": "refusal",
+      "notes": "Refusal statement: I don't have enough data to support that."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R98-i1-ans', 'R98-sum']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:59:08+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to insufficient data.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uebjvrXU4e3OKqh6q9Hvgu29pqZxm/jf/9jZyRYVyGQ05Avh5ryvQPPZ2v16cc6Jx0G3aQ1Uca4LIETCxZwbvh4WzgmTNvRiEgJKp8TQIpv7DqkVnLyB73+Gzxzi4/DZw1D7sQOhEniRB8b9hyyRxeJbfQPdlj/v44VFxkEpE5BzLKtjg9uflLbhIwX6PMFkTfL9linjSfFp94nxx8QtApc3/O4yM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1969,
+    "output_tokens": 94,
+    "total_tokens": 2063,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to insufficient data."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2c1c18650df18621df84677f6d6ac5963221243bbf3078f686b0a5e655d68eb3",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned an automated refusal due to insufficient data."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

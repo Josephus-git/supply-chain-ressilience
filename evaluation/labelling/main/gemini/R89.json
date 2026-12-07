@@ -1,0 +1,395 @@
+{
+ "output": "R89",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:51:26+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate output that strictly follows all instructions and correctly answers the question by showing that Ihastek Malaysia Sdn Bhd is listed as a candidate for both items.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R89:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sdPMHnmg9su1PLR3/UX0EgxWgGABZN5nmbWbscojToGhQIwev8gIoXD+PvPKk5rOyXLOOkD9Fe1nR7kPaTzj2gS9az/h1IZAnwmdHPPlXhvWfa+tDFGqnIy7okp1tSOYQt6vl4L7Cj4z0UrQqs3MFG96xD29DXF+sXxVHWT4MMAP820Oki9Yz+PHAdqfWhtfQVeYinplroQ6IYmH4kAZu6becuh4Y="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5810,
+    "output_tokens": 626,
+    "total_tokens": 6436,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate output that strictly follows all instructions and correctly answers the question by showing that Ihastek Malaysia Sdn Bhd is listed as a candidate for both items."
+    },
+    "claims": [
+     {
+      "claim_id": "R89:item:1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:track",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R89:item:1:answer', 'R89:item:1:cand:1:match', 'R89:item:1:cand:1:risk:1', 'R89:item:1:cand:1:risk:2', 'R89:item:1:cand:1:risk:3', 'R89:item:1:cand:1:track', 'R89:item:2:answer', 'R89:item:2:cand:1:match', 'R89:item:2:cand:1:risk:1', 'R89:item:2:cand:1:risk:2', 'R89:item:2:cand:1:risk:3', 'R89:item:2:cand:1:track']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:51:38+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly identifies that Ihastek Malaysia Sdn Bhd is a candidate for both items, accurately summarising product matches, track records, and risk factors.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R89:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:1:cand:1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item:2:cand:1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tXYqEadVQtNVDBbcjWGhTxXCK2+fS1OsAOP9nD/0qln+hQi2dj94mDuclAIPd0fmvlms50RlDh/VZ988gnskkBxq0qlRYhCaX6p62wy4Qc3nd7vIlln38kjYdqrFCDAJZevMb4ST5qfMpsPpFpmKdF+Fgq979vsbCduyoxznqTUUNV+CmBuQXSYu3mGWUzcLdhWOT3VQ3gKxG6pP414fvfchZcuJI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5810,
+    "output_tokens": 634,
+    "total_tokens": 6444,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly identifies that Ihastek Malaysia Sdn Bhd is a candidate for both items, accurately summarising product matches, track records, and risk factors."
+    },
+    "claims": [
+     {
+      "claim_id": "R89:item:1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:1:cand:1:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item:2:cand:1:track_record",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R89:item:1:answer', 'R89:item:1:cand:1:match_reason', 'R89:item:1:cand:1:risk:1', 'R89:item:1:cand:1:risk:2', 'R89:item:1:cand:1:risk:3', 'R89:item:1:cand:1:track_record', 'R89:item:2:answer', 'R89:item:2:cand:1:match_reason', 'R89:item:2:cand:1:risk:1', 'R89:item:2:cand:1:risk:2', 'R89:item:2:cand:1:risk:3', 'R89:item:2:cand:1:track_record']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:51:48+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate, structured responses for both items citing the appropriate evidence and product matches.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R89:item-1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-1:c1:match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-1:c1:risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-1:c1:risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-1:c1:risk-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-1:c1:track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:c1:match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:c1:risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:c1:risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:c1:risk-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R89:item-2:c1:track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uiyNGMjCyBV1FSPsi/CuH/tVG9opXeNl1SDnXBap6nvxzuCn4r1rLsv0CLRRH4GHBfnpgofTAw4/a0L4edO8e8Xf0OhJ4yggyukN+fK0Ue/GclycpOg7fbMTfF9Jwo/loOQm5CsRlSldMH82bqBgyqeeuIBn+TtAdP7up1zRKXFt22OILKU4ACIP46k2Vw/0u+uxtzRzSDMAYLn2cjURyIHjqXp24="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5810,
+    "output_tokens": 601,
+    "total_tokens": 6411,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate, structured responses for both items citing the appropriate evidence and product matches."
+    },
+    "claims": [
+     {
+      "claim_id": "R89:item-1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-1:c1:match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-1:c1:risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-1:c1:risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-1:c1:risk-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-1:c1:track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:c1:match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:c1:risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:c1:risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:c1:risk-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R89:item-2:c1:track",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R89:item-1:answer', 'R89:item-1:c1:match', 'R89:item-1:c1:risk-1', 'R89:item-1:c1:risk-2', 'R89:item-1:c1:risk-3', 'R89:item-1:c1:track', 'R89:item-2:answer', 'R89:item-2:c1:match', 'R89:item-2:c1:risk-1', 'R89:item-2:c1:risk-2', 'R89:item-2:c1:risk-3', 'R89:item-2:c1:track']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:51:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Accurate and clear breakdown. Addresses both items with the available supplier.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3ve7sElRa74B8VFqKDQKigshNz/dLqobQ6zbQ+wDNeatkB7yjjE9isbOVNCmfriI1JIEB3ua62TTDOdHI7w6Fo/77FtHQcQDnzr4JemhdS35LAzEVSg4YqNs41duzLTc83OP1GsV3a4uEmy/oCgdP3uqW4qSo0EWHKB3NbB8YVGa25AyDknRr08jV3Kc4dYGbJ70wadnlos2MgpKvm+JjJNd2kx+w=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5810,
+    "output_tokens": 98,
+    "total_tokens": 5908,
+    "input_token_details": {
+     "cache_read": 1580
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Accurate and clear breakdown. Addresses both items with the available supplier."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "f0bbb4c8e533f0a0e5adb44087047a326554646a7d693512dfb148b60fbe229d",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "Accurate and clear breakdown. Addresses both items with the available supplier."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

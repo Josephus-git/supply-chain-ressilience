@@ -1,0 +1,135 @@
+{
+ "output": "R37",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:11:59+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to lack of input data/model call. Accuracy and relevance are high for an explicit refusal when no data is provided, but actionability, completeness, and insightfulness are at minimum.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R37-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Explicit system refusal due to insufficient data.\"\n    },\n    {\n      \"claim_id\": \"R37-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Explicit system refusal due to insufficient data.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uZJSAiCuQ0nHUFR+9GzB1lzjD787kil9lxvjbu7aa/vYZYrljsrHih8QH3eh6ZIvGrKSNH8MBNQQTHfiA7URkEic3WFSboYty6U3V9hx0AzSKjN6Am4yTM5g+8h6ZETdAyFar7qLeX7ymb/PLVCQZPbeSi9D43jJ2Io6mKqug/dWBtbIxKe8oKOdos9SDf0gmiKaPOYo/pc1madbrfRetfO1NMqQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1953,
+    "output_tokens": 220,
+    "total_tokens": 2173,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to lack of input data/model call. Accuracy and relevance are high for an explicit refusal when no data is provided, but actionability, completeness, and insightfulness are at minimum."
+    },
+    "claims": [
+     {
+      "claim_id": "R37-summary",
+      "label": "refusal",
+      "notes": "Explicit system refusal due to insufficient data."
+     },
+     {
+      "claim_id": "R37-item-1-answer",
+      "label": "refusal",
+      "notes": "Explicit system refusal due to insufficient data."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R37-item-1-answer', 'R37-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:12:51+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned a standard refusal due to insufficient data.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3t8LCH07p1WC6EiWyxzenWf+lsuzx+MwmU2LWbVRYBmzK4MGsamwDrZCSqO9palYeXQjuQW47ATNp3MzT8R6uoUv+S5ZpbHSBTId8MzyWmAHVKvEZJKa9jvBb2uqM5d5Nfr5xG9vXmbMZbvlf4yPsmTHmZTwVeSKcEYLGgsZGDDQOSPL7C8S1IFrL0/8wLb7o1qXZWUsOp+z0ol/dZ4ayRnnGMFvIA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1953,
+    "output_tokens": 94,
+    "total_tokens": 2047,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned a standard refusal due to insufficient data."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "564d1dc011c5f5d201166fc99a23991faf0da2fa98a806425c434e32e81394e9",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned a standard refusal due to insufficient data."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

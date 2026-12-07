@@ -1,0 +1,87 @@
+{
+ "output": "R19",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:11:11+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:12:00+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly ranks suppliers, highlights nuances like weak links, product coverage (Kinpo covers two subheadings under 8516), and handles set-asides appropriately.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3u2o2A3ZR3yJWNr7gx9ux0c/jOPRdZEsxboE17I9EsMnczR1Ow1ZFB6S2CtRtw90hU3VlYFRVhxAFY1nw31iIU4HlPDIWfvfqTlPPNzXSMPpngt15S/olt80tq7jxNAYdxXJjSYUwsIYA7mK1jxkjNr88WiOscT6+VfxCVglkmr9MC16Zr411KkMRcrrXPz3kwO7PGvpDb4x7HfMXeb/SPpzmvTkQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 10742,
+    "output_tokens": 120,
+    "total_tokens": 10862,
+    "input_token_details": {
+     "cache_read": 8856
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly ranks suppliers, highlights nuances like weak links, product coverage (Kinpo covers two subheadings under 8516), and handles set-asides appropriately."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2b27b5730e98c67b58f0ba9bd8cbd51c804a5c1e390a99f68937f28c8990db61",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly ranks suppliers, highlights nuances like weak links, product coverage (Kinpo covers two subheadings under 8516), and handles set-asides appropriately."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

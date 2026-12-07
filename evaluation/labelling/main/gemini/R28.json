@@ -1,0 +1,150 @@
+{
+ "output": "R28",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:54:54+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:55:32+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately extracts details for all three candidates including carriers, shipments, exit ports, and country/port risks, and correctly follows ranking rules based on match precision and volume.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item:1:candidate:org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:candidate:org:syarikat-sin-kwang-plastic\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item:1:candidate:org:syarikat-sin-kwang-plastic-ind-s-b\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tEfqJ6kf2CZPbCcYojZe+QzyLiDWW8YieTQMF+/ofpmdSqjYbNZHX2R7N++tUfzY+tYnfVzNG7W5WpKWHny9QPWJhzLGCqvUfoWSAn2QKUGiKs3Q8PyRK6OvFifFCehRMW9o/QKf1RFxxKpDH3u99xz3dscICg5D/qx9Lyyf/+vY3TVdsIc2bojnlqcC9rueoNZgYxN7TIkrpdNj38e3RXrhetfA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8596,
+    "output_tokens": 305,
+    "total_tokens": 8901,
+    "input_token_details": {
+     "cache_read": 6748
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately extracts details for all three candidates including carriers, shipments, exit ports, and country/port risks, and correctly follows ranking rules based on match precision and volume."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "item:1:candidate:org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:candidate:org:syarikat-sin-kwang-plastic",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item:1:candidate:org:syarikat-sin-kwang-plastic-ind-s-b",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['item:1:candidate:org:syarikat-sin-kwang-plastic', 'item:1:candidate:org:syarikat-sin-kwang-plastic-ind-s-b', 'item:1:candidate:org:syarikat-sin-kwang-plastic-industri']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:57:40+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately answers the question regarding carriers and ongoing reliance, appropriately ranks candidates by product match and volume, and correctly cites figures and risks.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sOz0IbY1yEx/ZEj6PwzJQhz5cgC9NQWaFlyHUrOywCARwuddt3V4y/NaDJKzFj32AlZKtSswlQjWfG9FQOiPUGwbvf/I36D6y/wc/u0N/NvUUtwHv2+F5SJJSdJYoGbzVCiGboPE8U2teSUWisYIsX52vh2TqbNAhCZOKLX3JyWdQqkAN1gSB7/JWMcFFvfdIhCeH9j481Q3kFKBY4rY75i8L8Gw=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8596,
+    "output_tokens": 112,
+    "total_tokens": 8708,
+    "input_token_details": {
+     "cache_read": 6748
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately answers the question regarding carriers and ongoing reliance, appropriately ranks candidates by product match and volume, and correctly cites figures and risks."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "085d90396fed4b66ad24758d8bd15df4a4ce4a21e5676dd01eb7574c7b75ae8e",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output accurately answers the question regarding carriers and ongoing reliance, appropriately ranks candidates by product match and volume, and correctly cites figures and risks."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

@@ -1,0 +1,333 @@
+{
+ "output": "R05",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:11:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately follows all ranking rules, identifies candidate properties, and correctly cites figures.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c-001\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-002\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-003\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-004\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-005\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-006\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-007\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-008\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-009\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited incorrect supplier citations for the set aside reason.\"\n    },\n    {\n      \"claim_id\": \"c-010\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited incorrect supplier citations for the set aside reason.\"\n    },\n    {\n      \"claim_id\": \"c-011\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited incorrect supplier citations for the set aside reason.\"\n    },\n    {\n      \"claim_id\": \"c-012\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"cand-001\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"cand-002\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"cand-003\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3ursonxXzvhNPZB8FC25wj626n6yRbxSF1NHYkwjzFSqO24niE+ibI1rG1SBo6KsSJeuLJ3peqzR56mPWbYbeV/aHzqE6O1abXUzXUu+9GH32zR1Jtp/Yb3puqmuPM0H2C9fP3jB4W7350QuGWe9M7zK5is0hmWh+b68/ccYlVKDE0W60daFv6vrpPdeZAo5/ZiQ4SQUw2JhJvS1I13Jq08sLAxlw=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6478,
+    "output_tokens": 686,
+    "total_tokens": 7164,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately follows all ranking rules, identifies candidate properties, and correctly cites figures."
+    },
+    "claims": [
+     {
+      "claim_id": "c-001",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-002",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-003",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-004",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-005",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-006",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-007",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-008",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-009",
+      "label": "unsupported",
+      "notes": "Cited incorrect supplier citations for the set aside reason."
+     },
+     {
+      "claim_id": "c-010",
+      "label": "unsupported",
+      "notes": "Cited incorrect supplier citations for the set aside reason."
+     },
+     {
+      "claim_id": "c-011",
+      "label": "unsupported",
+      "notes": "Cited incorrect supplier citations for the set aside reason."
+     },
+     {
+      "claim_id": "c-012",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "cand-001",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "cand-002",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "cand-003",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c-001', 'c-002', 'c-003', 'c-004', 'c-005', 'c-006', 'c-007', 'c-008', 'c-009', 'c-010', 'c-011', 'c-012']",
+    "candidate ids not in the sheet: ['cand-001', 'cand-002', 'cand-003']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:11:39+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The overall output is clear, well-structured, and accurate, with good handling of candidates and set-asides.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R05-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"All cited graph nodes support the statement that HI-P suppliers have parent HI-P INTERNATIONAL PTE. LTD. and that org:hi-p-philippines-technology-corpora has 12 shipments ending 2025-06-16.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:1:org:hi-p-philippines-technology-corpora.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the cited graph nodes.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:1:org:hi-p-philippines-technology-corp.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the cited graph nodes.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:1:org:flextronics-technology-penang-sdn.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c3-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by COST-2025-MY-ELECTRICITY-001 and the country graph node.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-c3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the cited graph nodes.\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-s1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier figures (citations flagged not found/wrong scope).\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-s2-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier figure (org:flextronics-technology-penang-sdn).\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-s3-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier figure (org:flextronics-technology-penang-sdn).\"\n    },\n    {\n      \"claim_id\": \"R05-item-1-cn-1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R05-item-1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Track record separates the two HI-P candidates as risk is equal (none).\"\n    },\n    {\n      \"unit_id\": \"R05-item-1-c2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked second due to lower volume/recency.\"\n    },\n    {\n      \"unit_id\": \"R05-item-1-c3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Match/criterion filter correctly places it third.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sicBYVuyFNe9Po6aM7Mxo9Cxb4NYaNndWLuAVClGXtGOqIWRxBFvcT0IqtbXhmihy+yYoMB4+biKdf+f1AoiyYubaa+tJsCcx97dGgK0EMrvmAQEQ1RGMRJZY35NJLh5rux81UlcuCcLu7pkLAuyE3j3xP6pQGe36iKKZZhb976SqkRAKsbSIG2jaEnjbypF1y+gJjITQ5Fudr1wWRrot83pbkBA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6478,
+    "output_tokens": 1014,
+    "total_tokens": 7492,
+    "input_token_details": {
+     "cache_read": 1604
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The overall output is clear, well-structured, and accurate, with good handling of candidates and set-asides."
+    },
+    "claims": [
+     {
+      "claim_id": "R05-item-1-answer",
+      "label": "supported",
+      "notes": "All cited graph nodes support the statement that HI-P suppliers have parent HI-P INTERNATIONAL PTE. LTD. and that org:hi-p-philippines-technology-corpora has 12 shipments ending 2025-06-16."
+     },
+     {
+      "claim_id": "R05-item-1-c1-match",
+      "label": "supported",
+      "notes": "Supported by match:1:org:hi-p-philippines-technology-corpora."
+     },
+     {
+      "claim_id": "R05-item-1-c1-track",
+      "label": "supported",
+      "notes": "Supported by the cited graph nodes."
+     },
+     {
+      "claim_id": "R05-item-1-c2-match",
+      "label": "supported",
+      "notes": "Supported by match:1:org:hi-p-philippines-technology-corp."
+     },
+     {
+      "claim_id": "R05-item-1-c2-track",
+      "label": "supported",
+      "notes": "Supported by the cited graph nodes."
+     },
+     {
+      "claim_id": "R05-item-1-c3-match",
+      "label": "supported",
+      "notes": "Supported by match:1:org:flextronics-technology-penang-sdn."
+     },
+     {
+      "claim_id": "R05-item-1-c3-risk-1",
+      "label": "supported",
+      "notes": "Supported by COST-2025-MY-ELECTRICITY-001 and the country graph node."
+     },
+     {
+      "claim_id": "R05-item-1-c3-track",
+      "label": "supported",
+      "notes": "Supported by the cited graph nodes."
+     },
+     {
+      "claim_id": "R05-item-1-s1-reason",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier figures (citations flagged not found/wrong scope)."
+     },
+     {
+      "claim_id": "R05-item-1-s2-reason",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier figure (org:flextronics-technology-penang-sdn)."
+     },
+     {
+      "claim_id": "R05-item-1-s3-reason",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier figure (org:flextronics-technology-penang-sdn)."
+     },
+     {
+      "claim_id": "R05-item-1-cn-1",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R05-item-1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Track record separates the two HI-P candidates as risk is equal (none)."
+     },
+     {
+      "unit_id": "R05-item-1-c2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked second due to lower volume/recency."
+     },
+     {
+      "unit_id": "R05-item-1-c3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Match/criterion filter correctly places it third."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R05-item-1-answer', 'R05-item-1-c1-match', 'R05-item-1-c1-track', 'R05-item-1-c2-match', 'R05-item-1-c2-track', 'R05-item-1-c3-match', 'R05-item-1-c3-risk-1', 'R05-item-1-c3-track', 'R05-item-1-cn-1', 'R05-item-1-s1-reason', 'R05-item-1-s2-reason', 'R05-item-1-s3-reason']",
+    "candidate ids not in the sheet: ['R05-item-1-c1', 'R05-item-1-c2', 'R05-item-1-c3']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:12:29+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The answer accurately addresses the user's specific prompt regarding Singapore parent companies, correctly ranking the Hi-P entities at the top based on parent registration and shipment track records. It appropriately notes that Flextronics does not specify Singapore registration for FLEX LTD. Minor citation mismatch flags on set-aside entries.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6478,
+    "output_tokens": 1939,
+    "total_tokens": 8417,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 1795
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The answer accurately addresses the user's specific prompt regarding Singapore parent companies, correctly ranking the Hi-P entities at the top based on parent registration and shipment track records. It appropriately notes that Flextronics does not specify Singapore registration for FLEX LTD. Minor citation mismatch flags on set-aside entries."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "d7a73d48e13a96cf7446b2e2d66bd36fea06307ed751f7ab5d6c04cb8b47339e",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The answer accurately addresses the user's specific prompt regarding Singapore parent companies, correctly ranking the Hi-P entities at the top based on parent registration and shipment track records. It appropriately notes that Flextronics does not specify Singapore registration for FLEX LTD. Minor citation mismatch flags on set-aside entries."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

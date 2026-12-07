@@ -1,0 +1,96 @@
+{
+ "output": "R87",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:51:20+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Handles all candidates thoroughly, accurately states link strength and limitations, correctly declares insufficient data for item 2.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F033\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Risk factor consistently explains why it sits above candidate 3 (which has a 10% tariff record), while match reason explains why it sits below candidate 1.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sN41JHnXYL3MKYv21r1kUSnWyWHWq0ViyaS9Gs8Rbm4wWihoyS2T/MbgZrQ9PhtbUqIC083Z8lqa83mrnQfM69rWpH9RsI2VHIYY04DL/7xGAk4r/W0nFCBGJYMTHfoadWR6jmREzobf6tUBdm7FV6fq3rqLZh9Vti0/DoYBJec/7Us3cMSCrgbodJPETGmDOxCCklyVALPUsmYs1B/1q8laYMGA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 19748,
+    "output_tokens": 187,
+    "total_tokens": 19935,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Handles all candidates thoroughly, accurately states link strength and limitations, correctly declares insufficient data for item 2."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F033",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Risk factor consistently explains why it sits above candidate 3 (which has a 10% tariff record), while match reason explains why it sits below candidate 1."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "fc2e34bed4d20e9621d92bde43c0bad94671ddc560d9c398d0b6bdd7d751c388",
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F033"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Handles all candidates thoroughly, accurately states link strength and limitations, correctly declares insufficient data for item 2."
+  },
+  "claims": {},
+  "candidates": {
+   "F033": {
+    "unit_id": "F033",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Risk factor consistently explains why it sits above candidate 3 (which has a 10% tariff record), while match reason explains why it sits below candidate 1."
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

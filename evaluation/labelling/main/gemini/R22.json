@@ -1,0 +1,94 @@
+{
+ "output": "R22",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:48:27+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 4,\n    \"insightfulness\": 4,\n    \"notes\": \"The model provides a very thorough evaluation of all candidates and set-aside options. Small hallucinated citations in the set-aside section do not materially detract from overall usefulness.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C062\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by HAZARD-2025-CN-RAGASA-001 and Wencor M's evidence links/exit ports.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3si/1COao05GIobdibmr8/o1XBPjJOunmlwim7INWtmW5jRMzXNihZNrXydI2xzZVZbkAFJo5UaVIpzSly++aFnDnRf887yTRhtbCDoI9XB4Wag04UdGbdaygWaX9S+E14bMKjZbEvHUNfanFfLPEjnR9bwyQC16OUDzVHjALqV3WPSkXBnYbouUUHG92Wf5qXcrDFZeu/o8wSTi7+KhEiFA8GttQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 20095,
+    "output_tokens": 186,
+    "total_tokens": 20281,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 4,
+     "insightfulness": 4,
+     "notes": "The model provides a very thorough evaluation of all candidates and set-aside options. Small hallucinated citations in the set-aside section do not materially detract from overall usefulness."
+    },
+    "claims": [
+     {
+      "claim_id": "C062",
+      "label": "supported",
+      "notes": "Supported by HAZARD-2025-CN-RAGASA-001 and Wencor M's evidence links/exit ports."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b63464137cd6cb86a89fad6e466ec8f14958fa12c5cc61e6be9fa40223c8957e",
+ "requested": {
+  "claims": [
+   "C062"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 4,
+   "insightfulness": 4,
+   "notes": "The model provides a very thorough evaluation of all candidates and set-aside options. Small hallucinated citations in the set-aside section do not materially detract from overall usefulness."
+  },
+  "claims": {
+   "C062": {
+    "claim_id": "C062",
+    "label": "supported",
+    "notes": "Supported by HAZARD-2025-CN-RAGASA-001 and Wencor M's evidence links/exit ports."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

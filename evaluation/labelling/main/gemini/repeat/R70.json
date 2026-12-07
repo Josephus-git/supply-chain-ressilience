@@ -1,0 +1,103 @@
+{
+ "output": "R70",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:12:26+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:13:06+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately notes that Pte. Ltd. suggests Singapore registration but is not explicitly stated in the graph schema data.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F038\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uEpcnGwiDdnKjIGmv3I4nYSy0cMklLAGvgOYzIF5Y5dxdWJY7XxMccKsgnJm+XCZr0W4ZJzzhsd+2ekJco6x3fqPC+zExggcIf9waeQfROJDrbW6WxwUg6ctAJtSh7QkHssX6ZyyKRl/zYPo+0qWw7A1vyju95vxDbiJE22Eu4+qzZuj1ALpDBT+r2j5eAWx7Tkb9m5FsEe+Quj+uGqiMJuLOZyTY="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6414,
+    "output_tokens": 155,
+    "total_tokens": 6569,
+    "input_token_details": {
+     "cache_read": 1602
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately notes that Pte. Ltd. suggests Singapore registration but is not explicitly stated in the graph schema data."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F038",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2e8a4543a43ad3a19d36401d7660a76c6f64e38252d09a27bbd17fafa47a4915",
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F038"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurately notes that Pte. Ltd. suggests Singapore registration but is not explicitly stated in the graph schema data."
+  },
+  "claims": {},
+  "candidates": {
+   "F038": {
+    "unit_id": "F038",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": ""
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

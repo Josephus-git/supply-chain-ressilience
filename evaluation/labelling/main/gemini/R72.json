@@ -1,0 +1,117 @@
+{
+ "output": "R72",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:45:01+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:45:32+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"Excellent and accurate analysis. Properly identified the single air-purifier supplier and ranked/set aside all candidates strictly according to the rules and data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C025\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately describes TARIFF-2026-US-GLOBAL-122 dates and link strength.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F001\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Matches the cited shipment matched products showing generic spares compared to air purifiers for candidate 1.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vZKQZh2+ZXOKD+SYH2HL/ygd0nP3Qus0jSjyKNXLbnpKvwEvD0zIqKqOwmSo0ERP2P/122MYHWFiKYahKZdAeJ4Y6sKC+/l0J6Fk+GRSjGvOwFrvWzeb/B192G6CXoPqO0Qb+kXWdIAGq+YRp2IjrziCEMOBfa5i5Y+nzKkXS+7bcWwrll+X39lsJ0PGNOJZs+RsX89kv/TSOlAOleD3dpoDrgqA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 12918,
+    "output_tokens": 240,
+    "total_tokens": 13158,
+    "input_token_details": {
+     "cache_read": 11005
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "Excellent and accurate analysis. Properly identified the single air-purifier supplier and ranked/set aside all candidates strictly according to the rules and data."
+    },
+    "claims": [
+     {
+      "claim_id": "C025",
+      "label": "supported",
+      "notes": "Accurately describes TARIFF-2026-US-GLOBAL-122 dates and link strength."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "F001",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Matches the cited shipment matched products showing generic spares compared to air purifiers for candidate 1."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "360ed4bbc35e2d67304d8217fb591b8278a1155d7331c8df7a30d8ddf08ab04a",
+ "requested": {
+  "claims": [
+   "C025"
+  ],
+  "candidates": [
+   "F001"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "Excellent and accurate analysis. Properly identified the single air-purifier supplier and ranked/set aside all candidates strictly according to the rules and data."
+  },
+  "claims": {
+   "C025": {
+    "claim_id": "C025",
+    "label": "supported",
+    "notes": "Accurately describes TARIFF-2026-US-GLOBAL-122 dates and link strength."
+   }
+  },
+  "candidates": {
+   "F001": {
+    "unit_id": "F001",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Matches the cited shipment matched products showing generic spares compared to air purifiers for candidate 1."
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

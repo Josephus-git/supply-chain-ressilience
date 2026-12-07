@@ -1,0 +1,183 @@
+{
+ "output": "R61",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:33:47+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 3,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accuracy is docked because the model hallucinated citation IDs (`...:evidence_links`) that do not exist in the context.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R61:summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:answer\",\n      \"label\": \"partial\",\n      \"notes\": \"Cited evidence_links citation id was not found.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c1:risk1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation id graph:org:hi-p-philippines-technology-corpora:evidence_links is not found.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c2:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c2:risk1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation id graph:org:hi-p-philippines-technology-corp:evidence_links is not found.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:c2:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:set_aside1:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:set_aside2:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:set_aside3:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R61:item1:set_aside4:reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R61:item1:country_note1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R61:item1:c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R61:item1:c2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3t8AcTukWSUIKiJWkCL0iEniAe7Hg8iAjn0UxLdMj6qRi22VOBskJLunu+G2PjibE4FK0UUTpvq1pQltDi+FboP5u7DW5j9JqBXKK103L0kSd4JLcniib9e4VAFVRkdUIbDQQMTifceUt4mFvwsRN973yJQditJDkbynCBpLwqF+PN2noGIWb05Q37ESY1jzrE64LFohUII7lR/ubi9otjWlArVi84="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6216,
+    "output_tokens": 828,
+    "total_tokens": 7044,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 3,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accuracy is docked because the model hallucinated citation IDs (`...:evidence_links`) that do not exist in the context."
+    },
+    "claims": [
+     {
+      "claim_id": "R61:summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:answer",
+      "label": "partial",
+      "notes": "Cited evidence_links citation id was not found."
+     },
+     {
+      "claim_id": "R61:item1:c1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:c1:risk1",
+      "label": "unsupported",
+      "notes": "Citation id graph:org:hi-p-philippines-technology-corpora:evidence_links is not found."
+     },
+     {
+      "claim_id": "R61:item1:c1:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:c2:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:c2:risk1",
+      "label": "unsupported",
+      "notes": "Citation id graph:org:hi-p-philippines-technology-corp:evidence_links is not found."
+     },
+     {
+      "claim_id": "R61:item1:c2:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:set_aside1:reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R61:item1:set_aside2:reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R61:item1:set_aside3:reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R61:item1:set_aside4:reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R61:item1:country_note1",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R61:item1:c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R61:item1:c2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R61:item1:answer', 'R61:item1:c1:match_reason', 'R61:item1:c1:risk1', 'R61:item1:c1:track_record', 'R61:item1:c2:match_reason', 'R61:item1:c2:risk1', 'R61:item1:c2:track_record', 'R61:item1:country_note1', 'R61:item1:set_aside1:reason', 'R61:item1:set_aside2:reason', 'R61:item1:set_aside3:reason', 'R61:item1:set_aside4:reason', 'R61:summary']",
+    "candidate ids not in the sheet: ['R61:item1:c1', 'R61:item1:c2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:34:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:35:46+00:00",
+   "error": "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:42:15+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "39e2045cb102f1877ffd9418a5e6630e008b4ddea4fd37163e45bcc62ded4f16",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 3,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accuracy is docked because the model hallucinated citation IDs (`...:evidence_links`) that do not exist in the context."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

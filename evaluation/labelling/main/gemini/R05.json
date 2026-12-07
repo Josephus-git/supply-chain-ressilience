@@ -1,0 +1,83 @@
+{
+ "output": "R05",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:29:54+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately processes all candidates, properly sets aside those without shipment history, and clearly differentiates between the candidates based on match fit and shipment history.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6478,
+    "output_tokens": 1096,
+    "total_tokens": 7574,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 983
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately processes all candidates, properly sets aside those without shipment history, and clearly differentiates between the candidates based on match fit and shipment history."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "d7a73d48e13a96cf7446b2e2d66bd36fea06307ed751f7ab5d6c04cb8b47339e",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output accurately processes all candidates, properly sets aside those without shipment history, and clearly differentiates between the candidates based on match fit and shipment history."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

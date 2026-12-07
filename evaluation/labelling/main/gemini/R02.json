@@ -1,0 +1,80 @@
+{
+ "output": "R02",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:29:54+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The answer accurately addresses the single-candidate situation and reflects the weak link strength/limitations of the evidence correctly.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tiLA7kNK8e2IxhDZtSYxta8KfBVsYVlxIRfyBRRYehMgmR/TeE0rWKM9FtlE0nxKzyMI8vX0jZZA5lcUiohnuK6VQsd3jioYMaKghQ65FUD6HHndrK3DPP9SI/WaB+sDGHMo+MLsrughYlsdQ/ko48/lFm3vtykIFBzAouveZxGRLcxa3jsVRUe4KKIJlzJTr/G3ArkBeh58SlwVkEZlAlzVLr8g=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4699,
+    "output_tokens": 107,
+    "total_tokens": 4806,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The answer accurately addresses the single-candidate situation and reflects the weak link strength/limitations of the evidence correctly."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "1aa548f2a7409e5bfc9914f6e807ef0571f893590a2bfb44e82be8b9a7c744c4",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "The answer accurately addresses the single-candidate situation and reflects the weak link strength/limitations of the evidence correctly."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

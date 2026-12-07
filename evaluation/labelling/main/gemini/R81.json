@@ -1,0 +1,80 @@
+{
+ "output": "R81",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:49:50+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good handling of set-aside candidates and ranking rules. One hallucinated citation ID in the summary slightly lowers accuracy.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3usmoD3KwOF2j8OtIUSUS6O5ahBlcl+Ug28aXLwT20cSXbagIcDzghNyYevpb8PPt+bA9s/qV3FRvNQBW2+HzhSO7IOpNvO4KtXMx7VRa+isD9YQbHpwd5157yEWEV1FijPsqMiZkIzcfTDYT63wY6itS3trjWs4cjyyhJYST5iJS/OzpPLdlWJUCM28rb0IzdxYhV2mPLyqy+TMTd7zr1DOYpBSVY="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7179,
+    "output_tokens": 107,
+    "total_tokens": 7286,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good handling of set-aside candidates and ranking rules. One hallucinated citation ID in the summary slightly lowers accuracy."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "93b9c8327bbf72f08bbfd7d678f80d0ef55c2f90826faa0d59946a24ba5e1750",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Good handling of set-aside candidates and ranking rules. One hallucinated citation ID in the summary slightly lowers accuracy."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

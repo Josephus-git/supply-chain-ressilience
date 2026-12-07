@@ -1,0 +1,178 @@
+{
+ "output": "R67",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:38:14+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:38:44+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:39:47+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"One citation ID error in set-aside 2 (cited hi-p last_arrival instead of kinpo or item data), but overall analysis is clear, accurate, and actionable.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R67-answer-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-1-risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-set_aside-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-set_aside-2\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation graph:org:hi-p-philippines-technology-corp:last_arrival is for a different supplier than Kinpo Electronics Philippines.\"\n    },\n    {\n      \"claim_id\": \"R67-cand-2-country_notes-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R67-item-1-candidate-1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R67-item-1-candidate-2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3utiNbuBcdBdP2oQuVdLTefdhuO0pkIxY7SjdQrYLVJyP4q5a4Og2KE56+LHV+tZa38sqFc9T/M7oK1aEvp+/AN2M3nPbrHv5f/7G5SgUr2jQohFp3gyAk/dSxAfbndqVtmDqPJz3pa4DNMxQIz4CnIqqDuSXxV3zIYXDKdngFgJQXAr2r2cKEKtdKkxY+elECB8omPF3eh/kcOEw6rf/+ZB9/a1g=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7313,
+    "output_tokens": 745,
+    "total_tokens": 8058,
+    "input_token_details": {
+     "cache_read": 5497
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "One citation ID error in set-aside 2 (cited hi-p last_arrival instead of kinpo or item data), but overall analysis is clear, accurate, and actionable."
+    },
+    "claims": [
+     {
+      "claim_id": "R67-answer-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-1-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-1-risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-1-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-set_aside-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R67-cand-2-set_aside-2",
+      "label": "unsupported",
+      "notes": "Citation graph:org:hi-p-philippines-technology-corp:last_arrival is for a different supplier than Kinpo Electronics Philippines."
+     },
+     {
+      "claim_id": "R67-cand-2-country_notes-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R67-item-1-candidate-1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R67-item-1-candidate-2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R67-answer-1', 'R67-cand-1-match_reason', 'R67-cand-1-risk-1', 'R67-cand-1-risk-2', 'R67-cand-1-track_record', 'R67-cand-2-country_notes-1', 'R67-cand-2-match_reason', 'R67-cand-2-risk-1', 'R67-cand-2-risk-2', 'R67-cand-2-set_aside-1', 'R67-cand-2-set_aside-2', 'R67-cand-2-track_record']",
+    "candidate ids not in the sheet: ['R67-item-1-candidate-1', 'R67-item-1-candidate-2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:40:09+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "84ffbea6700333ceaf9a1b36e794a30583a80e8b90286c61ad8b031c1abf601e",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "One citation ID error in set-aside 2 (cited hi-p last_arrival instead of kinpo or item data), but overall analysis is clear, accurate, and actionable."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

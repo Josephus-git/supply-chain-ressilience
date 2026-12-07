@@ -1,0 +1,113 @@
+{
+ "output": "R31",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:07:00+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"Excellent run. Accurate Refusal on carrier-specific risks per Rule 1, precise citations, appropriate setting aside of non-PH suppliers sharing the parent company.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 9647,
+    "output_tokens": 681,
+    "total_tokens": 10328,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 565
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "Excellent run. Accurate Refusal on carrier-specific risks per Rule 1, precise citations, appropriate setting aside of non-PH suppliers sharing the parent company."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:58:12+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:58:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:59:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:01:16+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "22017a7d7c20ab0e5e3bbd97be4b9679d46a8311003cc7c049e9f7b2b14df505",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "Excellent run. Accurate Refusal on carrier-specific risks per Rule 1, precise citations, appropriate setting aside of non-PH suppliers sharing the parent company."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

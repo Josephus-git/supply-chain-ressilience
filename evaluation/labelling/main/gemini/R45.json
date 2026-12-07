@@ -1,0 +1,286 @@
+{
+ "output": "R45",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:18+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C045\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:flextronics-shah-alam-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:hip-philipines-technology-corp\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tf/G7qEZxhqufbTnunNm01nknoJKWcyqqPdTUy3OR0RXaCOKafBm04hDCkrCEEZYh+qYzOYrcl6eNzz8PEshtdKRwi2/fuggY8VcKmLBmMbTgPq/3TgnWTJkOflHQmaJtFq7kBgGjGfvL1GLK74jw7ZxkGBFN+3HmUFoaTRssaI2UhUAzhANU7uJ9n1aplr/a4qbgNCHWGdl0NEzhgkqL1G/lRtjM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 18246,
+    "output_tokens": 393,
+    "total_tokens": 18639,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": ""
+    },
+    "claims": [
+     {
+      "claim_id": "C045",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:flextronics-shah-alam-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:hip-philipines-technology-corp",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['org:flextronics-shah-alam-sdn-bhd', 'org:hip-philipines-technology-corp', 'org:kinpo-electronics-philippines-inc', 'org:syarikat-sin-kwang-plastic-industri', 'org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:08:50+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output covers both items thoroughly, correctly refraining from answering item 2 due to insufficient data. It properly ranks candidates according to the priority rules.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C045\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by the linked evidence records and supplier exit port details.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:flextronics-shah-alam-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:hip-philipines-technology-corp\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uaZSLzISIHm5tZoQfMsQ+MGDBzAFbZ1S+yGUTyhXMARJaM91acXuYXTlVe0wNsUuU3/0uwKYk5V0Jbw6GWvkOXWfwUG1r0aa6+4/N6LOecc6g5AyJBMXAOjvJdl9ChX5D9JjJhfqUfdvI1K0YUGxReIByZoPBC5NcfBGmdDy6JR/yAfshD3VQ4QTX+XGcY3hrKTsROMm1J5IlUisYOyd3ioRfqAzY="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 18246,
+    "output_tokens": 435,
+    "total_tokens": 18681,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output covers both items thoroughly, correctly refraining from answering item 2 due to insufficient data. It properly ranks candidates according to the priority rules."
+    },
+    "claims": [
+     {
+      "claim_id": "C045",
+      "label": "supported",
+      "notes": "Supported by the linked evidence records and supplier exit port details."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:flextronics-shah-alam-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:hip-philipines-technology-corp",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['org:flextronics-shah-alam-sdn-bhd', 'org:hip-philipines-technology-corp', 'org:kinpo-electronics-philippines-inc', 'org:syarikat-sin-kwang-plastic-industri', 'org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:09:35+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately assesses suppliers based on product matches and port-specific risks (e.g., identifying Hi-P's specific exposure to Nansha). Minor automatic citation check mismatches on candidate citations in set-asides do not impact overall quality.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C045\",\n      \"label\": \"supported\",\n      \"notes\": \"The cited sources (PORT-2025-CN-RAGASA-001 and HAZARD-2025-CN-RAGASA-001) link to Shanghai via port_country and represent weak links as stated.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sfLdGM/6tFEFSWIt1Fo2tg44uDgLV16wo3o4qv0JXBaTjd8L8/W7DjIa+wg+T8fJiQB9z4gK4OuVI6Mcud/ZaVngjajRGegpnPTnRybwFk+gM6qWm0KFz95iEOs7i3l19vKD4nlkIUPYXVVjW4WrJ3n1Lgs3ADAXeH2TfYshXgEzE4/0XFR3LQrF+jWtzgr3OYirXLS4vCx9EMgKHHf/+u1UfCiA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 18246,
+    "output_tokens": 225,
+    "total_tokens": 18471,
+    "input_token_details": {
+     "cache_read": 16294
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately assesses suppliers based on product matches and port-specific risks (e.g., identifying Hi-P's specific exposure to Nansha). Minor automatic citation check mismatches on candidate citations in set-asides do not impact overall quality."
+    },
+    "claims": [
+     {
+      "claim_id": "C045",
+      "label": "supported",
+      "notes": "The cited sources (PORT-2025-CN-RAGASA-001 and HAZARD-2025-CN-RAGASA-001) link to Shanghai via port_country and represent weak links as stated."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C045"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:16:36+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:17:08+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:18:15+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:19:49+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "1df92192ee302ba2f0282dacfba7dc5371df7f562189d1207825230ca9f23347",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurately assesses suppliers based on product matches and port-specific risks (e.g., identifying Hi-P's specific exposure to Nansha). Minor automatic citation check mismatches on candidate citations in set-asides do not impact overall quality."
+  },
+  "claims": {
+   "C045": {
+    "claim_id": "C045",
+    "label": "supported",
+    "notes": "The cited sources (PORT-2025-CN-RAGASA-001 and HAZARD-2025-CN-RAGASA-001) link to Shanghai via port_country and represent weak links as stated."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

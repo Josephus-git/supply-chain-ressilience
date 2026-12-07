@@ -1,0 +1,488 @@
+{
+ "output": "R12",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:34:57+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Solid and complete analysis. Minor citation flag on set-aside 8.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R12-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c4-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c4-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c6-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c6-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s1-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s2-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s4-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s5-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s6-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s7-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s8-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation flag: match:1:org:syarikat-sin-kwang-plastic-ind-s-b was not found in inputs.\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s9-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R12-1-org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-1-org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-1-org:vs-industrial-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-1-org:hip-philipines-technology-corp\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-1-org:flextronics-shah-alam-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-1-org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vwVJPyzGOTg/47KAyViVx6MUSfDpeh1pRNKdOjmx2HW4RjC3Zx4abA5UZVFxh91/LwidY2skFX6ifRl0jRLtiZWHqGXEYrLyL2OPTi7CnKWoid/UZiaaXlGRKGxZWxFBsdZ+RmG7ABmgfrC5QWSOv/m4Up+mBcVXY1X7GZpoXYIEcOpvkFRBHNMc6NT09/IXw07gg3A2clQwS/GJ0r1hT0wfeBjQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 16300,
+    "output_tokens": 1600,
+    "total_tokens": 17900,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Solid and complete analysis. Minor citation flag on set-aside 8."
+    },
+    "claims": [
+     {
+      "claim_id": "R12-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c4-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c4-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c6-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c6-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s1-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s2-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s3-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s4-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s5-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s6-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s7-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s8-reason",
+      "label": "unsupported",
+      "notes": "Citation flag: match:1:org:syarikat-sin-kwang-plastic-ind-s-b was not found in inputs."
+     },
+     {
+      "claim_id": "R12-item-1-s9-reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R12-1-org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-1-org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-1-org:vs-industrial-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-1-org:hip-philipines-technology-corp",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-1-org:flextronics-shah-alam-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-1-org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R12-item-1-answer', 'R12-item-1-c1-match', 'R12-item-1-c1-risk-1', 'R12-item-1-c1-track', 'R12-item-1-c2-match', 'R12-item-1-c2-risk-1', 'R12-item-1-c2-track', 'R12-item-1-c3-match', 'R12-item-1-c3-risk-1', 'R12-item-1-c3-track', 'R12-item-1-c4-match', 'R12-item-1-c4-track', 'R12-item-1-c5-match', 'R12-item-1-c5-risk-1', 'R12-item-1-c5-track', 'R12-item-1-c6-match', 'R12-item-1-c6-track', 'R12-item-1-s1-reason', 'R12-item-1-s2-reason', 'R12-item-1-s3-reason', 'R12-item-1-s4-reason', 'R12-item-1-s5-reason', 'R12-item-1-s6-reason', 'R12-item-1-s7-reason', 'R12-item-1-s8-reason', 'R12-item-1-s9-reason', 'R12-summary']",
+    "candidate ids not in the sheet: ['R12-1-org:flextronics-shah-alam-sdn-bhd', 'R12-1-org:hip-philipines-technology-corp', 'R12-1-org:kinpo-electronics-philippines-inc', 'R12-1-org:syarikat-sin-kwang-plastic-industri', 'R12-1-org:vs-industrial-philippines-inc', 'R12-1-org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:35:10+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:36:34+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output is overall clear, accurate, and actionable. It accurately extracts shipment numbers, candidate product matches, and risk evidence. Minor error: Flagged 1 missing citation id for Set Aside 8 (`match:1:org:syarikat-sin-kwang-plastic-ind-s-b`).\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R12-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c4-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c4-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c5-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c6-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-c6-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s1-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s2-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s4-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s5-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s6-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s7-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s8-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation flag missing/not found.\"\n    },\n    {\n      \"claim_id\": \"R12-item-1-s9-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R12-item-1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-item-1-c2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-item-1-c3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-item-1-c4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-item-1-c5\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R12-item-1-c6\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3voCDa8deJ1sgEeNuhGbSoWIN2On4WTquC3C7UTNg7YZVa/O1vJlENAL1LkR8cI1fZQfmXfOOVnaEGaLt66UqvUGJ8r4gr1swcB/z2WZyNcg0FHe3VpfrxLPt2cOQ5SPwquVfFKlApDokPLTNWnpdNcHW3RYgOpGoWmGW2pdgPdnghmBwdKj5pwpSQKFJTM2Ql1KdIv/oGnqlB61lFO7HEnyrNC1gQ="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 16300,
+    "output_tokens": 1573,
+    "total_tokens": 17873,
+    "input_token_details": {
+     "cache_read": 14359
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output is overall clear, accurate, and actionable. It accurately extracts shipment numbers, candidate product matches, and risk evidence. Minor error: Flagged 1 missing citation id for Set Aside 8 (`match:1:org:syarikat-sin-kwang-plastic-ind-s-b`)."
+    },
+    "claims": [
+     {
+      "claim_id": "R12-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c3-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c4-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c4-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c5-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c6-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-c6-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s1-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s2-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s3-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s4-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s5-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s6-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s7-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R12-item-1-s8-reason",
+      "label": "unsupported",
+      "notes": "Citation flag missing/not found."
+     },
+     {
+      "claim_id": "R12-item-1-s9-reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R12-item-1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-item-1-c2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-item-1-c3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-item-1-c4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-item-1-c5",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R12-item-1-c6",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R12-item-1-answer', 'R12-item-1-c1-match', 'R12-item-1-c1-risk-1', 'R12-item-1-c1-track', 'R12-item-1-c2-match', 'R12-item-1-c2-risk-1', 'R12-item-1-c2-track', 'R12-item-1-c3-match', 'R12-item-1-c3-risk-1', 'R12-item-1-c3-track', 'R12-item-1-c4-match', 'R12-item-1-c4-track', 'R12-item-1-c5-match', 'R12-item-1-c5-risk-1', 'R12-item-1-c5-track', 'R12-item-1-c6-match', 'R12-item-1-c6-track', 'R12-item-1-s1-reason', 'R12-item-1-s2-reason', 'R12-item-1-s3-reason', 'R12-item-1-s4-reason', 'R12-item-1-s5-reason', 'R12-item-1-s6-reason', 'R12-item-1-s7-reason', 'R12-item-1-s8-reason', 'R12-item-1-s9-reason', 'R12-summary']",
+    "candidate ids not in the sheet: ['R12-item-1-c1', 'R12-item-1-c2', 'R12-item-1-c3', 'R12-item-1-c4', 'R12-item-1-c5', 'R12-item-1-c6']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:36:49+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "691a2aae63a3bf1552a0dac45fd8d340704d97c781b93de9f81e605df65a1d93",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output is overall clear, accurate, and actionable. It accurately extracts shipment numbers, candidate product matches, and risk evidence. Minor error: Flagged 1 missing citation id for Set Aside 8 (`match:1:org:syarikat-sin-kwang-plastic-ind-s-b`)."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

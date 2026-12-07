@@ -1,0 +1,416 @@
+{
+ "output": "R29",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:06:41+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model thoroughly evaluates the candidates against the window and risk criteria. However, it halluncinates unprovided candidate IDs in the set-aside section, leading to minor accuracy degradation.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R29-summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-ans-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c1-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c2-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c3-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c3-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c3-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c4-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c4-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c4-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c5-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c5-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c5-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c6-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c6-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c6-r2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c6-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c7-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c7-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c7-r2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c7-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c8-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c8-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c8-r2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c8-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c9-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c9-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-c9-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-5\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-6\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R29-sa-7\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation not found\"\n    },\n    {\n      \"claim_id\": \"R29-sa-8\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation not found\"\n    },\n    {\n      \"claim_id\": \"R29-sa-9\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation not found\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R29-item-1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c5\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c6\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c7\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c8\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R29-item-1-c9\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vA8KzzkDmjN0eGvqvBI8QTI/LghM+JQ9A+4lgdiHw5HYgnCvAmlX7ZhiW3mEmi9qB/hAI55ZN4QenMN8OjDTfXGlBxHWDClloC2K45Xnc9eUqi7CtjB5GboESPnJqzosyt2wy3tsmuJ/w8/0kc25q4GS1mwfv63dQGqG9bi8jIt3h8FE1x1l39+Cl1t0oJkthOU3y79utc30sGSXLPcbauPU0BX+c="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 21058,
+    "output_tokens": 2117,
+    "total_tokens": 23175,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model thoroughly evaluates the candidates against the window and risk criteria. However, it halluncinates unprovided candidate IDs in the set-aside section, leading to minor accuracy degradation."
+    },
+    "claims": [
+     {
+      "claim_id": "R29-summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-ans-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c1-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c2-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c3-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c3-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c3-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c4-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c4-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c4-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c5-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c5-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c5-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c6-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c6-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c6-r2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c6-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c7-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c7-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c7-r2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c7-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c8-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c8-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c8-r2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c8-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c9-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c9-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-c9-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-5",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-6",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R29-sa-7",
+      "label": "unsupported",
+      "notes": "Citation not found"
+     },
+     {
+      "claim_id": "R29-sa-8",
+      "label": "unsupported",
+      "notes": "Citation not found"
+     },
+     {
+      "claim_id": "R29-sa-9",
+      "label": "unsupported",
+      "notes": "Citation not found"
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R29-item-1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c5",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c6",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c7",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c8",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R29-item-1-c9",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R29-ans-answer', 'R29-c1-match', 'R29-c1-r1', 'R29-c1-track', 'R29-c2-match', 'R29-c2-r1', 'R29-c2-track', 'R29-c3-match', 'R29-c3-r1', 'R29-c3-track', 'R29-c4-match', 'R29-c4-r1', 'R29-c4-track', 'R29-c5-match', 'R29-c5-r1', 'R29-c5-track', 'R29-c6-match', 'R29-c6-r1', 'R29-c6-r2', 'R29-c6-track', 'R29-c7-match', 'R29-c7-r1', 'R29-c7-r2', 'R29-c7-track', 'R29-c8-match', 'R29-c8-r1', 'R29-c8-r2', 'R29-c8-track', 'R29-c9-match', 'R29-c9-r1', 'R29-c9-track', 'R29-sa-1', 'R29-sa-2', 'R29-sa-3', 'R29-sa-4', 'R29-sa-5', 'R29-sa-6', 'R29-sa-7', 'R29-sa-8', 'R29-sa-9', 'R29-summary']",
+    "candidate ids not in the sheet: ['R29-item-1-c1', 'R29-item-1-c2', 'R29-item-1-c3', 'R29-item-1-c4', 'R29-item-1-c5', 'R29-item-1-c6', 'R29-item-1-c7', 'R29-item-1-c8', 'R29-item-1-c9']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:07:40+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 4,\n    \"insightfulness\": 4,\n    \"notes\": \"The output thoroughly evaluates all candidates and set-asides, clearly highlighting active suppliers in the window and calling out relevant risks.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tbKHAJITkjX1doTiSMdxj8ipES10AvYaZdK9+furk8AF80K1pJlSvEyVEKH4AvgDbbGySx+WItmqSwISHj1VJtXwhJlI7VxbmXgBhuEG7sh++9L6ocV8ZMEf2B0h3ieZtF1m2+0tY0gf82unLjO745TP53j5X4t0rflJOUMQwKZaQXSeR6nzEAPBSWUJMZw5BM6Fzuv6JIK4ibqAS2Yr42awWXwA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 21058,
+    "output_tokens": 109,
+    "total_tokens": 21167,
+    "input_token_details": {
+     "cache_read": 19092
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 4,
+     "insightfulness": 4,
+     "notes": "The output thoroughly evaluates all candidates and set-asides, clearly highlighting active suppliers in the window and calling out relevant risks."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:55:47+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:56:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:57:26+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:58:57+00:00",
+   "error": "ConnectError: [Errno -3] Temporary failure in name resolution",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "1afdad4793da2510c0c346d40d1d30d91a6447ec4d7a5ce1143575f9f25cfccd",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 4,
+   "insightfulness": 4,
+   "notes": "The output thoroughly evaluates all candidates and set-asides, clearly highlighting active suppliers in the window and calling out relevant risks."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

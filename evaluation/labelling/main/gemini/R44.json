@@ -1,0 +1,120 @@
+{
+ "output": "R44",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:12+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:08:43+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that destination ports like Tacoma are absent from the provided data, handles the refusal rule accurately for Tacoma while still answering the supplier ranking based on product match, risk, and volume.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 12741,
+    "output_tokens": 938,
+    "total_tokens": 13679,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 815
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that destination ports like Tacoma are absent from the provided data, handles the refusal rule accurately for Tacoma while still answering the supplier ranking based on product match, risk, and volume."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:16:14+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:16:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:17:47+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:19:21+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "88bcaec634491190f7bfbe6d003ddd585abb4aae36bdbe9893db322aea7255c9",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly identifies that destination ports like Tacoma are absent from the provided data, handles the refusal rule accurately for Tacoma while still answering the supplier ranking based on product match, risk, and volume."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}
