@@ -74,7 +74,10 @@ def parse_output(rnd: str, run: str) -> dict:
         rest = given[m.end():].lstrip()
         if rest.startswith(("[", "{")):
             data[m.group(1)] = dec.raw_decode(rest)[0]
-    out = {"as_of": as_of.group(1) if as_of else "", "answer": answer.strip(), "given": given.strip(), "data": data}
+    q = text.split("## The answer")[0].split("## The question", 1)[-1]
+    question = re.search(r"\*\*Question:\*\*\s*(.+)", q)
+    out = {"as_of": as_of.group(1) if as_of else "", "question": question.group(1).strip() if question else "",
+           "answer": answer.strip(), "given": given.strip(), "data": data}
     _cache[key] = out
     return out
 
@@ -159,13 +162,25 @@ def resolve(cite: str, subject: str, d: dict) -> dict:
     return out
 
 
-def item_candidates(answer: str, item: int) -> list[str]:
+def item_block(answer: str, item: int) -> str:
     blocks = re.split(r"^### ", answer, flags=re.M)
     block = next((b for b in blocks if b.startswith(f"Item {item}:")), None)
     if block is None:
         block = next((b for b in blocks if b.startswith("Answer to the question")), "")
-    parts = re.split(r"^(?=\*\*Candidate \d+:)", block, flags=re.M)[1:]
+    return block
+
+
+def item_candidates(answer: str, item: int) -> list[str]:
+    parts = re.split(r"^(?=\*\*Candidate \d+:)", item_block(answer, item), flags=re.M)[1:]
     return [re.sub(r"^- Set aside.*$", "", p, flags=re.M).strip() for p in parts]
+
+
+def item_context(answer: str, item: int) -> dict:
+    """The item's title and the model's recommendation (Status/Answer lines before the candidates)."""
+    block = item_block(answer, item)
+    head = re.split(r"^\*\*Candidate \d+:", block, flags=re.M)[0]
+    title, _, rest = head.partition("\n")
+    return {"title": title.strip(), "rec": rest.strip()}
 
 
 def unit(step: int, index: int) -> dict:
@@ -179,7 +194,8 @@ def unit(step: int, index: int) -> dict:
         cands = item_candidates(o["answer"], int(row["item"]))
         r = int(row["rank"])
         near = [{"rank": k, "md": cands[k - 1], "me": k == r} for k in (r - 1, r, r + 1) if 1 <= k <= len(cands)]
-        return {"as_of": o["as_of"], "candidates": near, "count": len(cands)}
+        return {"as_of": o["as_of"], "question": o["question"], "context": item_context(o["answer"], int(row["item"])),
+                "candidates": near, "count": len(cands)}
     return {"as_of": o["as_of"], "answer": o["answer"], "given": o["given"]}
 
 
@@ -328,7 +344,9 @@ async function show(){const r=row(),k=kind(),s=S.steps[step];const [d,t]=counts(
   h+=`<div class="ask">Your answer</div>${opts("label",["supported","partial","unsupported","refusal"],r.label)}
   <div class="anch">supported: all of it is in the sources · partial: some of it is not (extra detail, wrong number or date, too strong) · unsupported: not supported, contradicted, or no citation</div>`;
  }else if(k==="factor"){
-  h+=`<h1>Does the stated reason explain this candidate's rank?</h1><div class="q">The highlighted candidate is the one to judge (rank ${esc(r.rank)} of ${u.count} in item ${esc(r.item)}); its neighbours are shown for comparison. Don't judge whether you would rank them the same way.</div>`;
+  h+=`<h1>Does the stated reason explain this candidate's rank?</h1><div class="q">The highlighted candidate is the one to judge (rank ${esc(r.rank)} of ${u.count} in item ${esc(r.item)}); its neighbours are shown for comparison. Don't judge whether you would rank them the same way.</div>
+  <div class="card"><div class="small">${esc(r.run_id)} · data date <b>${esc(u.as_of)}</b> · ${esc(u.context.title)}</div>
+  <div class="claim">${esc(u.question)}</div><div class="ans">${md(u.context.rec)}</div></div>`;
   for(const c of u.candidates)h+=`<div class="card ans ${c.me?"me":""}">${c.me?"<div class=small>▶ THIS ONE</div>":""}${md(c.md)}</div>`;
   h+=`<div class="ask">1. Does the stated factor (${esc(r.deciding_factor)}) actually explain its place compared with the candidates around it?</div>${opts("factor_consistent",["yes","no"],r.factor_consistent)}
   <div class="anch">Also "no" if a higher-priority factor (match, then risk, then track record) clearly separates them but a lower one is named.</div>
