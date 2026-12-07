@@ -1,4 +1,4 @@
 Model,Candidates,Factor consistent,Reason cited: yes,partial,no
-M1,20,-,-,-,-
-M3,20,-,-,-,-
-M4,20,-,-,-,-
+M1,20,14/20 (70%; CI 48-85%),20,0,0
+M3,20,17/20 (85%; CI 64-95%),16,3,1
+M4,20,17/20 (85%; CI 64-95%),19,1,0
