@@ -1,0 +1,94 @@
+{
+ "output": "R80",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:49:39+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The output cleanly answers both parts of the prompt, identifies the primary Tanjung Pelepas risk, identifies the sole non-Malaysia route candidate for item 1 as a backup, and correctly handles item 2.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C043\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by match:1:org:wencor-m-sdn-bhd.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tjDK+y5SR/xQyBpK5FWL7PabbyfWorSfTPFZ1Ga5BxRi4alBE00wRltpWBrmc4xcXw5cjRUZH/rQFDitoGenRcLdM0aV7okJ4EOUFIkM5NW4F17d0mr8qpe6dPk37V5KXwtw1XEVN+uwRX5iy2n1QLBFI8eIRKE6AVuhkzwou16wSFQeczDuVU+8jaZ8zSfL33D3GFeXVJihVNpewcFGE7paePPA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 16663,
+    "output_tokens": 182,
+    "total_tokens": 16845,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The output cleanly answers both parts of the prompt, identifies the primary Tanjung Pelepas risk, identifies the sole non-Malaysia route candidate for item 1 as a backup, and correctly handles item 2."
+    },
+    "claims": [
+     {
+      "claim_id": "C043",
+      "label": "supported",
+      "notes": "Fully supported by match:1:org:wencor-m-sdn-bhd."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "4bc0634b94b268b13a00ba3476fc6e287724e3b3c94885b3103d84f7a6b3b2b1",
+ "requested": {
+  "claims": [
+   "C043"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "The output cleanly answers both parts of the prompt, identifies the primary Tanjung Pelepas risk, identifies the sole non-Malaysia route candidate for item 1 as a backup, and correctly handles item 2."
+  },
+  "claims": {
+   "C043": {
+    "claim_id": "C043",
+    "label": "supported",
+    "notes": "Fully supported by match:1:org:wencor-m-sdn-bhd."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

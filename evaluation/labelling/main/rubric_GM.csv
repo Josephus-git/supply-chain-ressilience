@@ -1,96 +1,96 @@
 run_id,rater,completeness,accuracy,relevance,actionability,clarity,insightfulness,notes
-R01,GM,,,,,,,
-R02,GM,,,,,,,
-R03,GM,,,,,,,
-R04,GM,,,,,,,
-R05,GM,,,,,,,
-R06,GM,,,,,,,
-R07,GM,,,,,,,
-R08,GM,,,,,,,
-R09,GM,,,,,,,
-R10,GM,,,,,,,
-R11,GM,,,,,,,
-R12,GM,,,,,,,
-R13,GM,,,,,,,
-R14,GM,,,,,,,
-R15,GM,,,,,,,
-R16,GM,,,,,,,
-R17,GM,,,,,,,
-R18,GM,,,,,,,
-R19,GM,,,,,,,
-R20,GM,,,,,,,
-R21,GM,,,,,,,
-R22,GM,,,,,,,
-R23,GM,,,,,,,
-R24,GM,,,,,,,
-R25,GM,,,,,,,
-R26,GM,,,,,,,
-R27,GM,,,,,,,
-R28,GM,,,,,,,
-R29,GM,,,,,,,
-R30,GM,,,,,,,
-R31,GM,,,,,,,
-R32,GM,,,,,,,
-R33,GM,,,,,,,
-R34,GM,,,,,,,
-R35,GM,,,,,,,
-R36,GM,,,,,,,
-R37,GM,,,,,,,
-R38,GM,,,,,,,
-R39,GM,,,,,,,
-R40,GM,,,,,,,
-R41,GM,,,,,,,
-R42,GM,,,,,,,
-R43,GM,,,,,,,
-R44,GM,,,,,,,
-R45,GM,,,,,,,
-R46,GM,,,,,,,
-R47,GM,,,,,,,
-R48,GM,,,,,,,
-R49,GM,,,,,,,
-R50,GM,,,,,,,
-R51,GM,,,,,,,
-R52,GM,,,,,,,
-R53,GM,,,,,,,
-R54,GM,,,,,,,
-R55,GM,,,,,,,
-R56,GM,,,,,,,
-R57,GM,,,,,,,
-R58,GM,,,,,,,
-R59,GM,,,,,,,
-R60,GM,,,,,,,
-R61,GM,,,,,,,
-R62,GM,,,,,,,
-R63,GM,,,,,,,
-R64,GM,,,,,,,
-R65,GM,,,,,,,
-R66,GM,,,,,,,
-R67,GM,,,,,,,
-R68,GM,,,,,,,
-R69,GM,,,,,,,
-R70,GM,,,,,,,
-R71,GM,,,,,,,
-R72,GM,,,,,,,
-R73,GM,,,,,,,
-R74,GM,,,,,,,
-R75,GM,,,,,,,
-R76,GM,,,,,,,
-R77,GM,,,,,,,
-R78,GM,,,,,,,
-R79,GM,,,,,,,
-R80,GM,,,,,,,
-R81,GM,,,,,,,
-R82,GM,,,,,,,
-R83,GM,,,,,,,
-R84,GM,,,,,,,
-R85,GM,,,,,,,
-R86,GM,,,,,,,
-R87,GM,,,,,,,
-R88,GM,,,,,,,
-R89,GM,,,,,,,
-R90,GM,,,,,,,
-R91,GM,,,,,,,
-R92,GM,,,,,,,
-R93,GM,,,,,,,
-R94,GM,,,,,,,
-R95,GM,,,,,,,
+R01,GM,5,4,5,4,5,4,"The output accurately identifies that only two suppliers have shipped, correctly sets aside the rest, and notes that reliability data is absent due to lack of risk evidence."
+R02,GM,5,5,5,4,5,3,The answer accurately addresses the single-candidate situation and reflects the weak link strength/limitations of the evidence correctly.
+R03,GM,5,5,5,5,5,5,The output directly answers the user's explicit question about Malaysia dependencies and backups across both items. It correctly identifies the shared risk for Item 1 and the alternative non-Malaysia candidate for Item 2.
+R04,GM,5,5,5,5,5,5,"The model correctly identifies that all candidates share a parent company (V.S. Industry Berhad) and are affected by the Typhoon Saudel disruption through Chinese exit ports. It properly applies product match priority, risk levels, and track record to rank the candidates clearly."
+R05,GM,5,5,5,5,5,4,"The output accurately processes all candidates, properly sets aside those without shipment history, and clearly differentiates between the candidates based on match fit and shipment history."
+R06,GM,5,5,5,4,5,4,The answer correctly handles the refusal/insufficient supplier data while synthesizing country-level risk constraints accurately according to system instructions.
+R07,GM,5,5,5,5,5,5,"The output is extremely thorough, accurately citations-backed, clear, and provides excellent comparative insights across all candidates."
+R08,GM,5,5,5,5,5,4,"Accurate, structured, correctly cited and clearly answers the query."
+R09,GM,5,5,5,5,5,5,"The output meticulously categorizes candidates by match quality, risks, and track records, correctly separating exact product matches from generic spare parts and accurately citing graph data and evidence links."
+R10,GM,5,5,5,4,5,4,Accurate output that correctly handles single-candidate items and synthesizes the shared risks between the two item matches for the supplier.
+R11,GM,5,4,5,5,5,4,Good thorough ranking of all 13 candidates. Minor penalty on accuracy for one citation mapping error flagged by the automated check.
+R12,GM,5,4,5,5,5,4,"The output is overall clear, accurate, and actionable. It accurately extracts shipment numbers, candidate product matches, and risk evidence. Minor error: Flagged 1 missing citation id for Set Aside 8 (`match:1:org:syarikat-sin-kwang-plastic-ind-s-b`)."
+R13,GM,5,5,5,5,5,4,"The output accurately follows all rules, ranks the single valid product-matching supplier, sets aside non-matching candidates with proper reasons, correctly cites all claims, and notes that the shared tariff starts after the as-of date."
+R14,GM,5,4,5,5,5,3,"Accurate, structured, and clearly addresses the question. High quality output."
+R15,GM,5,4,5,4,5,3,"The output is clear, well-structured, and comprehensive. Minor deduction in accuracy for minor misstatements in the set-aside explanations, but core candidate ranking and evidence citations are faithful to the inputs."
+R16,GM,5,4,5,4,5,4,"Good analytical summary and logical set-aside choices, with minor citation mapping errors flagged."
+R17,GM,5,5,5,5,5,4,"The model thoroughly evaluates the candidates, correctly ranks them based on the prescribed logic, appropriately sets aside non-matching candidates, and fully grounds all statements and citations in the provided text."
+R18,GM,5,5,5,5,5,4,"Accurate, structured answer. Correctly sets aside non-matching candidates and identifies the single active supplier for each item."
+R19,GM,5,4,5,4,5,4,"The model thoroughly evaluates all candidates and set-asides, citing evidence details appropriately. Minor points on citation reuse in set-asides exist."
+R20,GM,5,5,5,5,5,4,"The output accurately processes all inputs, correctly setting aside unviable candidates and providing a well-reasoned ranking based on product match volume, port exposures, and recency."
+R21,GM,5,5,5,4,5,4,"The model correctly identifies that all listed candidates use DHL Express (SCAC DSVF) and accurately synthesizes product matches, shipment counts, and the single weak country-level customs risk record."
+R22,GM,5,4,5,4,4,4,The model provides a very thorough evaluation of all candidates and set-aside options. Small hallucinated citations in the set-aside section do not materially detract from overall usefulness.
+R23,GM,5,4,5,5,5,4,
+R24,GM,5,4,5,5,5,3,Accuracy is slightly lowered (4) due to one cited citation hallucination/wrong scope error flagged in the automatic citation check for Flextronics Penang.
+R25,GM,5,5,5,5,5,5,"Excellent analysis highlighting the shared parent company, clarifying the limitations of the volume/recency graph regarding reliability/on-time data, and thoroughly evaluating both candidates with accurate links and metrics."
+R26,GM,5,5,5,4,5,4,"The model provides an accurate, thorough analysis of the supplier and the underlying country/risk discrepancies based strictly on the provided graph and evidence records."
+R27,GM,5,5,5,5,5,5,"The output thoroughly answers the prompt, evaluates all candidates, accurately calculates track record recency/volume to break ties, and correctly sets aside non-matching candidates."
+R28,GM,5,5,5,5,5,4,"The output accurately answers the question regarding carriers and ongoing reliance, appropriately ranks candidates by product match and volume, and correctly cites figures and risks."
+R29,GM,5,4,5,4,4,4,"The output thoroughly evaluates all candidates and set-asides, clearly highlighting active suppliers in the window and calling out relevant risks."
+R30,GM,5,5,5,4,5,4,"The model correctly points out that the available data does not state which supplier shipped on the vessel Cma Cgm Georgia, appropriately handling the missing vessel data while correctly ranking the candidates based on match, risk, and track record."
+R31,GM,5,5,5,5,5,5,"Excellent run. Accurate Refusal on carrier-specific risks per Rule 1, precise citations, appropriate setting aside of non-PH suppliers sharing the parent company."
+R32,GM,5,5,5,5,5,5,Excellent complete analysis with well-reasoned candidates and logical deciding factors.
+R33,GM,5,4,5,4,5,3,"The output accurately identifies that there are only 2 suppliers with shipment history as of the date. Three set-aside citations were hallucinated/not found (match citations for set-aside candidates), slightly reducing accuracy."
+R34,GM,1,5,5,1,5,1,System refusal due to lack of available data/inputs.
+R35,GM,5,4,5,5,5,4,"The model provided a thorough, actionable analysis for both items, correctly distinguishing between specific port risks (e.g. Nansha exit port for Hip Philippines) vs general MY corridor risks. Minor citation check flags on repeated set-aside matches do not significantly impair high quality."
+R36,GM,5,5,5,5,5,4,
+R37,GM,1,5,5,1,5,1,System returned an automated refusal due to lack of input data.
+R38,GM,4,3,4,2,4,1,"The model answered both items using the data correctly for candidate ranking, but hallucinated several non-existent citations for set-aside candidates. Furthermore, it failed to directly answer the high-level question ('which of these items would be hardest to replace?') in the summary or answer text."
+R39,GM,5,5,5,4,5,4,"The output accurately extracts figures, evaluates the exit ports, and categorizes the set-aside and ranked candidates appropriately based on the provided evidence."
+R40,GM,5,5,5,5,5,4,"Clear, concise, and accurately follows all system constraints and evidence."
+R41,GM,5,5,5,5,5,5,"Excellent analysis synthesising the shared corporate parent, accurate evaluation of carriers, and clear distinction between candidate options."
+R42,GM,5,5,5,5,5,5,The output accurately extracts carrier information and shipment details from the provided graph data and correctly evaluates supplier fit and risks.
+R43,GM,5,5,5,5,5,4,
+R44,GM,5,5,5,4,5,4,"The model correctly identifies that destination ports like Tacoma are absent from the provided data, handles the refusal rule accurately for Tacoma while still answering the supplier ranking based on product match, risk, and volume."
+R45,GM,5,4,5,5,5,4,"Accurately assesses suppliers based on product matches and port-specific risks (e.g., identifying Hi-P's specific exposure to Nansha). Minor automatic citation check mismatches on candidate citations in set-asides do not impact overall quality."
+R46,GM,5,4,5,5,5,2,The summary contains an invalid refutation/refusal claim ('I don't have enough data to support that.') despite both items being fully answered. One citation in set-aside 1 for item 2 was wrongly cited as match:2:org:wencor-m-sdn-bhd.
+R47,GM,5,5,5,5,5,5,
+R48,GM,5,5,5,5,5,4,"The output accurately follows all ranking instructions, quoting product match parameters, shipping statistics, and risk evidence correctly to provide a clear, actionable recommendation."
+R49,GM,5,5,5,4,5,4,The model correctly identifies that no candidate suppliers ship with carrier DSVF and lists all candidates in the set-aside section with accurate carrier details from the input.
+R50,GM,5,5,5,5,5,4,"Clear, accurate, and directly answers the question using only the provided facts."
+R51,GM,5,4,5,5,5,4,Good thorough review with sensible set-aside reasons and candidates ranking.
+R52,GM,5,3,5,5,5,3,"The model answer correctly addresses the core question and handles the candidate rankings well. However, it suffers from improper citation tags on several 'set-aside' candidates where it improperly re-used citations from other suppliers."
+R53,GM,5,5,5,5,5,5,"Excellent, highly accurate response that correctly identifies the discrepancy between the requested name ('Ihastek Malaysia') and the actual country code filed in the graph (CN/China), while properly analysing the product mismatch and country risks."
+R54,GM,5,5,5,5,5,4,"Accurate, structured output correctly categorising candidates and citing the required graph/match figures."
+R55,GM,5,5,5,5,5,4,Accurate response adhering strictly to the provided context and instructions.
+R56,GM,5,4,5,5,5,4,"The answer provides a comprehensive evaluation and clear ranking of all candidates. Minor error in claim C118 regarding the date window definition, but overall highly accurate and actionable."
+R57,GM,5,5,5,5,5,5,"The output handles all candidates systematically, ranks them per the defined decision hierarchy, properly handles set-asides, and appropriately flags insufficient data for item 2."
+R58,GM,5,4,5,5,5,4,"Overall complete and accurate analysis. Set-aside candidates cite the wrong match citation, which was caught by automated checks."
+R59,GM,5,5,5,5,5,3,"The model accurately identified the single supplier candidate, accurately summarized its risks, track record, and matched product details, and correctly cited all supporting data."
+R60,GM,5,5,5,4,5,4,Handles missing vessel data cleanly while evaluating overall candidate match and risk appropriately.
+R61,GM,5,3,5,5,5,4,Accuracy is docked because the model hallucinated citation IDs (`...:evidence_links`) that do not exist in the context.
+R62,GM,1,5,5,1,5,1,System returned an automated refusal due to lack of input data.
+R63,GM,5,5,5,5,5,4,"Accurately identifies the single product-matched candidate, notes the parent financial distress, and sets aside the non-matching candidate according to the provided instructions."
+R64,GM,5,4,5,5,5,4,"The output thoroughly evaluates all items, candidates, and set-asides, giving clear recommendations and deciding factors. A minor accuracy issue exists where invalid match citations were generated for set-aside candidates (flagged in automatic citation check)."
+R65,GM,5,5,5,5,5,4,"Accurate, well-structured response that directly answers the user prompt while properly adhering to ranking rules and citing all evidence correctly."
+R66,GM,5,5,5,4,5,4,"The output correctly notes that there is insufficient evidence in the dataset to link any supplier specifically to the vessel Cma Cgm Georgia (though some candidate product lines mention Cma Cgm Virginia), and appropriately ranks candidates based on match relevance and country risk factors."
+R67,GM,5,4,5,5,5,4,"One citation ID error in set-aside 2 (cited hi-p last_arrival instead of kinpo or item data), but overall analysis is clear, accurate, and actionable."
+R68,GM,5,5,5,4,5,4,Accurate output that correctly answers the buyer's query by evaluating the single candidate across both items.
+R69,GM,5,4,5,5,5,4,"The model correctly ranked all candidates according to match precision, risks, and track record. Three set-aside citations were hallucinated/invalid IDs, slightly impacting accuracy, but the overall analysis and adherence to instructions are strong."
+R70,GM,5,5,5,5,5,4,"Accurate, well-structured answer that correctly handles the parent company Pte. Ltd. nuance and compares track records faithfully."
+R71,GM,5,5,5,5,5,4,
+R72,GM,5,5,5,5,5,5,Excellent and accurate analysis. Properly identified the single air-purifier supplier and ranked/set aside all candidates strictly according to the rules and data.
+R73,GM,5,5,5,5,5,4,"The output accurately identifies parent companies and port origins, ranks candidates using specified logic, and properly sets aside non-matching candidates with accurate evidence citations."
+R74,GM,5,5,5,3,5,4,Correctly identified that none of the candidates shipped with DSVF (all used DHL Express) and handled the insufficient_data status properly according to system instructions.
+R75,GM,5,4,5,4,5,4,"The model thoroughly evaluates all 12 candidates and 6 set-aside candidates for the requested date window. Accuracy is slightly impacted by citing cross-item citations in set-aside reasons 4, 5, and 6 as flagged by the automated check, though the textual reasoning is otherwise solid."
+R76,GM,5,5,5,4,5,3,"Accurate, concise, and correctly handles both the active candidate and the candidate with no shipments."
+R77,GM,5,5,5,5,5,4,Solid analysis that directly addresses the core prompt question about ports.
+R78,GM,5,5,5,5,5,4,"Accurate, clear, correctly handles single candidate and set-aside."
+R79,GM,5,4,5,4,5,4,
+R80,GM,5,5,5,5,5,5,"The output cleanly answers both parts of the prompt, identifies the primary Tanjung Pelepas risk, identifies the sole non-Malaysia route candidate for item 1 as a backup, and correctly handles item 2."
+R81,GM,5,4,5,4,5,4,Good handling of set-aside candidates and ranking rules. One hallucinated citation ID in the summary slightly lowers accuracy.
+R82,GM,5,4,5,5,5,1,"The answer wrongly pairs HS code 851631 (hair dryers) with the label Vacuum Cleaner provided in the context text, but strictly reflects the context provided."
+R83,GM,5,5,5,5,5,5,"The model correctly identifies that both candidates share the same parent, which poses shared financial and operational risks, making the recommendation clear and insightful."
+R84,GM,5,5,5,4,5,4,Good concise analysis that clearly answers the prompt and correctly evaluates candidate rankings and risk exposures.
+R85,GM,1,5,5,1,5,1,System returned an automated refusal due to lack of evidence.
+R86,GM,5,5,5,4,5,4,"The model correctly analyzes the match strength and distinguishes between product matches, tariffs, and country-level risks to address the user's core question."
+R87,GM,5,5,5,4,5,4,"Handles all candidates thoroughly, accurately states link strength and limitations, correctly declares insufficient data for item 2."
+R88,GM,5,5,5,5,5,4,"Clear, accurate, well-structured response that correctly distinguishes candidates by match quality, risk context, and shipment history."
+R89,GM,5,5,5,4,5,3,Accurate and clear breakdown. Addresses both items with the available supplier.
+R90,GM,5,4,5,4,5,4,The output accurately identifies that only two suppliers have shipments on record by the as-of date and explains why 'five long-standing suppliers' cannot be identified based on the inputs.
+R91,GM,5,5,5,5,5,5,Excellent run. Accurate and well-structured answer with all required citations and consistent decider factors.
+R92,GM,5,4,5,4,5,4,Good analysis overall. Minor deduction on accuracy for citing future events (after Aug 15 as-of date) present inside the evidence text snippet (Aug 19).
+R93,GM,5,5,5,1,5,3,"Correct refusal due to missing supplier data for Hi-P Philippines. Accuracy and clarity are high, but actionability scores 1 as instructed for refusals."
+R94,GM,5,5,5,5,5,4,"Accurate, structured, concise, and effectively addresses the question while accurately representing all evidence and graph figures."
+R95,GM,1,3,4,2,3,2,"The output severely fails completeness by ignoring almost all candidates provided for the item and ranking only a single supplier (Meiban Technologies). It also misses that Meiban's listed parent is just its full legal name rather than a genuinely larger group, although it briefly notes this caveat."

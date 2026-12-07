@@ -1,0 +1,126 @@
+{
+ "output": "R70",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:09:59+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurate, well-structured answer that correctly handles the parent company Pte. Ltd. nuance and compares track records faithfully.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F038\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Neither candidate has risk evidence, so track record (12 shipments vs 2 shipments, recent date 2025-06-16 vs 2025-06-09) correctly determines rank 1.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3s/iqeVCv3YJap4TdCBBU9xdhR4E0t8oPyH5tXE6LYUUBwscgYy5SpJXtFzTAaf0vWxlntBQ1uCL3pbAJI270mWwBRj4nVzR0ihBGVeW+8BDgFuJ8OSQmvvOT8JCGhbg9rBZk4ca20uQUQIVO36bH95gpllEHLdbua+Sw6H3b/QqtfgKdAjhqhdmHGfOZ06hg6SlJqp8464dEguPfprsGuh9jPYOWg="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6414,
+    "output_tokens": 206,
+    "total_tokens": 6620,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurate, well-structured answer that correctly handles the parent company Pte. Ltd. nuance and compares track records faithfully."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F038",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Neither candidate has risk evidence, so track record (12 shipments vs 2 shipments, recent date 2025-06-16 vs 2025-06-09) correctly determines rank 1."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F038"
+  ]
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:42:13+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:42:44+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:43:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:45:16+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2e8a4543a43ad3a19d36401d7660a76c6f64e38252d09a27bbd17fafa47a4915",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurate, well-structured answer that correctly handles the parent company Pte. Ltd. nuance and compares track records faithfully."
+  },
+  "claims": {},
+  "candidates": {
+   "F038": {
+    "unit_id": "F038",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Neither candidate has risk evidence, so track record (12 shipments vs 2 shipments, recent date 2025-06-16 vs 2025-06-09) correctly determines rank 1."
+   }
+  }
+ },
+ "unlabelled": []
+}

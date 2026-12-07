@@ -1,0 +1,298 @@
+{
+ "output": "R97",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:56:35+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R97-item-1-ans\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-ans\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3ul80hZNsb0+2ltrB1WHxg4LpK6xK6q5kbjPuAqKk0DylwAG0T7Ku4PJe0HkzSxoFHYRInGej3zr/O1anrXiy0wK1hX0kHFXD7Y0gCnwynPzJXjCMXxPevakSQE+qRJXdpQOmfnL1RdpWS14GM/d+jNWhwQdaWrfHz3cQl/Fh8l3+AtoeQBW0ZAIh1iF0WvzaNbS6ZLhRLRxkplPSwv/PEq88df0Q=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3836,
+    "output_tokens": 245,
+    "total_tokens": 4081,
+    "input_token_details": {
+     "cache_read": 1473
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": ""
+    },
+    "claims": [
+     {
+      "claim_id": "R97-item-1-ans",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-1-cn-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-2-ans",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-2-cn-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R97-item-1-ans', 'R97-item-1-cn-1', 'R97-item-2-ans', 'R97-item-2-cn-1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:57:43+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 2,\n    \"notes\": \"The model correctly recognizes that there are no supplier candidates in the graph for either item and accurately provides a refusal string in the answer while referencing the country-level risk evidence available for Malaysia.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R97-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Proper refusal stating insufficient data.\"\n    },\n    {\n      \"claim_id\": \"R97-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Proper refusal stating insufficient data.\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3s6Mi4x/jOfUmq4vkT3A/NcnoGKmv4dTiCX60QqA/eRru6hGOYCJCxqP1IKL7BffN1rBTiiLezwA+yuuFmSiZuD4cLDSfQNcUQRXjRhU41nqnl6M/m2qmmg+h6Yl91ZqQf55wS6Psnh0Z0pVQwBkDkoFsx6imIvyykaMYMymrf/AE8/LALx8C2/qbIdy0/N3RBgr/HJODA57xHeQ066Qe6FlgEBcqU="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3836,
+    "output_tokens": 294,
+    "total_tokens": 4130,
+    "input_token_details": {
+     "cache_read": 2139
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 2,
+     "notes": "The model correctly recognizes that there are no supplier candidates in the graph for either item and accurately provides a refusal string in the answer while referencing the country-level risk evidence available for Malaysia."
+    },
+    "claims": [
+     {
+      "claim_id": "R97-item-1-answer",
+      "label": "refusal",
+      "notes": "Proper refusal stating insufficient data."
+     },
+     {
+      "claim_id": "R97-item-1-cn-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-2-answer",
+      "label": "refusal",
+      "notes": "Proper refusal stating insufficient data."
+     },
+     {
+      "claim_id": "R97-item-2-cn-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R97-item-1-answer', 'R97-item-1-cn-1', 'R97-item-2-answer', 'R97-item-2-cn-1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:57:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly identifies that no supplier candidates exist in the graph for either item and accurately details the country-level evidence provided for Malaysia.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R97-item1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement appropriately used when no supplier data exists.\"\n    },\n    {\n      \"claim_id\": \"R97-item1-note1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement appropriately used when no supplier data exists.\"\n    },\n    {\n      \"claim_id\": \"R97-item2-note1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uaZlXr3KHhTgeg1F3X+bGb5VNhhaHUxIS7E4AfXyAivUc0lL+xxmvp2E/vHTFp0NbL7StILTzLii4pmeriTmPv0OQ2qgLK6zK3KsiLQo3tvLP8QszyqIvqBv6bL5rXswhqpsFKPESyc7Vt5BaV5U9Yecd/wSLVXkLPc7GKrsrunTgCBHmx3WCbeHcT0wfMxu4H5MDZgevMNQvgpvoShylmS89Gcac="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3836,
+    "output_tokens": 288,
+    "total_tokens": 4124,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly identifies that no supplier candidates exist in the graph for either item and accurately details the country-level evidence provided for Malaysia."
+    },
+    "claims": [
+     {
+      "claim_id": "R97-item1-answer",
+      "label": "refusal",
+      "notes": "Refusal statement appropriately used when no supplier data exists."
+     },
+     {
+      "claim_id": "R97-item1-note1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item2-answer",
+      "label": "refusal",
+      "notes": "Refusal statement appropriately used when no supplier data exists."
+     },
+     {
+      "claim_id": "R97-item2-note1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R97-item1-answer', 'R97-item1-note1', 'R97-item2-answer', 'R97-item2-note1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:58:21+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly handled the absence of candidates for both items, issued the appropriate refusals with correct citations for country-level evidence, and adhered strictly to prompt instructions.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R97-item-1-ans\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-ans\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R97-item-2-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tPZHYyfboHaFokso52T4PeI0BzR/JHvyZ45XWUjW+c3CGzd9fsvP2/f84QS+JxvLMuD31sJUgpPtOenOFEAEFj9jx7uTcaLs9oe8qvAxn7Y8BsYJvxpVkH72S9DcOh3bRK64LRjL/ZjOftPajkPyg5A5eGMp9d/XpqT/6Cc4mhBOKcRc2JiJA5gCALAOIIPH8Z0TQBoOLTBmjJl2eJe41QphCp4w8="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3836,
+    "output_tokens": 279,
+    "total_tokens": 4115,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly handled the absence of candidates for both items, issued the appropriate refusals with correct citations for country-level evidence, and adhered strictly to prompt instructions."
+    },
+    "claims": [
+     {
+      "claim_id": "R97-item-1-ans",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-1-cn-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-2-ans",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R97-item-2-cn-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R97-item-1-ans', 'R97-item-1-cn-1', 'R97-item-2-ans', 'R97-item-2-cn-1']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "1f7d2c7766b762830e86721b5b9b9e3ea5d7400888f420390d6df9c76f30a1b3",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 3,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "The model correctly handled the absence of candidates for both items, issued the appropriate refusals with correct citations for country-level evidence, and adhered strictly to prompt instructions."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

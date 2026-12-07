@@ -1,0 +1,96 @@
+{
+ "output": "R88",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:51:22+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Clear, accurate, well-structured response that correctly distinguishes candidates by match quality, risk context, and shipment history.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F003\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Wencor M Sdn Bhd is the only supplier with multiple direct product matches (HS 850870, 850811, 841490), whereas competitors have only single HS matches.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tsTMZ0STLfMMmGskvQI+JVvjvTxZkP/uYdxSIs4qgskFK/aIkDKG7yvNK1eSTpy9tdcBUn/NgR8tmcXBhhWA7XYIdfcdaGJQyOF42KpqDbrFoFE5J3156ZluBeDG4KY5YEzvcagyK6qZ7ow2haZ9bIFszODtAHOblEpSobeizjSH+nWs+wWPhetJI3Mx3RIlUFnFFAYli6yTRbzGM3s5yk0F6HBcI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 15853,
+    "output_tokens": 205,
+    "total_tokens": 16058,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Clear, accurate, well-structured response that correctly distinguishes candidates by match quality, risk context, and shipment history."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F003",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Wencor M Sdn Bhd is the only supplier with multiple direct product matches (HS 850870, 850811, 841490), whereas competitors have only single HS matches."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "3b798aeb1e71f160e680fde95be609e369d29eeb8ead785e411622013a2647eb",
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F003"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Clear, accurate, well-structured response that correctly distinguishes candidates by match quality, risk context, and shipment history."
+  },
+  "claims": {},
+  "candidates": {
+   "F003": {
+    "unit_id": "F003",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Wencor M Sdn Bhd is the only supplier with multiple direct product matches (HS 850870, 850811, 841490), whereas competitors have only single HS matches."
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

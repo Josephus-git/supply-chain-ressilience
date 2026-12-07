@@ -1,0 +1,188 @@
+{
+ "output": "R68",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:38:46+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:39:16+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:40:17+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:41:47+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurate output that correctly answers the buyer's query by evaluating the single candidate across both items.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R68:summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:risk:4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:1:candidate:1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:candidate:1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:candidate:1:risk:1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:candidate:1:risk:2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:candidate:1:risk:3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R68:item:2:candidate:1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R68:item:1:candidate:1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Single candidate item.\"\n    },\n    {\n      \"unit_id\": \"R68:item:2:candidate:1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Single candidate item.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3v7Tpiq8LnviR4SLcFc7c417fosWkmatM3+KkB4+AfnQMAYqoZgW6kAzXdU/UzoIUTAZ0d3HHgk0ODWXyTzyLcUPXbll223m/LLn/A34mumaBL/tOVTedCwPNI6c1/vdXEV7C48z9Sr5JStMIQoHoAizwOOhg1zEjZnUDtzoh9ift5OY3+ul/M1WxfGqBb8zC2D35NCVuCCqyniZ9EswvbfjuxAPA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5852,
+    "output_tokens": 816,
+    "total_tokens": 6668,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurate output that correctly answers the buyer's query by evaluating the single candidate across both items."
+    },
+    "claims": [
+     {
+      "claim_id": "R68:summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:risk:4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:1:candidate:1:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:candidate:1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:candidate:1:risk:1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:candidate:1:risk:2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:candidate:1:risk:3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R68:item:2:candidate:1:track_record",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R68:item:1:candidate:1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Single candidate item."
+     },
+     {
+      "unit_id": "R68:item:2:candidate:1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Single candidate item."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R68:item:1:answer', 'R68:item:1:candidate:1:match_reason', 'R68:item:1:candidate:1:risk:1', 'R68:item:1:candidate:1:risk:2', 'R68:item:1:candidate:1:risk:3', 'R68:item:1:candidate:1:risk:4', 'R68:item:1:candidate:1:track_record', 'R68:item:2:answer', 'R68:item:2:candidate:1:match_reason', 'R68:item:2:candidate:1:risk:1', 'R68:item:2:candidate:1:risk:2', 'R68:item:2:candidate:1:risk:3', 'R68:item:2:candidate:1:track_record', 'R68:summary']",
+    "candidate ids not in the sheet: ['R68:item:1:candidate:1', 'R68:item:2:candidate:1']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "8c43a94e53a29babaf87219f07b0c1c03b7fb65ddc4618efe07a32e8c37c2499",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurate output that correctly answers the buyer's query by evaluating the single candidate across both items."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

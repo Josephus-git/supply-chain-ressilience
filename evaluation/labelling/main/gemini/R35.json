@@ -1,0 +1,80 @@
+{
+ "output": "R35",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:03:17+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model provided a thorough, actionable analysis for both items, correctly distinguishing between specific port risks (e.g. Nansha exit port for Hip Philippines) vs general MY corridor risks. Minor citation check flags on repeated set-aside matches do not significantly impair high quality.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uxYF8fyge8zLp9hSkD5+Mrdq3yRVOI/XZ7++VIyOm6XmCnXD9ejRd8Bm4IWsw9pWeFVFktcuKufGaDFhBe1kk62nWMXgw3xT+qZoasRHfC0xqZsPuWeGH7mog34shm5YMbAzSyE8IrAojgLkLFB6W0wlSNSavjNykmSRtNJzPAlL/OZFOJ2y1ZRfgLGn6nWpwnIWOGOziVXKwng/e6rVQEU45TYVQ="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 18622,
+    "output_tokens": 139,
+    "total_tokens": 18761,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model provided a thorough, actionable analysis for both items, correctly distinguishing between specific port risks (e.g. Nansha exit port for Hip Philippines) vs general MY corridor risks. Minor citation check flags on repeated set-aside matches do not significantly impair high quality."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "91cef0f7c96c0360ea6ca9d635d842244f4dae1e427722200354021ba1d15dc5",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model provided a thorough, actionable analysis for both items, correctly distinguishing between specific port risks (e.g. Nansha exit port for Hip Philippines) vs general MY corridor risks. Minor citation check flags on repeated set-aside matches do not significantly impair high quality."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

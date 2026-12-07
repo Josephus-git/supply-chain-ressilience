@@ -1,0 +1,80 @@
+{
+ "output": "R105",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:14:47+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned insufficient data response due to no relevant inputs.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tYg6NL6iWWcnbfTX86qsQxNg8zlMXJgHentqDb6bZj3P3ZVHWZd11/oMO+fy3YS9+oXbI88K/hwryRSttNUkPnu+Fh2/0sKOWzP7T3V3vS531zRg14i4w+2waBi9UylvpElL2JsBY5C0oBPs/woGC9yKsoO/74EJYl+zs5wQnQENrZNh1iut2buZOvlFltosKbJpHX5X6WWoOfb7xrnfob93/kltU="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1969,
+    "output_tokens": 95,
+    "total_tokens": 2064,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned insufficient data response due to no relevant inputs."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b40a1cf5b31e73ad63996c8a700dacf2baf1d4a102e04efdc95f45ec4df90611",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned insufficient data response due to no relevant inputs."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

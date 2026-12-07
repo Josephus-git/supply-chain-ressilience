@@ -34,5 +34,85 @@
     "candidates_per_arm": 20,
     "double_share": 0.2,
     "double_labelled_drawn": "per arm, from that arm's sampled units"
+  },
+  "second_rater": {
+    "rater": "GM",
+    "model_requested": [
+      "gemini-3.6-flash"
+    ],
+    "model_reported": [
+      "gemini-3.6-flash"
+    ],
+    "settings": [
+      {
+        "langchain_google_genai": "4.2.1",
+        "max_output_tokens": 16000,
+        "structured_output": "json_schema",
+        "temperature": 1.0,
+        "temperature_set_by": "LangChain default for the model (not set here)",
+        "thinking_level": "low",
+        "timeout_s": 300
+      }
+    ],
+    "instructions_sha256": [
+      "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440"
+    ],
+    "outputs": 95,
+    "calls": 216,
+    "input_tokens": 1312680,
+    "output_tokens": 64171,
+    "retried": [
+      "R01",
+      "R03",
+      "R06",
+      "R07",
+      "R08",
+      "R12",
+      "R13",
+      "R18",
+      "R21",
+      "R23",
+      "R25",
+      "R26",
+      "R27",
+      "R28",
+      "R29",
+      "R32",
+      "R33",
+      "R34",
+      "R37",
+      "R40",
+      "R41",
+      "R42",
+      "R44",
+      "R45",
+      "R46",
+      "R52",
+      "R55",
+      "R56",
+      "R58",
+      "R61",
+      "R62",
+      "R63",
+      "R64",
+      "R66",
+      "R67",
+      "R68",
+      "R72",
+      "R73",
+      "R74",
+      "R76",
+      "R79",
+      "R84",
+      "R85",
+      "R89",
+      "R91",
+      "R93",
+      "R94",
+      "R95"
+    ],
+    "unlabelled": {},
+    "first_call": "2026-12-07T17:24:49+00:00",
+    "last_call": "2026-12-07T19:10:22+00:00"
   }
 }

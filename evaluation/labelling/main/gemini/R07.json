@@ -1,0 +1,240 @@
+{
+ "output": "R07",
+ "round": "main",
+ "rater": "GM",
+ "requested": {
+  "claims": [
+   "C096",
+   "C115"
+  ],
+  "candidates": []
+ },
+ "attempts": [
+  {
+   "at": "2026-12-07T17:24:49+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:25:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:26:26+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:28:12+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The output is extremely thorough, accurately citations-backed, clear, and provides excellent comparative insights across all candidates.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C096\",\n      \"label\": \"supported\",\n      \"notes\": \"The cited matches confirm 18 shipments for hs:850811 under Syarikat Sin Kwang Plastic Industri, and Kinpo has higher overall volume (45 shipments vs 24) but carries medium-link Manila port disruption PORT-2026-PH-MANILA-YARD-001.\"\n    },\n    {\n      \"claim_id\": \"C115\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by match:1:org:syarikat-sin-kwang-plastic-industri which lists 18 shipments of hs:850811 and 3 shipments of hs:851631, both under HS heading 8508.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uJk2slYP4AhHV1HLez5djmKmywU1gS+yl/rZtvG3VgSuNfBjVnRvcPlnXzs8WnNkgsbyXe3jmlDxT3vVee6jl1NR1cNaR+KqjsWRY4mPLr/XyEXG5UQmUEh6dvxcioEnjEPX1Xk0y0ZuSnfONe9zcBz/FjNAzp3DSqANA+Wc8vFpMe0AKPcziByq3OIG2wfh4XheFyXAymKWMqHtX/VosN2piXsQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 17757,
+    "output_tokens": 304,
+    "total_tokens": 18061,
+    "input_token_details": {
+     "cache_read": 15807
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The output is extremely thorough, accurately citations-backed, clear, and provides excellent comparative insights across all candidates."
+    },
+    "claims": [
+     {
+      "claim_id": "C096",
+      "label": "supported",
+      "notes": "The cited matches confirm 18 shipments for hs:850811 under Syarikat Sin Kwang Plastic Industri, and Kinpo has higher overall volume (45 shipments vs 24) but carries medium-link Manila port disruption PORT-2026-PH-MANILA-YARD-001."
+     },
+     {
+      "claim_id": "C115",
+      "label": "supported",
+      "notes": "Fully supported by match:1:org:syarikat-sin-kwang-plastic-industri which lists 18 shipments of hs:850811 and 3 shipments of hs:851631, both under HS heading 8508."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T12:31:35+00:00",
+   "error": "ChatGoogleGenerativeAIError: Error calling model 'gemini-3.8-flash' (INVALID_ARGUMENT): 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.', 'status': 'INVALID_ARGUMENT'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:31:41+00:00",
+   "error": "ConnectError: [Errno -3] Temporary failure in name resolution",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:31:51+00:00",
+   "error": "ConnectError: [Errno -3] Temporary failure in name resolution",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:32:06+00:00",
+   "error": "ChatGoogleGenerativeAIError: Error calling model 'gemini-3.8-flash' (INVALID_ARGUMENT): 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.', 'status': 'INVALID_ARGUMENT'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:33:19+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:33:25+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:33:38+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:33:54+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:35:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:35:54+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:36:55+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T12:38:29+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T13:01:51+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T13:02:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T13:03:22+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T13:04:53+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "3b82bd6cf691d115ace3ce8f522c13f29f799230527ed6ec671ee09424371d2a",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "The output is extremely thorough, accurately citations-backed, clear, and provides excellent comparative insights across all candidates."
+  },
+  "claims": {
+   "C096": {
+    "claim_id": "C096",
+    "label": "supported",
+    "notes": "The cited matches confirm 18 shipments for hs:850811 under Syarikat Sin Kwang Plastic Industri, and Kinpo has higher overall volume (45 shipments vs 24) but carries medium-link Manila port disruption PORT-2026-PH-MANILA-YARD-001."
+   },
+   "C115": {
+    "claim_id": "C115",
+    "label": "supported",
+    "notes": "Fully supported by match:1:org:syarikat-sin-kwang-plastic-industri which lists 18 shipments of hs:850811 and 3 shipments of hs:851631, both under HS heading 8508."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

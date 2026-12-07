@@ -1,0 +1,132 @@
+{
+ "output": "R40",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:11:00+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:11:30+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Clear, concise, and accurately follows all system constraints and evidence.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R40-item1-ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R40-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R40-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R40-c1-setaside1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R40-item1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uBnrfjSFevRfEFlZZPijtu21RJwMXZaw2FqvbB91LvjnJrovX1K9SFZBeFFTn5hh9JL/3ud8mdtn9hgpwdcTT9f2ILA7xje6qDGahkA4lh3pMHDjwcM13MpWvhPlYVcRI5ah3iqgr9i0p+tVJWeVgnvEI9UOf1GV1E4IutK3kvJKlbA5ZoTvl1qvf3kttQNvhRT8Qn0GvBvrLlmvbJf1ySziSpZB4="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 5908,
+    "output_tokens": 303,
+    "total_tokens": 6211,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Clear, concise, and accurately follows all system constraints and evidence."
+    },
+    "claims": [
+     {
+      "claim_id": "R40-item1-ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R40-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R40-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R40-c1-setaside1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R40-item1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R40-c1-match', 'R40-c1-setaside1', 'R40-c1-track', 'R40-item1-ans']",
+    "candidate ids not in the sheet: ['R40-item1-c1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:12:40+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:14:11+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "09ea5d320527cb9011fef63d5cc9fff08b0055c59d2374a7f251d53f027ed973",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Clear, concise, and accurately follows all system constraints and evidence."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

@@ -1,0 +1,135 @@
+{
+ "output": "R57",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:09:19+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The output handles all candidates systematically, ranks them per the defined decision hierarchy, properly handles set-asides, and appropriately flags insufficient data for item 2.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C035\",\n      \"label\": \"supported\",\n      \"notes\": \"The cited matched products list only hs:850811 (generic vacuum spares) for Wencor M Sdn Bhd.\"\n    },\n    {\n      \"claim_id\": \"C038\",\n      \"label\": \"supported\",\n      \"notes\": \"Directly matches graph figures: 50 shipments total and last arrival 2026-08-24.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tNj+YnrvteKZvs2wuhbI1WW46GDhoV8xEFggqnlD+eeo7YPOeSPN4zFdJqm2G3TEyt53dS0esx0hKQ5g0QKObyefzolH6zGxxUqBNnxREL/eWY/khuparzAUQ1pvwhHeh5ervvx6d7EbfHgeE+VBa6ACsNLK5RqaEoV2AjMRYA5qqtvz09qh0OhdmS+arFj6GbIkCMUdukzrtp4z/MxvI/DRBVSw=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 19578,
+    "output_tokens": 238,
+    "total_tokens": 19816,
+    "input_token_details": {
+     "cache_read": 2551
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The output handles all candidates systematically, ranks them per the defined decision hierarchy, properly handles set-asides, and appropriately flags insufficient data for item 2."
+    },
+    "claims": [
+     {
+      "claim_id": "C035",
+      "label": "supported",
+      "notes": "The cited matched products list only hs:850811 (generic vacuum spares) for Wencor M Sdn Bhd."
+     },
+     {
+      "claim_id": "C038",
+      "label": "supported",
+      "notes": "Directly matches graph figures: 50 shipments total and last arrival 2026-08-24."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C035",
+   "C038"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:31:43+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:32:14+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:33:15+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:34:46+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "5381d29a1bc945430b3900cd4efa73e2fb6e4e703fac83e1112efea46751c8b7",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "The output handles all candidates systematically, ranks them per the defined decision hierarchy, properly handles set-asides, and appropriately flags insufficient data for item 2."
+  },
+  "claims": {
+   "C035": {
+    "claim_id": "C035",
+    "label": "supported",
+    "notes": "The cited matched products list only hs:850811 (generic vacuum spares) for Wencor M Sdn Bhd."
+   },
+   "C038": {
+    "claim_id": "C038",
+    "label": "supported",
+    "notes": "Directly matches graph figures: 50 shipments total and last arrival 2026-08-24."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

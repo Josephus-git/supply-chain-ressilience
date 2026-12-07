@@ -1,0 +1,124 @@
+{
+ "output": "R51",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good thorough review with sensible set-aside reasons and candidates ranking.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C017\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sAXYCWiflopHuwi7WageF12WBBJYD79okqdwOQcqe2U6a5TemkFiayeBeQmZpaaSl8yd2dRwlItT8IzVRKazSLmwh5eYJchycktfhkmqGm0+alIDLgp2pD0zCWPHXI9UQJGwIhbGd/TP0TsSqcK4SiYctwOHb4ZO36OzUu+sYOBikWVgN5WN7Wly50FdHEop7TM5FkdKqcsN5dwh07hvBrW49xWKI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 18768,
+    "output_tokens": 133,
+    "total_tokens": 18901,
+    "input_token_details": {
+     "cache_read": 15584
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good thorough review with sensible set-aside reasons and candidates ranking."
+    },
+    "claims": [
+     {
+      "claim_id": "C017",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C017"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:22:41+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:23:12+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:24:14+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:25:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "335669eb3b9dbf9ac9a3d52cd17787b51ab630be440d418b4d11d1a88c1086d1",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Good thorough review with sensible set-aside reasons and candidates ranking."
+  },
+  "claims": {
+   "C017": {
+    "claim_id": "C017",
+    "label": "supported",
+    "notes": ""
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

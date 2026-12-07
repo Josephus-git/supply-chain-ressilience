@@ -1,0 +1,130 @@
+{
+ "output": "R99",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:56:35+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal due to no input data available.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R99-claim-01\",\n      \"label\": \"refusal\",\n      \"notes\": \"System refusal message.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3v/HzDUeQ6zRmSWl0QeDiIBMn3xYSMa49U7HILzwXhUprU9IDVRXkzIbnVAQvjNct7z2UBra/7Zs3Cd4O91KyJvrgbWKsRFcgBc3ddCAo86zmsihWjhSDzTpYq6uAbJw9mrIrU0wpjH851zxuN8IebkT2bzSJZ4W0Pg3pV97shqfFTBEcfkmrLtOzp2ET9jXzRAxrn96D57Uh0P8/5YzDlekkCRag=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1970,
+    "output_tokens": 138,
+    "total_tokens": 2108,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal due to no input data available."
+    },
+    "claims": [
+     {
+      "claim_id": "R99-claim-01",
+      "label": "refusal",
+      "notes": "System refusal message."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R99-claim-01']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:57:25+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an explicit refusal due to lack of data.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vBMPo07OxEF8jFjONrkz0EVUAAKn7gAnb53OGI49VB2NR5x+Uqm4KV1ZrZHUYqW2rVNQBoRpouLZWA+ToxGKxCt9CWhTiR85LOJoKoqjL+C9mVwyveUgk4uVLABdV1LSUZdwZ/2wh5Nku1lvAg6Yv5d1Bxb8/qUwI589+DkWQ2eIdyL3JwR6ZnxOdsr1uoZ3qHBByKmyOc5VAaVX6Y4yLvIkXDTes="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1970,
+    "output_tokens": 95,
+    "total_tokens": 2065,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an explicit refusal due to lack of data."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b66c8c89dfd1f2abcb2a6affe6a0c2f7adcffa707989534f40433620ee092110",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned an explicit refusal due to lack of data."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

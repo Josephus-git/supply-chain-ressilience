@@ -1,0 +1,7 @@
+Criterion,Outputs,Weighted κ,Same score,Mean difference (author − Gemini)
+Completeness,95,0.11,40 of 95,-0.64
+Accuracy,95,0.15,35 of 95,-0.91
+Relevance,95,0.04,55 of 95,-0.66
+Actionability,95,0.53,44 of 95,-0.63
+Clarity,95,0.09,55 of 95,-0.64
+Insightfulness,95,0.42,32 of 95,-0.43

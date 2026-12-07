@@ -1,0 +1,520 @@
+{
+ "output": "R46",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:16:42+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Minor citation error flagged in item 2 set aside 1 (cited wencor-m-sdn-bhd match instead of none/flextronics), otherwise accurate and well structured.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R46-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Summary states refusal string.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by candidate product match and shipment graph figures.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"Exact match to matched product list.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"Exact match to graph figures.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-sa1-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by empty matched products note.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by product match and graph figures.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"Exact match to item 2 matched products.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"Exact match to graph figures.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cites match:2:org:wencor-m-sdn-bhd which is wrong scope/supplier.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa2-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:2:org:hi-p-philippines-technology-corp note.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:2:org:flextronics-technology-penang-sdn note.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa4-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:2:org:kinpo-electronics-philippines-inc note.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa5-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by match:2:org:syarikat-sin-kwang-plastic-industri note.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R46-item-1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Single candidate, match alone decides.\"\n    },\n    {\n      \"unit_id\": \"R46-item-2-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Single candidate, match alone decides.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3v0kl9nLhaSC8xzTcWx3egFRxAGGUJVht1pp+4dMVLtDco3rTOxrrVu3qtiyYGBXn5V5H/Avh5bFY/2v3J1XxTnUmiWAuMVGcKdAVFDL+w4i3Hve4i9On1kOcNm5ZWh5X7s6UXL8wpLV8AUyKQqBLihzXJ/Vqe7A4dI717WPuG8GyDNcy0WJpZx1NryWrMWo+B39wl6QvTDfhQWwcL5rA6TbkgtNxU="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6836,
+    "output_tokens": 936,
+    "total_tokens": 7772,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Minor citation error flagged in item 2 set aside 1 (cited wencor-m-sdn-bhd match instead of none/flextronics), otherwise accurate and well structured."
+    },
+    "claims": [
+     {
+      "claim_id": "R46-summary",
+      "label": "refusal",
+      "notes": "Summary states refusal string."
+     },
+     {
+      "claim_id": "R46-item-1-answer",
+      "label": "supported",
+      "notes": "Supported by candidate product match and shipment graph figures."
+     },
+     {
+      "claim_id": "R46-item-1-c1-match",
+      "label": "supported",
+      "notes": "Exact match to matched product list."
+     },
+     {
+      "claim_id": "R46-item-1-c1-track",
+      "label": "supported",
+      "notes": "Exact match to graph figures."
+     },
+     {
+      "claim_id": "R46-item-1-sa1-reason",
+      "label": "supported",
+      "notes": "Supported by empty matched products note."
+     },
+     {
+      "claim_id": "R46-item-2-answer",
+      "label": "supported",
+      "notes": "Supported by product match and graph figures."
+     },
+     {
+      "claim_id": "R46-item-2-c1-match",
+      "label": "supported",
+      "notes": "Exact match to item 2 matched products."
+     },
+     {
+      "claim_id": "R46-item-2-c1-track",
+      "label": "supported",
+      "notes": "Exact match to graph figures."
+     },
+     {
+      "claim_id": "R46-item-2-sa1-reason",
+      "label": "unsupported",
+      "notes": "Cites match:2:org:wencor-m-sdn-bhd which is wrong scope/supplier."
+     },
+     {
+      "claim_id": "R46-item-2-sa2-reason",
+      "label": "supported",
+      "notes": "Supported by match:2:org:hi-p-philippines-technology-corp note."
+     },
+     {
+      "claim_id": "R46-item-2-sa3-reason",
+      "label": "supported",
+      "notes": "Supported by match:2:org:flextronics-technology-penang-sdn note."
+     },
+     {
+      "claim_id": "R46-item-2-sa4-reason",
+      "label": "supported",
+      "notes": "Supported by match:2:org:kinpo-electronics-philippines-inc note."
+     },
+     {
+      "claim_id": "R46-item-2-sa5-reason",
+      "label": "supported",
+      "notes": "Supported by match:2:org:syarikat-sin-kwang-plastic-industri note."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R46-item-1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Single candidate, match alone decides."
+     },
+     {
+      "unit_id": "R46-item-2-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Single candidate, match alone decides."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R46-item-1-answer', 'R46-item-1-c1-match', 'R46-item-1-c1-track', 'R46-item-1-sa1-reason', 'R46-item-2-answer', 'R46-item-2-c1-match', 'R46-item-2-c1-track', 'R46-item-2-sa1-reason', 'R46-item-2-sa2-reason', 'R46-item-2-sa3-reason', 'R46-item-2-sa4-reason', 'R46-item-2-sa5-reason', 'R46-summary']",
+    "candidate ids not in the sheet: ['R46-item-1-c1', 'R46-item-2-c1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:16:51+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Minor citation error in set-aside candidate citation for item 2.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_1:org:hi-p-philippines-technology-corpora:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_1:org:hi-p-philippines-technology-corpora:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_1:set_aside:org:hi-p-philippines-technology-corp\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:org:wencor-m-sdn-bhd:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:org:wencor-m-sdn-bhd:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:set_aside:org:flextronics-shah-alam-sdn-bhd\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong match citation (match:2:org:wencor-m-sdn-bhd).\"\n    },\n    {\n      \"claim_id\": \"item_2:set_aside:org:hi-p-philippines-technology-corp\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:set_aside:org:flextronics-technology-penang-sdn\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:set_aside:org:kinpo-electronics-philippines-inc\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"item_2:set_aside:org:syarikat-sin-kwang-plastic-industri\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item_1:org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item_2:org:wencor-m-sdn-bhd\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vnPX1swPp4raEWBE0u9gG1HBga2UGsU6cmuSlW+nb+CEWFdo0OhnAqb5/AhXPrcOPRj9bFVFxQTAT2OlN9H1r+K/kPqNaHHz7bPqexODCRW7RG3ylkyu7NabdFVpHPX5SJUcaJY1H3tW/wy89sX8w8D8SeAsFLXzhXF8s5POyixqF7lmAz5YUDBn/gDqupLAAgU30YCuUVgguhFxeAucJhjuNzNBg="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6836,
+    "output_tokens": 849,
+    "total_tokens": 7685,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Minor citation error in set-aside candidate citation for item 2."
+    },
+    "claims": [
+     {
+      "claim_id": "summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_1:org:hi-p-philippines-technology-corpora:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_1:org:hi-p-philippines-technology-corpora:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_1:set_aside:org:hi-p-philippines-technology-corp",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:org:wencor-m-sdn-bhd:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:org:wencor-m-sdn-bhd:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:set_aside:org:flextronics-shah-alam-sdn-bhd",
+      "label": "unsupported",
+      "notes": "Cited wrong match citation (match:2:org:wencor-m-sdn-bhd)."
+     },
+     {
+      "claim_id": "item_2:set_aside:org:hi-p-philippines-technology-corp",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:set_aside:org:flextronics-technology-penang-sdn",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:set_aside:org:kinpo-electronics-philippines-inc",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "item_2:set_aside:org:syarikat-sin-kwang-plastic-industri",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "item_1:org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item_2:org:wencor-m-sdn-bhd",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['item_1:answer', 'item_1:org:hi-p-philippines-technology-corpora:match_reason', 'item_1:org:hi-p-philippines-technology-corpora:track_record', 'item_1:set_aside:org:hi-p-philippines-technology-corp', 'item_2:answer', 'item_2:org:wencor-m-sdn-bhd:match_reason', 'item_2:org:wencor-m-sdn-bhd:track_record', 'item_2:set_aside:org:flextronics-shah-alam-sdn-bhd', 'item_2:set_aside:org:flextronics-technology-penang-sdn', 'item_2:set_aside:org:hi-p-philippines-technology-corp', 'item_2:set_aside:org:kinpo-electronics-philippines-inc', 'item_2:set_aside:org:syarikat-sin-kwang-plastic-industri', 'summary']",
+    "candidate ids not in the sheet: ['item_1:org:hi-p-philippines-technology-corpora', 'item_2:org:wencor-m-sdn-bhd']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:17:03+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Minor citation error flagged in Item 2 set-aside citation. Overall, summary states refusal while items are answered cleanly.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R46-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-cand-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-cand-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-sa-1-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-cand-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-cand-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa-1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation match:2:org:wencor-m-sdn-bhd is cited for Flextronics set aside (wrong candidate scope).\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa-2-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa-3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa-4-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-sa-5-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3v9iW3vGrCanymL/iuDasn7Gef6H09xGC1GzMLCldroKqIPkxGrpGV+agPebmo3AeMGaB9jUqCq49MZhLCXE9BXCkodigKYTMS8SFs0F+cBiMMTq45U4PTOoxpioE1zwbn3Tm/4wdKf/BEqLJIr+IIDMs3E9FpILCOixv3lfGuDW4Ss/wfH8NcXuY89SmZbsmFp0mFxv27gfU4PustSHFiiIxiS4HE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6836,
+    "output_tokens": 686,
+    "total_tokens": 7522,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Minor citation error flagged in Item 2 set-aside citation. Overall, summary states refusal while items are answered cleanly."
+    },
+    "claims": [
+     {
+      "claim_id": "R46-summary",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     },
+     {
+      "claim_id": "R46-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-cand-1-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-cand-1-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-sa-1-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-cand-1-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-cand-1-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-sa-1-reason",
+      "label": "unsupported",
+      "notes": "Citation match:2:org:wencor-m-sdn-bhd is cited for Flextronics set aside (wrong candidate scope)."
+     },
+     {
+      "claim_id": "R46-item-2-sa-2-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-sa-3-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-sa-4-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-sa-5-reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R46-item-1-answer', 'R46-item-1-cand-1-match_reason', 'R46-item-1-cand-1-track_record', 'R46-item-1-sa-1-reason', 'R46-item-2-answer', 'R46-item-2-cand-1-match_reason', 'R46-item-2-cand-1-track_record', 'R46-item-2-sa-1-reason', 'R46-item-2-sa-2-reason', 'R46-item-2-sa-3-reason', 'R46-item-2-sa-4-reason', 'R46-item-2-sa-5-reason', 'R46-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:17:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 2,\n    \"notes\": \"The summary contains an invalid refutation/refusal claim ('I don't have enough data to support that.') despite both items being fully answered. One citation in set-aside 1 for item 2 was wrongly cited as match:2:org:wencor-m-sdn-bhd.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R46-summary\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Invalid refusal text in summary when both items were successfully answered; no citation provided.\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-1-s1-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-s1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier match citation (match:2:org:wencor-m-sdn-bhd) for Flextronics.\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-s2-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-s3-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-s4-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R46-item-2-s5-reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R46-item-1-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R46-item-2-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vCKiP0j34mP1vvOhlRKmhTEvksoVtwWFTEhExYMtLaK2TRhDLNrTTE8ij0MeYgnwIk4I7avM+RMs2xEXfDw6+ZmkRIq/Ds4690GSkbjAA/6uXNnp9ilbdP3WJvTw1rBT3N0ExcuZZtTCGlwMUTO9wvk6LRDy8iab1v1GbHLvpPnyevTED71XCzE/dZjyZ5UAT5XgjZui2rn0/bPSJj+bQwiz4fFg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6836,
+    "output_tokens": 823,
+    "total_tokens": 7659,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 2,
+     "notes": "The summary contains an invalid refutation/refusal claim ('I don't have enough data to support that.') despite both items being fully answered. One citation in set-aside 1 for item 2 was wrongly cited as match:2:org:wencor-m-sdn-bhd."
+    },
+    "claims": [
+     {
+      "claim_id": "R46-summary",
+      "label": "unsupported",
+      "notes": "Invalid refusal text in summary when both items were successfully answered; no citation provided."
+     },
+     {
+      "claim_id": "R46-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-1-s1-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-s1-reason",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier match citation (match:2:org:wencor-m-sdn-bhd) for Flextronics."
+     },
+     {
+      "claim_id": "R46-item-2-s2-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-s3-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-s4-reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R46-item-2-s5-reason",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R46-item-1-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R46-item-2-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R46-item-1-answer', 'R46-item-1-c1-match', 'R46-item-1-c1-track', 'R46-item-1-s1-reason', 'R46-item-2-answer', 'R46-item-2-c1-match', 'R46-item-2-c1-track', 'R46-item-2-s1-reason', 'R46-item-2-s2-reason', 'R46-item-2-s3-reason', 'R46-item-2-s4-reason', 'R46-item-2-s5-reason', 'R46-summary']",
+    "candidate ids not in the sheet: ['R46-item-1-c1', 'R46-item-2-c1']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "17fa08a815c4fe79bc8dfe0996947b3453897772c9ed721946e1ba765fe889ad",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 2,
+   "notes": "The summary contains an invalid refutation/refusal claim ('I don't have enough data to support that.') despite both items being fully answered. One citation in set-aside 1 for item 2 was wrongly cited as match:2:org:wencor-m-sdn-bhd."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

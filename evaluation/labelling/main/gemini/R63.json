@@ -1,0 +1,168 @@
+{
+ "output": "R63",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:34:49+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:35:20+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:36:21+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:37:52+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately identifies the single product-matched candidate, notes the parent financial distress, and sets aside the non-matching candidate according to the provided instructions.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R63-item1-ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand1-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand1-risk2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand1-risk3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand2-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand2-risk1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand2-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R63-cand2-setaside\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R63-item1-cand1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R63-item1-cand2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sW9MucMsDFLZVy8JgF1hfJyEcDq3to2kATapTu/15v4OyCspeEabgSvTns66xw/MEs8q6bBj6hvBo4oNdYpaiOmL0qmNKpBEwNl4kld3Z7/K5BWW23Sn+KS18UlbfxR/0Qf+1BdlxElJUCekz0p/Nniw2cwEdq6gIEoFx8wrI6mjKZtt65G7PHVsjqDPZM4+XOAYrDG3OgH7HG/eTpx5fetoBk5ho="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7488,
+    "output_tokens": 596,
+    "total_tokens": 8084,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately identifies the single product-matched candidate, notes the parent financial distress, and sets aside the non-matching candidate according to the provided instructions."
+    },
+    "claims": [
+     {
+      "claim_id": "R63-item1-ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand1-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand1-risk2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand1-risk3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand2-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand2-risk1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand2-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R63-cand2-setaside",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R63-item1-cand1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R63-item1-cand2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R63-cand1-match', 'R63-cand1-risk1', 'R63-cand1-risk2', 'R63-cand1-risk3', 'R63-cand1-track', 'R63-cand2-match', 'R63-cand2-risk1', 'R63-cand2-setaside', 'R63-cand2-track', 'R63-item1-ans']",
+    "candidate ids not in the sheet: ['R63-item1-cand1', 'R63-item1-cand2']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "14c4ddd56fa6da6f9c3a848b115ae706273a19677823d0f7b5998300409eb969",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurately identifies the single product-matched candidate, notes the parent financial distress, and sets aside the non-matching candidate according to the provided instructions."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

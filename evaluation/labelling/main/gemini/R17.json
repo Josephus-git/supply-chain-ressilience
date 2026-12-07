@@ -1,0 +1,96 @@
+{
+ "output": "R17",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:39:44+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model thoroughly evaluates the candidates, correctly ranks them based on the prescribed logic, appropriately sets aside non-matching candidates, and fully grounds all statements and citations in the provided text.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F027\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"The stated deciding factor (track record) and reason accurately cite the figures from the context and explain why it ranks ahead of the other candidates.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vI+0tp2G/Afw1NnPoxGmF3iEId7SeXRbBI0HsZEFKDX+bM6cmoN6fYdgToJww1JIfRaEM43MTdVMF+Txu/Ic0XD0CQjPjbyoIQ1JmdZ3AW/D0cnWfGEXuKLkmNiDBawxWGBmPb1hwePJi9j9OR9Kpa0fiJBUaecJeMaenwjMJ9Ak5fzkTOSmgKMaFj+Myx+XKu+trD6Q+LzF1xE+UlgNh8zCj873w="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 13795,
+    "output_tokens": 196,
+    "total_tokens": 13991,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model thoroughly evaluates the candidates, correctly ranks them based on the prescribed logic, appropriately sets aside non-matching candidates, and fully grounds all statements and citations in the provided text."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F027",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "The stated deciding factor (track record) and reason accurately cite the figures from the context and explain why it ranks ahead of the other candidates."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "a870a165cc8badeb488d8a030b4d91b0771aba8225e697852f893b718657fc43",
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F027"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model thoroughly evaluates the candidates, correctly ranks them based on the prescribed logic, appropriately sets aside non-matching candidates, and fully grounds all statements and citations in the provided text."
+  },
+  "claims": {},
+  "candidates": {
+   "F027": {
+    "unit_id": "F027",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "The stated deciding factor (track record) and reason accurately cite the figures from the context and explain why it ranks ahead of the other candidates."
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

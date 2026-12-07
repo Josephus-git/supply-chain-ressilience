@@ -1,0 +1,124 @@
+{
+ "output": "R38",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:07:37+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 4,\n    \"accuracy\": 3,\n    \"relevance\": 4,\n    \"actionability\": 2,\n    \"clarity\": 4,\n    \"insightfulness\": 1,\n    \"notes\": \"The model answered both items using the data correctly for candidate ranking, but hallucinated several non-existent citations for set-aside candidates. Furthermore, it failed to directly answer the high-level question ('which of these items would be hardest to replace?') in the summary or answer text.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C095\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Citation match:2:org:hi-p-philippines-technology-corp was not provided in the inputs (flagged not_found).\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3stPvOwfwrJWuHFqIE1a6QWp+1vtJaGOx/g0dOI5ZIiV1Ral5tQbppZj0V4j7zHpoQQyK+mn64ClCS9FBHPDQczGnCyg0Kj+4ZVlietWXGQ0c7qg4W6lRCudSrJPIe03I7jvuTveY3L2f0Dizh7XJD0PKtf7eO4CmzwNXQJR5bEM3hBEgmPjoW5+FWNln6cfVEDgBq7FvzzKBEPbVKvVKNN1VEFCiA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8282,
+    "output_tokens": 209,
+    "total_tokens": 8491,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 4,
+     "accuracy": 3,
+     "relevance": 4,
+     "actionability": 2,
+     "clarity": 4,
+     "insightfulness": 1,
+     "notes": "The model answered both items using the data correctly for candidate ranking, but hallucinated several non-existent citations for set-aside candidates. Furthermore, it failed to directly answer the high-level question ('which of these items would be hardest to replace?') in the summary or answer text."
+    },
+    "claims": [
+     {
+      "claim_id": "C095",
+      "label": "unsupported",
+      "notes": "Citation match:2:org:hi-p-philippines-technology-corp was not provided in the inputs (flagged not_found)."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C095"
+  ],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:08:05+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:08:39+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:09:42+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:11:13+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "9be7ff096ce20e2ac1e72e2d05874282bb851d4fec7f957b7d72c2c433b631db",
+ "labels": {
+  "rubric": {
+   "completeness": 4,
+   "accuracy": 3,
+   "relevance": 4,
+   "actionability": 2,
+   "clarity": 4,
+   "insightfulness": 1,
+   "notes": "The model answered both items using the data correctly for candidate ranking, but hallucinated several non-existent citations for set-aside candidates. Furthermore, it failed to directly answer the high-level question ('which of these items would be hardest to replace?') in the summary or answer text."
+  },
+  "claims": {
+   "C095": {
+    "claim_id": "C095",
+    "label": "unsupported",
+    "notes": "Citation match:2:org:hi-p-philippines-technology-corp was not provided in the inputs (flagged not_found)."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": []
+}

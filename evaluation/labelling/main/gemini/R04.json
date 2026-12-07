@@ -1,0 +1,126 @@
+{
+ "output": "R04",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:05:13+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The model correctly identifies that all candidates share a parent company (V.S. Industry Berhad) and are affected by the Typhoon Saudel disruption through Chinese exit ports. It properly applies product match priority, risk levels, and track record to rank the candidates clearly.\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F058\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Product match priority correctly places this candidate behind the other two due to having only 1 vacuum cleaner spare shipment compared to 23 and 3 for the others.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sSqChgjRpO/Bi9Ybi90cHET5M5Bhiu9WSB/iV6jQGXt/p53VAzXlUZ5c+9y35nh+c/AXGYFQnqL0cQwcmcyCmWN98RaM5vC8d17seguWvov1aOL8r9ufvB2PJR71+Rkm3mqX5IcgJwJjNv7aUuMbYclOD9T3Cwmqk19Op+ZysMiiP+YylRLvcKlmsp9o4t1l11g26/boHxkWsCWNsvZpxpkbxRtgs="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 10295,
+    "output_tokens": 218,
+    "total_tokens": 10513,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The model correctly identifies that all candidates share a parent company (V.S. Industry Berhad) and are affected by the Typhoon Saudel disruption through Chinese exit ports. It properly applies product match priority, risk levels, and track record to rank the candidates clearly."
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F058",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Product match priority correctly places this candidate behind the other two due to having only 1 vacuum cleaner spare shipment compared to 23 and 3 for the others."
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F058"
+  ]
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:29:54+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:30:25+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:31:26+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:32:57+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "536d0d973706abe2c970998abd949c758de3a3b0c2be6a621c7299ea39b67a0b",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "The model correctly identifies that all candidates share a parent company (V.S. Industry Berhad) and are affected by the Typhoon Saudel disruption through Chinese exit ports. It properly applies product match priority, risk levels, and track record to rank the candidates clearly."
+  },
+  "claims": {},
+  "candidates": {
+   "F058": {
+    "unit_id": "F058",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": "Product match priority correctly places this candidate behind the other two due to having only 1 vacuum cleaner spare shipment compared to 23 and 3 for the others."
+   }
+  }
+ },
+ "unlabelled": []
+}

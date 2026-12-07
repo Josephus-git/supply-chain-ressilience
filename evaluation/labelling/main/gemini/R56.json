@@ -1,0 +1,101 @@
+{
+ "output": "R56",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:31:19+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:32:05+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The answer provides a comprehensive evaluation and clear ranking of all candidates. Minor error in claim C118 regarding the date window definition, but overall highly accurate and actionable.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C118\",\n      \"label\": \"partial\",\n      \"notes\": \"2026-03-04 is inside the 1 March to 31 May 2026 window, not outside it, though the product mismatch is supported.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3seuaqQlbO16H2vRx8+Y/yBcRCHnkp09H7wOHPG7aA5dPmcAeWRwWhQdRrNSg74xb1LFtimSrKggFaCq739C5XMfNa4LDO0+87cuzo4sc6R/jxvc1VOfXEu34A88348okNQeUQ3PIZ6cact7zdqiz4A1W95JbOI0TQWTDm0tjmw6F77j0r6UoXy8Rg9Ec0T8WaMEaM0+qVLpM8ikkMSa+CtfhGd7GI="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 21305,
+    "output_tokens": 193,
+    "total_tokens": 21498,
+    "input_token_details": {
+     "cache_read": 19338
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The answer provides a comprehensive evaluation and clear ranking of all candidates. Minor error in claim C118 regarding the date window definition, but overall highly accurate and actionable."
+    },
+    "claims": [
+     {
+      "claim_id": "C118",
+      "label": "partial",
+      "notes": "2026-03-04 is inside the 1 March to 31 May 2026 window, not outside it, though the product mismatch is supported."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b868fe66a031b29570cb77d63f3af9b2866d103affa773449e4ebb78572bdcc7",
+ "requested": {
+  "claims": [
+   "C118"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The answer provides a comprehensive evaluation and clear ranking of all candidates. Minor error in claim C118 regarding the date window definition, but overall highly accurate and actionable."
+  },
+  "claims": {
+   "C118": {
+    "claim_id": "C118",
+    "label": "partial",
+    "notes": "2026-03-04 is inside the 1 March to 31 May 2026 window, not outside it, though the product mismatch is supported."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

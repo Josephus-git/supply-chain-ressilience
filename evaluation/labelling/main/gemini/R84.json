@@ -1,0 +1,346 @@
+{
+ "output": "R84",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:50:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C114\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R84-item1-org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R84-item1-org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R84-item1-org:vs-industrial-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R84-item1-org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3tSCxueP7gDQ81pXB4uOizgBCCwi1b45bhc7BSgHBOi1dy+WMDNerAk4HmhNmUkBlVU1OJfsJzO/UXgj0ezoI6UIForL8jGHexK0GR7LBw5hrESd41SMzaLJHIOBM/NEkambgD30go6DmGMPnMDcgVAEXiyaajFL0DNDp9372zzGRA9Bm0GQNcIyzAeErl4mIcyue3oj1gPUJMZhZ8V2PXLOt1FTA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8872,
+    "output_tokens": 362,
+    "total_tokens": 9234,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": ""
+    },
+    "claims": [
+     {
+      "claim_id": "C114",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R84-item1-org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R84-item1-org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R84-item1-org:vs-industrial-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R84-item1-org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['R84-item1-org:hi-p-philippines-technology-corpora', 'R84-item1-org:kinpo-electronics-philippines-inc', 'R84-item1-org:v-s-industrial-berhad', 'R84-item1-org:vs-industrial-philippines-inc']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:50:20+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly notes the country-level reciprocal tariffs affecting Philippines, Malaysia, and Taiwan. Ranking logical, though Kinpo Electronics Philippines is ranked higher based on no linked evidence while actually having country code HK in figures.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C114\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by match:1:org:vs-industrial-philippines-inc.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item_1_org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item_1_org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item_1_org:vs-industrial-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"item_1_org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3uSOxLt5hEBnAYPmc413ilNMuf5sOQ5F7NXhkVXakrACm/iBXOwEwSFUuQssA/+Z09WVo3wlmNbMTm2r6so3Ryg4bxlDwOYZdgbInlZhuvaOVB01F2RleDBqLJ0LVoIkiG7phkF+tidKbxzW7R4lodiZY+bs95TzwAkFG2ZlbKG/TeGar/q5WLreTBN3zLoYmeBj/Gz8GfszMwzgU3ASS+Sty8571I="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8872,
+    "output_tokens": 412,
+    "total_tokens": 9284,
+    "input_token_details": {
+     "cache_read": 7018
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly notes the country-level reciprocal tariffs affecting Philippines, Malaysia, and Taiwan. Ranking logical, though Kinpo Electronics Philippines is ranked higher based on no linked evidence while actually having country code HK in figures."
+    },
+    "claims": [
+     {
+      "claim_id": "C114",
+      "label": "supported",
+      "notes": "Fully supported by match:1:org:vs-industrial-philippines-inc."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "item_1_org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item_1_org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item_1_org:vs-industrial-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "item_1_org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['item_1_org:hi-p-philippines-technology-corpora', 'item_1_org:kinpo-electronics-philippines-inc', 'item_1_org:v-s-industrial-berhad', 'item_1_org:vs-industrial-philippines-inc']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:50:43+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately processes all candidates and set-asides, noting country-level tariffs and graph figures accurately.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C114\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by match:1:org:vs-industrial-philippines-inc.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R84-item-1-candidate-1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Candidate 1 has 3 shipments for the product (highest match volume).\"\n    },\n    {\n      \"unit_id\": \"R84-item-1-candidate-2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Candidate 2 has 0 linked evidence records as of the date compared to others.\"\n    },\n    {\n      \"unit_id\": \"R84-item-1-candidate-3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Track record separates candidate 3 from candidate 4/2.\"\n    },\n    {\n      \"unit_id\": \"R84-item-1-candidate-4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Two risks place candidate 4 lowest.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tSfLlifI/kxu0jAN71AUczo7Q8VAdhAoLLAq6n6QzuGUY0++DG0kXFxXURdyBtVR6fLlpd9GI6suJtiTiBSA/XWWsFAaGmP+h3T/sXDbK3tajpz7Kl24I4y/6Hv9MiCaieoTGQ+NdGSdn705H2ex7GYH4BD8LZ6TlLMGeayguhnf97svhjwYdk4hQxotdZZCIaFyEsXJUlQbFF+vOp+6B1ZYvR0so="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8872,
+    "output_tokens": 425,
+    "total_tokens": 9297,
+    "input_token_details": {
+     "cache_read": 7018
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately processes all candidates and set-asides, noting country-level tariffs and graph figures accurately."
+    },
+    "claims": [
+     {
+      "claim_id": "C114",
+      "label": "supported",
+      "notes": "Fully supported by match:1:org:vs-industrial-philippines-inc."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R84-item-1-candidate-1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Candidate 1 has 3 shipments for the product (highest match volume)."
+     },
+     {
+      "unit_id": "R84-item-1-candidate-2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Candidate 2 has 0 linked evidence records as of the date compared to others."
+     },
+     {
+      "unit_id": "R84-item-1-candidate-3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Track record separates candidate 3 from candidate 4/2."
+     },
+     {
+      "unit_id": "R84-item-1-candidate-4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Two risks place candidate 4 lowest."
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['R84-item-1-candidate-1', 'R84-item-1-candidate-2', 'R84-item-1-candidate-3', 'R84-item-1-candidate-4']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:50:57+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good concise analysis that clearly answers the prompt and correctly evaluates candidate rankings and risk exposures.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C114\",\n      \"label\": \"supported\",\n      \"notes\": \"Fully supported by the matched products data for org:vs-industrial-philippines-inc.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"org:hi-p-philippines-technology-corpora\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked #1 based on having the highest volume/closest product match.\"\n    },\n    {\n      \"unit_id\": \"org:kinpo-electronics-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked above others due to zero risk evidence linked as of the date.\"\n    },\n    {\n      \"unit_id\": \"org:vs-industrial-philippines-inc\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked lower than Kinpo due to tariff risk, but above Berhad due to fewer risk records/better track record.\"\n    },\n    {\n      \"unit_id\": \"org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked lowest due to having two country-level risk records.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vCi0Rlsfwh2Q0hjlda3BXs0LNUvZ1//fgX0XHj8EFygF1v8S9HyKZWv1KNhfgMkcek/8FufEZhFjUHB0azQcY54Dfj5zUjRAaq9Dg69tr39iIIZqQuxm1QUogT0I/+5vCScRU/0k1tYQftoQEmFisgGV5EwlVmtHEo++ywMs0299qYEr0lnwA+02lMXHWZ/y5UiRJxY8wfyp9LsgnTzgbQgeeAfOw="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8872,
+    "output_tokens": 439,
+    "total_tokens": 9311,
+    "input_token_details": {
+     "cache_read": 7018
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good concise analysis that clearly answers the prompt and correctly evaluates candidate rankings and risk exposures."
+    },
+    "claims": [
+     {
+      "claim_id": "C114",
+      "label": "supported",
+      "notes": "Fully supported by the matched products data for org:vs-industrial-philippines-inc."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "org:hi-p-philippines-technology-corpora",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked #1 based on having the highest volume/closest product match."
+     },
+     {
+      "unit_id": "org:kinpo-electronics-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked above others due to zero risk evidence linked as of the date."
+     },
+     {
+      "unit_id": "org:vs-industrial-philippines-inc",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked lower than Kinpo due to tariff risk, but above Berhad due to fewer risk records/better track record."
+     },
+     {
+      "unit_id": "org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked lowest due to having two country-level risk records."
+     }
+    ]
+   },
+   "problems": [
+    "candidate ids not in the sheet: ['org:hi-p-philippines-technology-corpora', 'org:kinpo-electronics-philippines-inc', 'org:v-s-industrial-berhad', 'org:vs-industrial-philippines-inc']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "70329462581395aabe18a8c28280f32e4187f6d232f32dbaa9fe054cb4a4ead7",
+ "requested": {
+  "claims": [
+   "C114"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Good concise analysis that clearly answers the prompt and correctly evaluates candidate rankings and risk exposures."
+  },
+  "claims": {
+   "C114": {
+    "claim_id": "C114",
+    "label": "supported",
+    "notes": "Fully supported by the matched products data for org:vs-industrial-philippines-inc."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

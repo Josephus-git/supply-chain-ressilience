@@ -1,0 +1,208 @@
+{
+ "output": "R25",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:49:33+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:50:03+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The model correctly answered the query regarding ports and reliability limits. It accurately noted that both Hi-P entities share a parent company and carefully pointed out that the data reflects volume/recency rather than performance failures.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R25:summary\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-1:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-1:risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-1:risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-1:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-2:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-2:risk-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-2:risk-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:cand-2:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R25:item-1:country-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R25:item-1:cand-1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R25:item-1:cand-2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uQoOxh31zs+Mj0m8NBsBNmakUQf1G+KlaMioDNpK3D8tUtaAKhbN+2nd0fzlf1larHvzjiW/COhDW6MNZPz/FvG/qNx3EG4DrxbUdrDXxwQo5zhJruDBE0/NYZDfUR/UsO+EvLqMjvzSdBolyusyIIlkRNfx93KTYOTWO/t6Atvwi6lRAgXFRCYPjdxwDgXIb1cvXGtY/kRa06QKffIJ/UBpN3rQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6727,
+    "output_tokens": 702,
+    "total_tokens": 7429,
+    "input_token_details": {
+     "cache_read": 1612
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The model correctly answered the query regarding ports and reliability limits. It accurately noted that both Hi-P entities share a parent company and carefully pointed out that the data reflects volume/recency rather than performance failures."
+    },
+    "claims": [
+     {
+      "claim_id": "R25:summary",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-1:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-1:risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-1:risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-1:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-2:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-2:risk-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-2:risk-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:cand-2:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R25:item-1:country-note-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R25:item-1:cand-1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R25:item-1:cand-2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R25:item-1:answer', 'R25:item-1:cand-1:match_reason', 'R25:item-1:cand-1:risk-1', 'R25:item-1:cand-1:risk-2', 'R25:item-1:cand-1:track_record', 'R25:item-1:cand-2:match_reason', 'R25:item-1:cand-2:risk-1', 'R25:item-1:cand-2:risk-2', 'R25:item-1:cand-2:track_record', 'R25:item-1:country-note-1', 'R25:summary']",
+    "candidate ids not in the sheet: ['R25:item-1:cand-1', 'R25:item-1:cand-2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:52:07+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:53:42+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"Excellent analysis highlighting the shared parent company, clarifying the limitations of the volume/recency graph regarding reliability/on-time data, and thoroughly evaluating both candidates with accurate links and metrics.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tKXzEPs6Y65AdFem8WRy0pGgEBnkKsjeMD197QlHInGhl9oK9Anu8AijocVfKXq7SWfUq62lV3mEfG+2TLkvaWM9jL5ZXDkIdCA40DtWtNbcDvSvtzXLy/sVk0xd4RqzDLJcAfiXtNCTi1hpzmFnudEh43vbtZ+Jk2Ww2+T0EidbUOXb9BBXEx2oeTV1185xlMrUHlb9x6UuGQE9uZuWBLNqDcDvs="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6727,
+    "output_tokens": 121,
+    "total_tokens": 6848,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "Excellent analysis highlighting the shared parent company, clarifying the limitations of the volume/recency graph regarding reliability/on-time data, and thoroughly evaluating both candidates with accurate links and metrics."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "76e22f3a4dd602ab598be8c6591f843d3aa9ff458d37b7db6626c4482ab50777",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "Excellent analysis highlighting the shared parent company, clarifying the limitations of the volume/recency graph regarding reliability/on-time data, and thoroughly evaluating both candidates with accurate links and metrics."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

@@ -1,0 +1,115 @@
+{
+ "output": "R41",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:13:14+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:13:44+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:14:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:16:15+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"Excellent analysis synthesising the shared corporate parent, accurate evaluation of carriers, and clear distinction between candidate options.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C069\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately describes the weak port-code link, dates (26-28 Aug 2026), and resumption date supported by PORT-2026-CN-SAUDEL-NINGBO-001.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vgJr0Mp1X0FKdGNkTc3E8eM/9G+Q43RVpU3x9XL6XfEHsB32EcjW8s+rrfeVtB1xPPVcdUKHyLHg8usZ5iYwmSm5Gv7WvwPxdgLBKWzEtgov63AQMnTLewORw2jNUIMMmgDQ/0V9fIaQj9BF71SIFHUseF/cimpUavUIm7hFFO1IAml2Byy6Zp4rc+2y5doNsN9lLrrF7yr6Vw8ye+w06A3BJMYQ=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 8936,
+    "output_tokens": 191,
+    "total_tokens": 9127,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "Excellent analysis synthesising the shared corporate parent, accurate evaluation of carriers, and clear distinction between candidate options."
+    },
+    "claims": [
+     {
+      "claim_id": "C069",
+      "label": "supported",
+      "notes": "Accurately describes the weak port-code link, dates (26-28 Aug 2026), and resumption date supported by PORT-2026-CN-SAUDEL-NINGBO-001."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "923ffb9bca06f568937ed6077db0c95b7fe750b7ee8921039a8df8378ff8aefe",
+ "requested": {
+  "claims": [
+   "C069"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "Excellent analysis synthesising the shared corporate parent, accurate evaluation of carriers, and clear distinction between candidate options."
+  },
+  "claims": {
+   "C069": {
+    "claim_id": "C069",
+    "label": "supported",
+    "notes": "Accurately describes the weak port-code link, dates (26-28 Aug 2026), and resumption date supported by PORT-2026-CN-SAUDEL-NINGBO-001."
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

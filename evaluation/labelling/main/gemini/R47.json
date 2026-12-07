@@ -1,0 +1,151 @@
+{
+ "output": "R47",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:26+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C092\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"C117\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F060\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tPEwrpKd9D19wfjbPL9JP7AdV+59G7BIfWIVEDRNK3gWQXLTxC40AVUmI1zwJ1Ur7jcKHXmrO0nJnDWG4N6Y2RG8LaIkZf9EPuXQSVcRZisZsTmKmaAXjKi6GtydBBoMC9WQeCLom7o0/aUBPvFxeNjAvHXiJsBYr+45emFGbmEDFM3ljcC5GkVXJt2TvXXUuQeNgm3eC7wWmz1HMHWMVE65JBoxY="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 19459,
+    "output_tokens": 201,
+    "total_tokens": 19660,
+    "input_token_details": {
+     "cache_read": 17500
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": ""
+    },
+    "claims": [
+     {
+      "claim_id": "C092",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "C117",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "F060",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [
+   "C092",
+   "C117"
+  ],
+  "candidates": [
+   "F060"
+  ]
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:17:21+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:17:52+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:18:57+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:20:40+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "daee11b36c36e48c925d0626875516ff33bc07f80e6131df29c0c7b471f64b8e",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": ""
+  },
+  "claims": {
+   "C092": {
+    "claim_id": "C092",
+    "label": "supported",
+    "notes": ""
+   },
+   "C117": {
+    "claim_id": "C117",
+    "label": "supported",
+    "notes": ""
+   }
+  },
+  "candidates": {
+   "F060": {
+    "unit_id": "F060",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": ""
+   }
+  }
+ },
+ "unlabelled": []
+}

@@ -1,0 +1,200 @@
+{
+ "output": "R95",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:52:28+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:52:59+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:54:00+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 2,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 2,\n    \"clarity\": 4,\n    \"insightfulness\": 2,\n    \"notes\": \"The model only ranks candidate 1 (Meiban) and ignores/omits all other candidates shipping from Tanjung Pelepas (e.g. Ihastek, Syarikat Sin Kwang, Wencor, Flextronics, V S Industrial), failing to provide a complete comparison across candidates as requested.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c-0\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c-4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item-1-org-meiban-technologies-malaysia-sdn\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Only one candidate was evaluated/ranked in the output for this item.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vy25xsxfhf2C7kM9OaZkJxzAgfDTHoceU0u2cbl4qbT1RdnBn7I062u/3bXofMcoPVLIEZYUacJVHiNANB2s+io4G3dXP6p1A21wr7/K2ezhPlD59Hmfo3Cjw6NUQm6dONsCSD+Urz6K1ApR3byMHpsa4TZ/7AMhf/rCiPgDiikf+XHTUpff3r7mE3qDAq1TXgRtR2lETAsjaqIoBwZqZSYnx/6A=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 11903,
+    "output_tokens": 384,
+    "total_tokens": 12287,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 2,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 2,
+     "clarity": 4,
+     "insightfulness": 2,
+     "notes": "The model only ranks candidate 1 (Meiban) and ignores/omits all other candidates shipping from Tanjung Pelepas (e.g. Ihastek, Syarikat Sin Kwang, Wencor, Flextronics, V S Industrial), failing to provide a complete comparison across candidates as requested."
+    },
+    "claims": [
+     {
+      "claim_id": "c-0",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c-4",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "item-1-org-meiban-technologies-malaysia-sdn",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Only one candidate was evaluated/ranked in the output for this item."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c-0', 'c-1', 'c-2', 'c-3', 'c-4']",
+    "candidate ids not in the sheet: ['item-1-org-meiban-technologies-malaysia-sdn']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:54:29+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 3,\n    \"relevance\": 4,\n    \"actionability\": 2,\n    \"clarity\": 3,\n    \"insightfulness\": 2,\n    \"notes\": \"The output severely fails completeness by ignoring almost all candidates provided for the item and ranking only a single supplier (Meiban Technologies). It also misses that Meiban's listed parent is just its full legal name rather than a genuinely larger group, although it briefly notes this caveat.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c0\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"c4\",\n      \"label\": \"partial\",\n      \"notes\": \"Mentions Wencor M even though Wencor M was not ranked or detailed in the answer.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sLxTdVj846yXhjOT6ibJDVWekefQApBCo2C2pEEXMXr8V+SiuSn1tshIU8YGzz+i6a13exTKxe0fSnml+EA3t9L/IzBif+uF2locClqaUfIpLCcWQriV+5Ub7YCLfU6cS2wyU1JBOIR74D2N1kRJbnsfZhrb0z8aApiTbhZ5PDWi0i21tAy0VXKD9eE1GuptNSFh+kdv2r1UOVvPZvJU6WBSQnlxw="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 11903,
+    "output_tokens": 318,
+    "total_tokens": 12221,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 3,
+     "relevance": 4,
+     "actionability": 2,
+     "clarity": 3,
+     "insightfulness": 2,
+     "notes": "The output severely fails completeness by ignoring almost all candidates provided for the item and ranking only a single supplier (Meiban Technologies). It also misses that Meiban's listed parent is just its full legal name rather than a genuinely larger group, although it briefly notes this caveat."
+    },
+    "claims": [
+     {
+      "claim_id": "c0",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "c4",
+      "label": "partial",
+      "notes": "Mentions Wencor M even though Wencor M was not ranked or detailed in the answer."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c0', 'c1', 'c2', 'c3', 'c4']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "42158dda6640c7bf1ba57533337f6e5feff3cfaca506c5b6d9422ed4c5518295",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 3,
+   "relevance": 4,
+   "actionability": 2,
+   "clarity": 3,
+   "insightfulness": 2,
+   "notes": "The output severely fails completeness by ignoring almost all candidates provided for the item and ranking only a single supplier (Meiban Technologies). It also misses that Meiban's listed parent is just its full legal name rather than a genuinely larger group, although it briefly notes this caveat."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

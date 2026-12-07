@@ -24,5 +24,50 @@
     "candidates_per_arm": 20,
     "double_share": 0.2,
     "double_labelled_drawn": "per arm, from that arm's sampled units"
+  },
+  "second_rater": {
+    "rater": "GM",
+    "model_requested": [
+      "gemini-3.6-flash"
+    ],
+    "model_reported": [
+      "gemini-3.6-flash"
+    ],
+    "settings": [
+      {
+        "langchain_google_genai": "4.2.1",
+        "max_output_tokens": 16000,
+        "structured_output": "json_schema",
+        "temperature": 1.0,
+        "temperature_set_by": "LangChain default for the model (not set here)",
+        "thinking_level": "low",
+        "timeout_s": 300
+      }
+    ],
+    "instructions_sha256": [
+      "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440"
+    ],
+    "outputs": 20,
+    "calls": 46,
+    "input_tokens": 122418,
+    "output_tokens": 10802,
+    "retried": [
+      "R102",
+      "R104",
+      "R105",
+      "R106",
+      "R107",
+      "R108",
+      "R109",
+      "R112",
+      "R113",
+      "R115",
+      "R97",
+      "R98",
+      "R99"
+    ],
+    "unlabelled": {},
+    "first_call": "2026-12-07T18:56:35+00:00",
+    "last_call": "2026-12-07T19:04:53+00:00"
   }
 }

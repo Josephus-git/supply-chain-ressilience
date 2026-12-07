@@ -1,0 +1,96 @@
+{
+ "output": "R36",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:06:41+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"\"\n  },\n  \"claims\": [],\n  \"candidates\": [\n    {\n      \"unit_id\": \"F046\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vE16HplFA6GThvVbZyyVN4K+9wUApj1a5Fm4WRP5hvgilWy8t4jFjs+LcdPvGJEnMC6o2n43rNiQQvq1S5cZojG6Zb+zQNNxDkCRHxz9m/MnRoI+HuIQeU7u/Ix3yPKfI8sZxTNbjTPvKJ/n3k7vVvZbyA3mPUjHJfxu7jwB9W9JcjUntQ4tajAaYwu1RylHvYIXqnFdBnrbTq6FmfRuc6tGaOvRo="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 16068,
+    "output_tokens": 132,
+    "total_tokens": 16200,
+    "input_token_details": {
+     "cache_read": 14129
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": ""
+    },
+    "claims": [],
+    "candidates": [
+     {
+      "unit_id": "F046",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "0404f9160bdcf72f2d851cb53cc595309b28f6e56e6b32012f8bb2b16f6ec455",
+ "requested": {
+  "claims": [],
+  "candidates": [
+   "F046"
+  ]
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": ""
+  },
+  "claims": {},
+  "candidates": {
+   "F046": {
+    "unit_id": "F046",
+    "factor_consistent": "yes",
+    "reason_cited": "yes",
+    "notes": ""
+   }
+  }
+ },
+ "unlabelled": [],
+ "status": "done"
+}

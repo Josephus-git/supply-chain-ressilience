@@ -1,0 +1,278 @@
+{
+ "output": "R113",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:02:38+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned a standard fixed refusal because no model was called and no evidence was provided.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R113-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal response.\"\n    },\n    {\n      \"claim_id\": \"R113-item1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal response.\"\n    },\n    {\n      \"claim_id\": \"R113-item2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal response.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sKNZm2BvTTcylLJNoJgMrEJ4s27js6T/HhPeLmznTY5W4r7QwReqhDEefO4t6L3n06ecb9GOUMdsrXNP7CkenmPGHCD7PET4wWO9o/lIMqQnE3rRUr/XWM976vrhWamaIB2cp8Be1zR1Y6dT8eV6xEaBZaEluhR17HhsRgxAHaA9NCQK43iPuLU8O3ewZdPylOxpm8gwZt8Nh1UZSArU5nrPQtEg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 2036,
+    "output_tokens": 230,
+    "total_tokens": 2266,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned a standard fixed refusal because no model was called and no evidence was provided."
+    },
+    "claims": [
+     {
+      "claim_id": "R113-summary",
+      "label": "refusal",
+      "notes": "Standard refusal response."
+     },
+     {
+      "claim_id": "R113-item1-answer",
+      "label": "refusal",
+      "notes": "Standard refusal response."
+     },
+     {
+      "claim_id": "R113-item2-answer",
+      "label": "refusal",
+      "notes": "Standard refusal response."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R113-item1-answer', 'R113-item2-answer', 'R113-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:03:15+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned a standard refusal because no data was provided.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R113-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R113-item-1\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R113-item-2\",\n      \"label\": \"refusal\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vEfGhh35cOP0aLlxcqD0WEViqt49bUh3GFZTTWk3pKArxH/dQ2Gr7Ylt+D72mAsOGxI6yj7eaSsIM3XITQqwyDynztbkPrv3s/VTOu1HU2QWGxoXo8V6H7F2SBgNSD4VD237JFWYMYjLYXnVlaklk/mtMFIXPTwraUL6np4o4HcjGFAZ7FwFkCpBteb7z3A8jfEQ3EcZx1ieiQkI5JNGYrep9tYg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 2036,
+    "output_tokens": 210,
+    "total_tokens": 2246,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned a standard refusal because no data was provided."
+    },
+    "claims": [
+     {
+      "claim_id": "R113-summary",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R113-item-1",
+      "label": "refusal",
+      "notes": ""
+     },
+     {
+      "claim_id": "R113-item-2",
+      "label": "refusal",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R113-item-1', 'R113-item-2', 'R113-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:03:48+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an explicit refusal due to missing data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R113-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"System explicit refusal: 'I don't have enough data to support that.'\"\n    },\n    {\n      \"claim_id\": \"R113-item1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"System explicit refusal: 'I don't have enough data to support that.'\"\n    },\n    {\n      \"claim_id\": \"R113-item2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"System explicit refusal: 'I don't have enough data to support that.'\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vNm8RwsGHUsjueMQ9zUo9xFwKRDyzx1UB8vWdByBygYaYszyQwZ7ZXJqeJ4RoZPupw96V+afIIBFZc3x0V1UUFqaWrw0SiuvsMnQC9WEmmFWtke+OtNxL4+6zOb+3gr4HHc9f6wHBbzCe905iDlvL75IYmZ4CupA6Iwa3zx7FPaafFVwRyvkGvsJuAiWJnhlq3CgPdX5KDsbkrWt2euIrKH9HK7w=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 2036,
+    "output_tokens": 259,
+    "total_tokens": 2295,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an explicit refusal due to missing data."
+    },
+    "claims": [
+     {
+      "claim_id": "R113-summary",
+      "label": "refusal",
+      "notes": "System explicit refusal: 'I don't have enough data to support that.'"
+     },
+     {
+      "claim_id": "R113-item1-answer",
+      "label": "refusal",
+      "notes": "System explicit refusal: 'I don't have enough data to support that.'"
+     },
+     {
+      "claim_id": "R113-item2-answer",
+      "label": "refusal",
+      "notes": "System explicit refusal: 'I don't have enough data to support that.'"
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R113-item1-answer', 'R113-item2-answer', 'R113-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:04:16+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned a standard refusal because no data/model was available.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R113-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R113-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R113-item-2-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uUv/60PQYzlmdWxILyzp659FXQe3NE+uBdkEeRJMNgSpjkxQAKH63T851E13iNZ84l0tzBSbxgxWVEqOWC/Sl18/NrnttY6ePcb9c613SLBWoNVbNq5bU9+6qWD9QDgL2SZJXvShkGbKsC8s6/5JaHPmBTia+kIRcFfd0HD1xE3thCz89GoAlIPBR+V9RW0XI2uGbvpfEl2rvqx1Nk5re1T3+muA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 2036,
+    "output_tokens": 228,
+    "total_tokens": 2264,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned a standard refusal because no data/model was available."
+    },
+    "claims": [
+     {
+      "claim_id": "R113-summary",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     },
+     {
+      "claim_id": "R113-item-1-answer",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     },
+     {
+      "claim_id": "R113-item-2-answer",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R113-item-1-answer', 'R113-item-2-answer', 'R113-summary']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "c6c01de662c6546bf0cad735010ddfddf19b5f576ac4412e882902a5aabf9512",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned a standard refusal because no data/model was available."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

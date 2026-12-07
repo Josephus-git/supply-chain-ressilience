@@ -1,0 +1,268 @@
+{
+ "output": "R58",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:32:39+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model provided a thorough and well-structured response addressing the US tariff risks for Airwrap stylers sourced from the Philippines and Malaysia. It correctly categorized candidates, evaluated risks, and noted key distinctions such as country-level tariff context. Minor citation errors occurred in the set-aside section where citations for a different candidate match were used.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"item_1_answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by matched product record for vs-industrial-philippines-inc and TARIFF-2025-US-PH-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"c1_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matches matched_products data for Kinpo Electronics Philippines Inc.\"\n    },\n    {\n      \"claim_id\": \"c1_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures for shipments (8) and last arrival (2025-07-27).\"\n    },\n    {\n      \"claim_id\": \"c2_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matches matched_products data for Hi P Philippines Technology Corp.\"\n    },\n    {\n      \"claim_id\": \"c2_risk_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-PH-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"c2_risk_2\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by VESSEL-2025-MAERSK-MARIE-001.\"\n    },\n    {\n      \"claim_id\": \"c2_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures for shipments (2) and last arrival (2025-06-09).\"\n    },\n    {\n      \"claim_id\": \"c3_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matches matched_products data for Vs Industrial Philippines Inc.\"\n    },\n    {\n      \"claim_id\": \"c3_risk_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-PH-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"c3_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures for shipments (1) and last arrival (2025-08-02).\"\n    },\n    {\n      \"claim_id\": \"c4_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matches matched_products data for V S Industrial Berhad.\"\n    },\n    {\n      \"claim_id\": \"c4_risk_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-MY-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"c4_risk_2\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by RESTRICT-2025-MY-001.\"\n    },\n    {\n      \"claim_id\": \"c4_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures for shipments (2) and last arrival (2025-05-06).\"\n    },\n    {\n      \"claim_id\": \"c5_match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"Matches matched_products data for Hi P Philippines Technology Corpora.\"\n    },\n    {\n      \"claim_id\": \"c5_risk_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-TW-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"c5_track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by graph figures for shipments (15) and last arrival (2025-07-08).\"\n    },\n    {\n      \"claim_id\": \"set_aside_1\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier match citation (match:1:org:hi-p-philippines-technology-corpora instead of Hip Philipines Technology Corp note).\"\n    },\n    {\n      \"claim_id\": \"set_aside_2\",\n      \"label\": \"unsupported\",\n      \"notes\": \"Cited wrong supplier match citation (match:1:org:hi-p-philippines-technology-corpora instead of Flextronics Shah Alam Sdn Bhd note).\"\n    },\n    {\n      \"claim_id\": \"country_note_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-MY-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"country_note_2\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-PH-RECIPROCAL.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"item_1_candidate_1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Candidate 1 has no linked tariff risk records (due to HK graph country), placing it above candidates with active country tariff risks.\"\n    },\n    {\n      \"unit_id\": \"item_1_candidate_2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked below Kinpo due to country tariff and vessel disruption risks.\"\n    },\n    {\n      \"unit_id\": \"item_1_candidate_3\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked by recency among suppliers sharing same PH country tariff risk without extra vessel disruption.\"\n    },\n    {\n      \"unit_id\": \"item_1_candidate_4\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked below PH suppliers with single tariff risk because it has both MY tariff risk and government restrictions risk.\"\n    },\n    {\n      \"unit_id\": \"item_1_candidate_5\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Ranked last among matched candidates due to higher nominal tariff rate (20% for TW vs 19% for PH/MY).\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 9205,
+    "output_tokens": 4151,
+    "total_tokens": 13356,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 2482
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model provided a thorough and well-structured response addressing the US tariff risks for Airwrap stylers sourced from the Philippines and Malaysia. It correctly categorized candidates, evaluated risks, and noted key distinctions such as country-level tariff context. Minor citation errors occurred in the set-aside section where citations for a different candidate match were used."
+    },
+    "claims": [
+     {
+      "claim_id": "item_1_answer",
+      "label": "supported",
+      "notes": "Supported by matched product record for vs-industrial-philippines-inc and TARIFF-2025-US-PH-RECIPROCAL."
+     },
+     {
+      "claim_id": "c1_match_reason",
+      "label": "supported",
+      "notes": "Matches matched_products data for Kinpo Electronics Philippines Inc."
+     },
+     {
+      "claim_id": "c1_track_record",
+      "label": "supported",
+      "notes": "Supported by graph figures for shipments (8) and last arrival (2025-07-27)."
+     },
+     {
+      "claim_id": "c2_match_reason",
+      "label": "supported",
+      "notes": "Matches matched_products data for Hi P Philippines Technology Corp."
+     },
+     {
+      "claim_id": "c2_risk_1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-PH-RECIPROCAL."
+     },
+     {
+      "claim_id": "c2_risk_2",
+      "label": "supported",
+      "notes": "Supported by VESSEL-2025-MAERSK-MARIE-001."
+     },
+     {
+      "claim_id": "c2_track_record",
+      "label": "supported",
+      "notes": "Supported by graph figures for shipments (2) and last arrival (2025-06-09)."
+     },
+     {
+      "claim_id": "c3_match_reason",
+      "label": "supported",
+      "notes": "Matches matched_products data for Vs Industrial Philippines Inc."
+     },
+     {
+      "claim_id": "c3_risk_1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-PH-RECIPROCAL."
+     },
+     {
+      "claim_id": "c3_track_record",
+      "label": "supported",
+      "notes": "Supported by graph figures for shipments (1) and last arrival (2025-08-02)."
+     },
+     {
+      "claim_id": "c4_match_reason",
+      "label": "supported",
+      "notes": "Matches matched_products data for V S Industrial Berhad."
+     },
+     {
+      "claim_id": "c4_risk_1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-MY-RECIPROCAL."
+     },
+     {
+      "claim_id": "c4_risk_2",
+      "label": "supported",
+      "notes": "Supported by RESTRICT-2025-MY-001."
+     },
+     {
+      "claim_id": "c4_track_record",
+      "label": "supported",
+      "notes": "Supported by graph figures for shipments (2) and last arrival (2025-05-06)."
+     },
+     {
+      "claim_id": "c5_match_reason",
+      "label": "supported",
+      "notes": "Matches matched_products data for Hi P Philippines Technology Corpora."
+     },
+     {
+      "claim_id": "c5_risk_1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-TW-RECIPROCAL."
+     },
+     {
+      "claim_id": "c5_track_record",
+      "label": "supported",
+      "notes": "Supported by graph figures for shipments (15) and last arrival (2025-07-08)."
+     },
+     {
+      "claim_id": "set_aside_1",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier match citation (match:1:org:hi-p-philippines-technology-corpora instead of Hip Philipines Technology Corp note)."
+     },
+     {
+      "claim_id": "set_aside_2",
+      "label": "unsupported",
+      "notes": "Cited wrong supplier match citation (match:1:org:hi-p-philippines-technology-corpora instead of Flextronics Shah Alam Sdn Bhd note)."
+     },
+     {
+      "claim_id": "country_note_1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-MY-RECIPROCAL."
+     },
+     {
+      "claim_id": "country_note_2",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-PH-RECIPROCAL."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "item_1_candidate_1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Candidate 1 has no linked tariff risk records (due to HK graph country), placing it above candidates with active country tariff risks."
+     },
+     {
+      "unit_id": "item_1_candidate_2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked below Kinpo due to country tariff and vessel disruption risks."
+     },
+     {
+      "unit_id": "item_1_candidate_3",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked by recency among suppliers sharing same PH country tariff risk without extra vessel disruption."
+     },
+     {
+      "unit_id": "item_1_candidate_4",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked below PH suppliers with single tariff risk because it has both MY tariff risk and government restrictions risk."
+     },
+     {
+      "unit_id": "item_1_candidate_5",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Ranked last among matched candidates due to higher nominal tariff rate (20% for TW vs 19% for PH/MY)."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c1_match_reason', 'c1_track_record', 'c2_match_reason', 'c2_risk_1', 'c2_risk_2', 'c2_track_record', 'c3_match_reason', 'c3_risk_1', 'c3_track_record', 'c4_match_reason', 'c4_risk_1', 'c4_risk_2', 'c4_track_record', 'c5_match_reason', 'c5_risk_1', 'c5_track_record', 'country_note_1', 'country_note_2', 'item_1_answer', 'set_aside_1', 'set_aside_2']",
+    "candidate ids not in the sheet: ['item_1_candidate_1', 'item_1_candidate_2', 'item_1_candidate_3', 'item_1_candidate_4', 'item_1_candidate_5']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:33:09+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\"rubric\":{\"completeness\":5,\"accuracy\":4,\"relevance\":5,\"actionability\":5,\"clarity\":5,\"insightfulness\":4,\"notes\":\"Overall complete and accurate analysis. Set-aside candidates cite the wrong match citation, which was caught by automated checks.\"},\"claims\":[],\"candidates\":[]}",
+     "extras": {
+      "signature": "EqEfCp4fAVjVB3sw3tMI9kbzMRCY7TinZmwdsQQraZ9YnM9ZHYH9/Py0IYkMFYVNo+T8s0XMnfgjVE/bEZy5dfQ9AREyE3zLQIoFyya9cyw921FARC96IcqjekOQwkFpHt+8KUfsuY9upWOI4zVQNdY++B/DoHT6ojOz4DNROBudvIPUFLxYTscvOWGXyBFwaejx+815tuwliA+LFdhnjsI1gqqDPUNmXPiPqmOMRGD0xzazK+guyh29HpAeKtRH87/QCMX0LGagngaDV10ZXtNRJn3zyciXpk5Q47GUSyVIPxlaP4WMBpWbHfoO83+8NuXc4Ssuzy8f3fE53nxLvQyKO9C/2xDEFBpyU8cheydE6uPm9BbKuRtaBubQmmWcMDEn7vYNpnS0NpGDTJU1wDcChK7KDbEIXFRSuWpPNhH519nfzi5EDUc/uSijsnzIPphMA4wYK0rLU3llnOZDFZlBQGtDVS+M4oNep1+mdGmvnHit+/YPdaFVx4+mxtU4LiPD0QJD7cRyFFXICCy+3BJrQydY8+OrA51IPz+wg1vgviZ6B+cF3SEAsO0/ZQNRb1wElt82Io+7r+BehL3R8mWb2Z8tKWtrGvhXEwoVXIDXWp0Y3HUIhJtjz+/JvaBzF4FEsSiHn350H73ASbz8+kTZxVSIj+wt2GsNaSYAd1gpbcYA7YuknU1t12gBB2f+8fCFO7Uxynsjuk77d/ggxVNT2oruRwrPzKyj9/vOiSEj/uqShRH/GHKa2qM6hluREWRN8BZB0Pu+5cPXVcTTTiHsA4Lw85w6zjm8LMyYEW0hRs4Uds6AP1knFPPvGWbMwkjcYR4ch9FpqEGVIxVSW3AbOSAGyl1K7SGClwX0270aHz1dMni2+aaP3D1QdI8F9ImCgZQ15581owJjn0YwRAFylPojgbjjTqCi5Wl6qA+m+KTwvtLTmnIlvVvzdpkKDgSgjfStPnfxG/1STSYOKcoxEi9/Ivr/aCM9Jw5fJOPTGB3ON8BpIi16Adi55tdhshIumEU1vvqczH3IpgMoDw+LlPs803sgRYCgryGZghap89MjD5BAhM78V6jDbn3J7unfSvjVVeT9Whfv3ZRpi/pP8WLYxG50wYpcd1pfPd2SEL0lWixmOhzvqmdtyn5yCAL9vA2PcSiCyGRecTCOa85unuUEiZsWeFVEa1UkO9186xXtghOFHY+/+IhYhoWen4PFjSRxr0ersYAnGwd5wGDa/1dAe4hA8TysckgJYfx5d9n/hDVjyU0kPqPCNXb+dkYK+zCNTU0JLNBWSmdB4Gp32xzfcpGUfw0EZzvDBmHa47uvQaYwCbQMzFEjftGQ0CtAOos8yowTbHSdlKYeQkcNrIST/BK/IIeIr7Sr9pbIj6bATqlYaZpBjJyJoa8S8U2ja4BziQFGmciMpRjiiUEwkWnMDjjttNQVZCdhe64KBuS1hHLgr2vfonF20hi6dBhqi3/feJQx7kUhwcalxSrwtUKGvqzImN/8cBurt49bdfKngUS5OEgySBqWlPEDS/ikvP+gv7iRyJQxD5h2/q/NCDY+XQ0+GoxkYDXVz+RDQjI3cxoAIy/RVK3g+G6Kno3rg4m/VKrvJar6U6UOdhyhVtRGFWSfT63PJajAaS3x7HTBOo4ahDxrS/DebwxVLZy/fNyZQ7YgeEpaDZmqyxyS96gDtA+LHC/Y92kYhyCseJ6a520/uoFTpN0WLgJerSg/qfdY3jfsQqF4IwmK8nocwpciGs941QkvrPkVo90VjjGQcIZMIM8dCbdrWhZlAudtm7u7VuX+0mmbbSa3AI93ok/MseuqHHMPcY8UhN7qcrS9AaCl6SG9F1ntffQIwvatmtWXwdlhgeV/fqw4IlpbNph7h+nGuxphuSvFJJfaJSuLbPe2GeAuAOIqlFnh3lFmPu+T9oZ/T7T7KRVGPTZnqVDuWjMwkTliZSWrEECbxhcipjEHe1MHXe2l0BALu3pNviiyEDESgS4MiJ8zEjsPjXlTMFyl36Q6e/cLFqd95tzRHmstS/EPIFYguAZU221Ei+lTSntUQhaTFO2fRnr1EweroDsuFrcrfUh/hfxJ7Qtg1OZ0oFvplB2zXVt+pzC4hOhWCbGHWP+nfsiv7w5flALwbs6A6f4127pVJruPyQyEu+Teizqtl1CJcv7j68yjHYXolRBMs8Nu/KHx6+7qwMvJngZOk91tanx7glVX4PsWRE17KW7EmQxj1vfOuBH7Det6Q3HOXa1OI9s/ldOBW6ZgJYVjTbbbdt5VvqDSWeVbNL4hqry8+tlWRAhgHGDIX151Lvkh3UyAdxKAxambCsRqsDeYHXE86FflYnkfvvT/7ZSnJGrsmb56VTAbo5CNB7sIuDafrJtBEarpTHX4ciqTaVAudePs/nEhK0HPyS99dRaLfOmb9d2MgVL5TMwlpO75wpqV2Ap3jrYZ8yUQgDew037hsjWo4bAINaC7qMGOLfInu8kA8INirI5ER+u08BiBg9QtmzG6UF2dSsoMlwsAOWaVj1FO+4OkIXwtTX8vsOAWqXCYt8sp3jXhaSs7bEaWJF4SUb0CjQdeS6Hb0k25jTEsxJ7bP3559+idnOoZRmHL1L2g70CtSTzk7R9yIM35ynqVmspkuEoobWCZUCvZcTu1oBI53rwmUgRX0efuwMICMKF8tuHkMBhDXDQbGPllh13eBtgW4rpuzV+mGnZqO9uTCfdk+6I+SN+LfaQfhFs86CoYVqT0d61urrKd2/67qEoqDxCkxvXnNlxomaGkvffJtWtS/2mmlldV1rIsjarIPr/e3qul30mmTbxpnvu4n8rOcd7ytPx8i/nYtW2OaKJ746Mwyvy/UPkWNVDpjIsp3y7fooOcXRaHLbspnmbZ2vp+mQRi/uV4SpbI4065h/EZM9NwdOnpAUW6YB/jzY90YRROJi+m21j+3z1+7TCNx3r138RwivQ6XLEzW1mV9Y6dJiSU+B1rTce0eHauN8KZAgkDNotrmSo7uKPMY5nc6sIcBwGccrQCOY2UQJXXgXJ/9Mg0NEqfNEYrScB7tf22PqUBI1cTQOJ2G1zoWqurOZUaFEHyGgutuzg1baZi7tF2UPwqnJ6VwkCrJLJ52LV927x6Gy12ESaawrOlkUTn3BfiySl7dx04u1oiKSDy4A1YWU6dTZgnT5ZOuFuBY8W7iwJQ2/5FFEWSFT4GI++IGJcUPHRrWG8L2VaJQ7WEOiUGB7vxXh8mZ5XeTpJrszyepQQIpUWnVFLF4ENPq+btX3xC1ckm9gLTv9hTOkbm46Wv3KRRNbVAs2PrfC/4AH6D72gTXfhYpBIXVs2iIqCOqfXlyikHdwqtYFpkiqGxlIcqo2ByvVIIQqACdRzl4GLr84kbYCtF1/+Y8IfPMFyR3HBqDMb2rJUrito+GsH9saIRKexmtInNrni1SmbXSJMgW2mEzALr6JuTePywoCheHtP6xNsx1PQ5a0zvZXjsMdBOzY8xfk5LBOyeRbJzuuXWMloiScB+I48Z4hbTsM9BfwJq76KHVBovTc0/mfgZf1UbjqrtCFHwVtuptygblk0PW0tkUZ3KsLtzokFTDv63Xfh9VJmX6wOCf8Rwuhj+Z1H4O7YDLlh4XrNUJiadHa6R//jQyzcQ3SOl4+gdO6zFWWfw+7SR5Etp5necq7U7d4bQtyX1FmUAg4XHkkbT96osQ6WuVpJpxQWfmN+CgK06aCyQ2AKdWQezPzwTyOzLwn38SBAXnqk30ONb2KvFx+lfG/LQeUO0Ww8OCufwj0Z9j0BM8Bqjq7Ipq101L9bhzxujoCeqq2KhEYzo2ur8vrOUqG0SvI6XGUWsp58zu9FZuCoVpOA45FrbFf6TcklCklCNnH9EVbYnx1Ujh+3Vj2NhJXZ2dA/VY8QczSJ5vIhqWPFsrC1o4RnKMAI33ehHSfjhjyxBk5+dVVgAhFvj7xC9PPshZqIaw+x5NgUb4JngUKiLc39J5Q3XdzqAVSUETfdUCw8W6/EmEL/HPfe0P0oZ9GldOt8KezS1O2phNgsPtY0R4SkxO/65q+RQyS66hPb6dDcQfsR+oBbLkXUkpohNAhd6O9/kre5Ct1fQFZu0a2rDfMIL2E2falc6KHw6R2ylyl6qMc5y1vZkYw4rGhF3duD6SPoI06+yuNI2zoFf+6XOVe10LaDs+somazamV09qTIBE04SAq000nDwuZ/9Dyep59mvfbk3pokietPz53dh8EoX4W+hlGhBvqcf1rJW8D3AQWlagnRT8gUBMnm/0gDy+b2kaoZc30UDu7HB8Dzq0QhBBFSiUyJ5YRiv+lwPy5OJphyK4W+yoXE1d/Ql6RGDJ48+4+uMleewnhD2e3FFo3icZKO9xAfaUZoEqUW6VP82zgpyS+y752G1cy+0IMtq3obywFXRogY+qT/ZIRjOquvNWNW9zgCuE2LklaTpZCQTPWXGh4gosr5xo4FXls0olEsgZgWB74LhPvv9Jwn5hulJJBspMDeWmVg01WRtXiKBMTb+H3zKhTgKV+RPv1nCa6ppV+BzKIH1kye0ozMWa0mDgMjZdvqSMxdxSMt3HFEgs3DT4ijYAhD/hs1u+IlCNAdScl0Gus5a3t276nZA2EypY8Mz9AmtU+OA6PBmvdnDfSEDtoVQlDxpXKZcYi7+nfFiTOrKMm6cd7VAlvJ3qRQOuen9SzSwi2l9XpZIsou7ucJmE/xufkk7jPB1SW4cK9HHHZzek4C2oFTM78G7KDOL0QgDsMxve+JgBL3D63M77OxxYNtT7gDPLJlyd5YdlGAbnh86qi0xj8bf22Ei220Ha11ggJCP6QfvCyt6uC7GgTiadYGUgGcGUfb/8xz+cF2iG+OWzGy8k2x6v1UBku7Wwkrx2AaI6qjV5PdwiAwwRnDryX5nzXLyJt2k3fW86G5/L8wuOfNKFF8j7h9JwlJ4FfvVNujeO9ukBVY0UQ4HULpVzSw8zG/iEtKElFKLhXshk/OLThT6i+LLFGPANZS0hLIO+/+doc+ROl97F9GXDH594HS6VRf8Jbi/MyzpDgmd6PBaim27hcGgl/LXimh9NWknxjbCDpRnbrVl4+BRhx+Awj/vSxTgZfIJgms+4zOCVKFI0EW0XmXy7XZ/V2X5mJaS5QktfDEwgpbQJNK9VAlakFtf1t5INt/kropJ918DNdTmsPFlX0UU4wRRz2HlSmQM7OPxzVShWl/B5Q+Twjv8G6Iji52x/+r3tDzwWRgON73a4qhUKjoQCQK9Fv68ct2jiFE58+jsJRerKUtXUaIrYZYvS4osMIuAAJlydUH23L1R9y6ayG8E99rMAqDmcNgLo+MN03bA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 9205,
+    "output_tokens": 1073,
+    "total_tokens": 10278,
+    "input_token_details": {
+     "cache_read": 7344
+    },
+    "output_token_details": {
+     "reasoning": 1008
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Overall complete and accurate analysis. Set-aside candidates cite the wrong match citation, which was caught by automated checks."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "97d5d365b09896d0e19721086a9405157e47116c0d4e605e790217d102230361",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Overall complete and accurate analysis. Set-aside candidates cite the wrong match citation, which was caught by automated checks."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

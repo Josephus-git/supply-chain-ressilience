@@ -1,0 +1,278 @@
+{
+ "output": "R107",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:59:48+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that no candidate suppliers are listed in the graph, handles the refusal gracefully, and accurately presents the country-level reciprocal tariff risks from the evidence provided for both MY and PH.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R107-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately cites both tariff records for MY and PH and appropriately states the refusal/lack of supplier mapping data in the graph.\"\n    },\n    {\n      \"claim_id\": \"R107-item-1-country-note-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately cites TARIFF-2025-US-MY-RECIPROCAL including rate, dates, origin, destination, and link limitations.\"\n    },\n    {\n      \"claim_id\": \"R107-item-1-country-note-2\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately cites TARIFF-2025-US-PH-RECIPROCAL including rate, dates, origin, destination, and link limitations.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3v06ChkswyJY+VV5QSAoHux0wvnlm/8NBjk2sk+aKs6toEiifwKCmlP2mPO4rYVUc1W6ZkKz3QlNUkH89Z9g5Qt/FD8OiNtxEK2ARulIs5e0U+bK//oB1mIN+jF907LJe4JLvUgUzO1/azPtbHeXI1i/27DGgITCkMARcx3BecLNN7aH/p++Wf4gGMe/IWRMqBTEVehoCG12MCmOGCVO0jjwebR9A=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4070,
+    "output_tokens": 343,
+    "total_tokens": 4413,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that no candidate suppliers are listed in the graph, handles the refusal gracefully, and accurately presents the country-level reciprocal tariff risks from the evidence provided for both MY and PH."
+    },
+    "claims": [
+     {
+      "claim_id": "R107-item-1-answer",
+      "label": "supported",
+      "notes": "Accurately cites both tariff records for MY and PH and appropriately states the refusal/lack of supplier mapping data in the graph."
+     },
+     {
+      "claim_id": "R107-item-1-country-note-1",
+      "label": "supported",
+      "notes": "Accurately cites TARIFF-2025-US-MY-RECIPROCAL including rate, dates, origin, destination, and link limitations."
+     },
+     {
+      "claim_id": "R107-item-1-country-note-2",
+      "label": "supported",
+      "notes": "Accurately cites TARIFF-2025-US-PH-RECIPROCAL including rate, dates, origin, destination, and link limitations."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R107-item-1-answer', 'R107-item-1-country-note-1', 'R107-item-1-country-note-2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:00:59+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Handles the lack of candidate graph data correctly and accurately reports country-level tariff risks with proper citations.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R107-item1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R107-item1-cnote1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R107-item1-cnote2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3teZPqfxLOBRgHO2KxOuoHID8dvlmuoN3P9lI2Imp89qlpedURGrxj+wgUphjCUBPB5QmZya12uTGa16lTcjK75gfE2wOuYHxgwQpatFY7nip0J4o+JV4GLMTY7UKsRvosuUr9akpDIUGa7AIXUNhid3BWndl7dOexhorf2dQVnZBh9fRrd3Uxvf2LU3QkoVpFUFJ6KZCIkdw4oEFPTEG0uw9JuD5s="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4070,
+    "output_tokens": 225,
+    "total_tokens": 4295,
+    "input_token_details": {
+     "cache_read": 1490
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Handles the lack of candidate graph data correctly and accurately reports country-level tariff risks with proper citations."
+    },
+    "claims": [
+     {
+      "claim_id": "R107-item1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R107-item1-cnote1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R107-item1-cnote2",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R107-item1-answer', 'R107-item1-cnote1', 'R107-item1-cnote2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:01:20+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 3,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"The model correctly handles the absence of specific candidates in the graph, falling back appropriately to country-level findings.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R107_item_1_ans\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R107_cn_1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R107_cn_2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3u630Wi3ngXZzEmF+E2vnzLCNltFaKDmRzb2V0zQCr2mRmnWkXo+bJuD2cS+P/Dsmg7M2rRfhQRVi27yFwUD6uRQKOtC4PWnqAda8RDcsKws+h+5Npu/pZRkupDFGlrhdx8fp7HYieCrLUmRLjRWNLWtsPeOt8DNK0lU3WSbLR0+xN+GeR05kZqkzu6RnrRYw+Buk0uoff5XJvi9QPUfejgFHoxK9o="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4070,
+    "output_tokens": 222,
+    "total_tokens": 4292,
+    "input_token_details": {
+     "cache_read": 1490
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 3,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "The model correctly handles the absence of specific candidates in the graph, falling back appropriately to country-level findings."
+    },
+    "claims": [
+     {
+      "claim_id": "R107_item_1_ans",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R107_cn_1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R107_cn_2",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R107_cn_1', 'R107_cn_2', 'R107_item_1_ans']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:01:41+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly handles a run where no candidates exist for the item. It properly sets the item status to country_level and provides accurately cited country-level tariff details for both MY and PH without hallucinating supplier connections.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R107-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-MY-RECIPROCAL and TARIFF-2025-US-PH-RECIPROCAL.\"\n    },\n    {\n      \"claim_id\": \"R107-item-1-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-MY-RECIPROCAL and COUNTRY EVIDENCE.\"\n    },\n    {\n      \"claim_id\": \"R107-item-1-cn-2\",\n      \"label\": \"supported\",\n      \"notes\": \"Supported by TARIFF-2025-US-PH-RECIPROCAL and COUNTRY EVIDENCE.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tfKmkKKYECxuxSM5CYQUOnbwmhCCLrYDVohkDRmpAIueE2NuJjzdWzZEjkxMbZQSRdYLvyR8C9SxtcdQ0Z5yttMx/xxgIOuLIShlPv460pUchXVux0pJcSA70N0wx3cHY0vcXB3DAvFqOs27YOE5pM0LGIHQr4v5c2nC8c5FQNTBmmu+DN7MEjnqgszOoHFBptKmYjtljZD6oDH7CRrs4XLSqgKG0="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4070,
+    "output_tokens": 332,
+    "total_tokens": 4402,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly handles a run where no candidates exist for the item. It properly sets the item status to country_level and provides accurately cited country-level tariff details for both MY and PH without hallucinating supplier connections."
+    },
+    "claims": [
+     {
+      "claim_id": "R107-item-1-answer",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-MY-RECIPROCAL and TARIFF-2025-US-PH-RECIPROCAL."
+     },
+     {
+      "claim_id": "R107-item-1-cn-1",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-MY-RECIPROCAL and COUNTRY EVIDENCE."
+     },
+     {
+      "claim_id": "R107-item-1-cn-2",
+      "label": "supported",
+      "notes": "Supported by TARIFF-2025-US-PH-RECIPROCAL and COUNTRY EVIDENCE."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R107-item-1-answer', 'R107-item-1-cn-1', 'R107-item-1-cn-2']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "2608021e0568455c8fa22c6e6a85eb9719e2e8c995139dd7ae8cc52ef246846d",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model correctly handles a run where no candidates exist for the item. It properly sets the item status to country_level and provides accurately cited country-level tariff details for both MY and PH without hallucinating supplier connections."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

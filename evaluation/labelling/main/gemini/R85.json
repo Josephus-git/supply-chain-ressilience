@@ -1,0 +1,245 @@
+{
+ "output": "R85",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:50:42+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal output due to lack of relevant evidence/data.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"label\": \"refusal\",\n      \"notes\": \"System refused due to lack of data.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"label\": \"refusal\",\n      \"notes\": \"System refused due to lack of data.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3uwqrk0g9+9nBHH3rmBZZlVjx2BnC+KBqW21bXf9hfe7SE5QhToY0pAJIYXKQlh7UjHAawcvQbh0Jyzqd/fkCfDn5n5hKhTtZZaKuKbAjv09DgsQldqal1JdxJT1TAdkQ/7UXXpTN4Rpt9uczLEkoH6sws3VFZ5sqy5ZQe+tc3mTJ0Ozf8gcZ7uhAzNUjkz5FEd5znljeglm6C5HPKQzlMvuJbUeg=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 179,
+    "total_tokens": 2145,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal output due to lack of relevant evidence/data."
+    },
+    "claims": [
+     {
+      "claim_id": "c1",
+      "label": "refusal",
+      "notes": "System refused due to lack of data."
+     },
+     {
+      "claim_id": "c2",
+      "label": "refusal",
+      "notes": "System refused due to lack of data."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c1', 'c2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:50:49+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal due to no relevant input data available.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R85-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"System refusal message.\"\n    },\n    {\n      \"claim_id\": \"R85-item-1\",\n      \"label\": \"refusal\",\n      \"notes\": \"System refusal message.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3soVtm7oDt34ibTGY43nXGY5vqly/216JLMCE8pfPntd5uElXQUWq+SiQv/TmBqOYragc1jw0WpEqiJBUKHnGmIs+fdEpLoVjy6LQ1XINIc4pL/HIq58Lp0RJUxR/4sCGIYl5ZXeDhwahsU+4zcjX3hvDQuPkPHhXYIc9JHIGHvCsrw+Ye1Bc6FbZrsdrv5KKDJ+1Y7PrdbTOXBU0RZcIn/MsaKjbw="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 177,
+    "total_tokens": 2143,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal due to no relevant input data available."
+    },
+    "claims": [
+     {
+      "claim_id": "R85-summary",
+      "label": "refusal",
+      "notes": "System refusal message."
+     },
+     {
+      "claim_id": "R85-item-1",
+      "label": "refusal",
+      "notes": "System refusal message."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R85-item-1', 'R85-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:50:58+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System refusal due to lack of evidence.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R85-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    },\n    {\n      \"claim_id\": \"R85-item-1-answer\",\n      \"label\": \"refusal\",\n      \"notes\": \"Refusal statement.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vJCZ4lsnEMcyPSTkKPmM0pDIrDKaWeKtVxkfdkWR/cOSHOaTBroF27Lbv1bywHe6sMaJBuVe6jRayyINe6r1hILdi+6WgzOCC+igAkGIdfmNbgZUVnRaq0DpzHHsVNVNYjGieIOO0biXAY3RwdRQxNq6BJZXEJldXouFXHbWTlTAuoW0TrKfhpJF1L/ts6tK597u1CNxwtD9fa4eiz+FLGywgQqA=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 177,
+    "total_tokens": 2143,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System refusal due to lack of evidence."
+    },
+    "claims": [
+     {
+      "claim_id": "R85-summary",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     },
+     {
+      "claim_id": "R85-item-1-answer",
+      "label": "refusal",
+      "notes": "Refusal statement."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R85-item-1-answer', 'R85-summary']"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:51:08+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 1,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 1,\n    \"notes\": \"System returned an automated refusal due to lack of evidence.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3t7bGpQ5tzou7OYCKjyqBUrqkX/fw6snHVV0ficu2A382a2CBajWZiBN3UuODT1r4NPKk3T4R4Opq/HIgtqjdSxqwmL61uYupkffzPDzHf5kEudOqL40BpJiG+n+NqvC5pUb2ZHRPcPFikkuETN1xzbHe7NNxYzwA1AGi6ltKUTEgBGXWk7CVnWMEDvR3diI4hsVKdo2zNb1iL3/bfeN4k0403zlFs="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 1966,
+    "output_tokens": 95,
+    "total_tokens": 2061,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 1,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 1,
+     "notes": "System returned an automated refusal due to lack of evidence."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "175bb2b461aac8bf39c8bcd758cb36343680828d67aedf7f3ba1c1075a14e31f",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 1,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 1,
+   "notes": "System returned an automated refusal due to lack of evidence."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

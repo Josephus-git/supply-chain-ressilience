@@ -1,0 +1,208 @@
+{
+ "output": "R08",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:05:13+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly evaluated both candidates based on matching rules, placed the unmatched one into set-aside, and appropriately contextualized the net loss as financial pressure rather than insolvency while recommending lining up a second source.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R08-I1-ANSWER\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-MATCH\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-R1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-R2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-R3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-R4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-R5\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-C1-TRACK\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R08-I1-S1-REASON\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R08-I1-C1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sTgpT4BC9b+a6zXpvibJvFVxcVPXOTf4nglMndzgHQ+muu/bXVpE3i0RSUUgecRkSgrfxyQC1T7fAyVbhKVbgFzUnH4bK5Ig5sj6SclkX855rVr4WN8RytZ+ELdsiN48QS3ToWTNFwDyYqtt70RKRvfoxffYIMpwUWfEAQEC7dPB4P8OBoe1c016St38lsLYAm52gr4oO/aqurTAITJD4LlgvH4R0="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7366,
+    "output_tokens": 544,
+    "total_tokens": 7910,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly evaluated both candidates based on matching rules, placed the unmatched one into set-aside, and appropriately contextualized the net loss as financial pressure rather than insolvency while recommending lining up a second source."
+    },
+    "claims": [
+     {
+      "claim_id": "R08-I1-ANSWER",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-MATCH",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-R1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-R2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-R3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-R4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-R5",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-C1-TRACK",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R08-I1-S1-REASON",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R08-I1-C1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R08-I1-ANSWER', 'R08-I1-C1-MATCH', 'R08-I1-C1-R1', 'R08-I1-C1-R2', 'R08-I1-C1-R3', 'R08-I1-C1-R4', 'R08-I1-C1-R5', 'R08-I1-C1-TRACK', 'R08-I1-S1-REASON']",
+    "candidate ids not in the sheet: ['R08-I1-C1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:06:10+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurate, structured, correctly cited and clearly answers the query.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sNuVk9BVyvX9YHgLo8skRP2DIeoCXryWOPEyz0h4WlLnYY65w4ZXkWfCBojKgwbOZ3H2FZEH75Nc3Vv/suqrIi0yy7DBxfzqR1WSLooSHh5eJpHw4o5KosbVmin9DfWnLzoqnQzr6igfe5UOhlR1QzomN5Gdl4lxHAvYAk4NfG0Ifr4u1SuYqSXY/+q7nnNrD2EpoBZELVGJ77wWKIN1bOL087nZ4="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 7366,
+    "output_tokens": 97,
+    "total_tokens": 7463,
+    "input_token_details": {
+     "cache_read": 5548
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurate, structured, correctly cited and clearly answers the query."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T17:30:13+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:30:44+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:31:45+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:33:15+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "b4e8a483b6c5167a70ec28e15e1a25ca02b873b8cfdfe496e8d13b708445b508",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "Accurate, structured, correctly cited and clearly answers the query."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

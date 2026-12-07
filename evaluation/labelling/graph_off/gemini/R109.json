@@ -1,0 +1,193 @@
+{
+ "output": "R109",
+ "round": "graph_off",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:01:20+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The run correctly handles a query where no supplier was found in the graph, providing a clear refusal regarding the specific supplier while surfacing the relevant country-level context as instructed by the prompt rules.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R109_answer_item_1\",\n      \"label\": \"refusal\",\n      \"notes\": \"Appropriate refusal given no supplier data was present in the inputs.\"\n    },\n    {\n      \"claim_id\": \"R109_note_PH_1\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately summarizes the country-level hazard and tariff evidence cited.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3vAvOFmgsX/DlqmX9wkXAQOroejNHZMIqKaDptOyOqHJ0o0CJzA7FZeW7PlILnvpv6QccW09Y5Ju29FtGYCqtCCzZnHeW0q+sWKdsaEO8Ag4Klo+f3l7FnEGSDkqEW7rc/HcsqOa1Tyvqp2JvKx7Mq470aG4x1S6tT3q4CB40/R8tEAKIDkSYF14grmbZnJbi54+IoVty+xigskLoGHugGpdAkIhqE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3705,
+    "output_tokens": 231,
+    "total_tokens": 3936,
+    "input_token_details": {
+     "cache_read": 1462
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The run correctly handles a query where no supplier was found in the graph, providing a clear refusal regarding the specific supplier while surfacing the relevant country-level context as instructed by the prompt rules."
+    },
+    "claims": [
+     {
+      "claim_id": "R109_answer_item_1",
+      "label": "refusal",
+      "notes": "Appropriate refusal given no supplier data was present in the inputs."
+     },
+     {
+      "claim_id": "R109_note_PH_1",
+      "label": "supported",
+      "notes": "Accurately summarizes the country-level hazard and tariff evidence cited."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R109_answer_item_1', 'R109_note_PH_1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:01:41+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly identifies that no supplier candidates exist for Hi-P Philippines in the graph, clearly refuses the answer based on missing supplier data, and accurately provides the requested country-level context with appropriate citations and explicit limitations.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"c1\",\n      \"label\": \"refusal\",\n      \"notes\": \"Correct refusal due to lack of supplier profile/shipment records in the graph.\"\n    },\n    {\n      \"claim_id\": \"c2\",\n      \"label\": \"supported\",\n      \"notes\": \"Accurately summarizes the typhoon disruption, Manila Multipurpose Terminal gate advisories (9-10 Nov 2025), and 19% reciprocal tariff from 2025-08-07, correctly noting weak country-code links.\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sdAt/PshCbqiES8Jy9/Hx5+CGfLjvy9QQ8SCShmOyimk9+Rj03TVszleUqJfMCSBUsQ23sx8cu+jFDR87cpoo+H/qWxB7hWNL7tZydr+QVS2HcNeW7MKy3dcv3lHBGlc9Ti3MSTV5tFG6WHpdNMu21f61yu26T4k38sQwum1TSG3jKHrGJgYXusAUieQS6iB2NRlfSqEIyxOFlQHMeNbQhlNFTaCE="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3705,
+    "output_tokens": 266,
+    "total_tokens": 3971,
+    "input_token_details": {
+     "cache_read": 1462
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly identifies that no supplier candidates exist for Hi-P Philippines in the graph, clearly refuses the answer based on missing supplier data, and accurately provides the requested country-level context with appropriate citations and explicit limitations."
+    },
+    "claims": [
+     {
+      "claim_id": "c1",
+      "label": "refusal",
+      "notes": "Correct refusal due to lack of supplier profile/shipment records in the graph."
+     },
+     {
+      "claim_id": "c2",
+      "label": "supported",
+      "notes": "Accurately summarizes the typhoon disruption, Manila Multipurpose Terminal gate advisories (9-10 Nov 2025), and 19% reciprocal tariff from 2025-08-07, correctly noting weak country-code links."
+     }
+    ],
+    "candidates": []
+   },
+   "problems": [
+    "claim ids not in the sheet: ['c1', 'c2']"
+   ]
+  },
+  {
+   "at": "2026-12-07T19:02:38+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 1,\n    \"clarity\": 5,\n    \"insightfulness\": 3,\n    \"notes\": \"Correct refusal due to missing supplier data in graph; actionability is 1 per rubric rules for refusals.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 3705,
+    "output_tokens": 1368,
+    "total_tokens": 5073,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 1262
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 1,
+     "clarity": 5,
+     "insightfulness": 3,
+     "notes": "Correct refusal due to missing supplier data in graph; actionability is 1 per rubric rules for refusals."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "c0f16720a6ea891a569708c26ae013a2bd62703da3651da035848b2aa015b4e9",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 1,
+   "clarity": 5,
+   "insightfulness": 3,
+   "notes": "Correct refusal due to missing supplier data in graph; actionability is 1 per rubric rules for refusals."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

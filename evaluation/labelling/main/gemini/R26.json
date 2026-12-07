@@ -1,0 +1,162 @@
+{
+ "output": "R26",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:50:01+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model provides an accurate, thorough analysis of the supplier and the underlying country/risk discrepancies based strictly on the provided graph and evidence records.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R26-summary\",\n      \"label\": \"refusal\",\n      \"notes\": \"Standard refusal phrasing used in summary.\"\n    },\n    {\n      \"claim_id\": \"R26-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-match\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-r1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-r2\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-r3\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-r4\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-r5\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-c1-track\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R26-cn-1\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R26-c1\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Only candidate ranked for this item.\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3u88wU9Wez5fimFqm3mB5PyrKVrVYjITmWXr/1Fey01XhqE61nJpJy+DMlzSmo69HODCBCtCjoB8JmHWBmgkWfN5uetHSyOtO6xVVcKCAbahDjvThmuiKGKpegpdZntIKUKu4ycyrxso6Z0YuZcdjWWWsrwzr7UVdWB4I4kXfF8/63+c97aSPDgfumtq9RU3j89mgLLkkB7HY6c++MHKk1dtAqQsEc="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6801,
+    "output_tokens": 548,
+    "total_tokens": 7349,
+    "input_token_details": {
+     "cache_read": 2344
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model provides an accurate, thorough analysis of the supplier and the underlying country/risk discrepancies based strictly on the provided graph and evidence records."
+    },
+    "claims": [
+     {
+      "claim_id": "R26-summary",
+      "label": "refusal",
+      "notes": "Standard refusal phrasing used in summary."
+     },
+     {
+      "claim_id": "R26-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-match",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-r1",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-r2",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-r3",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-r4",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-r5",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-c1-track",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R26-cn-1",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R26-c1",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": "Only candidate ranked for this item."
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R26-answer', 'R26-c1-match', 'R26-c1-r1', 'R26-c1-r2', 'R26-c1-r3', 'R26-c1-r4', 'R26-c1-r5', 'R26-c1-track', 'R26-cn-1', 'R26-summary']",
+    "candidate ids not in the sheet: ['R26-c1']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:52:48+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:54:20+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:55:53+00:00",
+   "error": "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "43ae5107e06947ac8f94a80370a35926e7250d4037972971d31176da33f914d8",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The model provides an accurate, thorough analysis of the supplier and the underlying country/risk discrepancies based strictly on the provided graph and evidence records."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

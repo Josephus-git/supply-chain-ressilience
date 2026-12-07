@@ -1,0 +1,113 @@
+{
+ "output": "R48",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T19:08:28+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately follows all ranking instructions, quoting product match parameters, shipping statistics, and risk evidence correctly to provide a clear, actionable recommendation.\"\n  },\n  \"claims\": [],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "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"
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 6152,
+    "output_tokens": 880,
+    "total_tokens": 7032,
+    "input_token_details": {
+     "cache_read": 0
+    },
+    "output_token_details": {
+     "reasoning": 768
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately follows all ranking instructions, quoting product match parameters, shipping statistics, and risk evidence correctly to provide a clear, actionable recommendation."
+    },
+    "claims": [],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "status": "done",
+ "earlier_failed_calls": [
+  {
+   "at": "2026-12-07T18:20:04+00:00",
+   "error": "ConnectError: [Errno -3] Temporary failure in name resolution",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:20:34+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:21:36+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:23:07+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "006ef9d41de5bdf51cc1a56725f29dd9fa553a1dbf958ad7e46212f846df047d",
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output accurately follows all ranking instructions, quoting product match parameters, shipping statistics, and risk evidence correctly to provide a clear, actionable recommendation."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": []
+}

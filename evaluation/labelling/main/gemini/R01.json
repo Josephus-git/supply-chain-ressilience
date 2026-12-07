@@ -1,0 +1,444 @@
+{
+ "output": "R01",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T17:29:54+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The model correctly notes that only two suppliers exist with shipments as of the date, both having only 1 shipment, meaning none qualify as long-standing suppliers.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R01-answer-01\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-cand-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-cand-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-cand-2-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-cand-2-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-2-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-3-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R01-1-org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"R01-1-org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3tsbmtYED0NkwI+xEf2XWWYFSJtvIRq3D3MkUTUlM4OwObsLWB6Gdgmvu5Wkt1Mo3nVRKpy0ZHRpbx1Hrqp1NU/Mws94lPcH6r1JdkIP/mUkMOKVhUPZgC2R/SwlBCABXwU2ttdE1pbY++LEvMm5BZohpn9WLKg7HXUgarxguTWgbVdg+51qmS0HNjheCu+3XKRwMat1+3p6XJw7BfzsEt57i1CCyM="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4421,
+    "output_tokens": 572,
+    "total_tokens": 4993,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The model correctly notes that only two suppliers exist with shipments as of the date, both having only 1 shipment, meaning none qualify as long-standing suppliers."
+    },
+    "claims": [
+     {
+      "claim_id": "R01-answer-01",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-cand-1-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-cand-1-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-cand-2-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-cand-2-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-set_aside-1-reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R01-set_aside-2-reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R01-set_aside-3-reason",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R01-1-org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "R01-1-org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R01-answer-01', 'R01-cand-1-match_reason', 'R01-cand-1-track_record', 'R01-cand-2-match_reason', 'R01-cand-2-track_record', 'R01-set_aside-1-reason', 'R01-set_aside-2-reason', 'R01-set_aside-3-reason']",
+    "candidate ids not in the sheet: ['R01-1-org:syarikat-sin-kwang-plastic-industri', 'R01-1-org:v-s-industrial-berhad']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:30:11+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Accurately identifies that only two candidate suppliers have actual shipments and directly addresses the temporal constraint of the prompt with correct citation.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R01:answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01:candidate:org:syarikat-sin-kwang-plastic-industri:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01:candidate:org:syarikat-sin-kwang-plastic-industri:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01:candidate:org:v-s-industrial-berhad:match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01:candidate:org:v-s-industrial-berhad:track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01:set_aside:org:kinpo-electronics-philippines-inc:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule 1.\"\n    },\n    {\n      \"claim_id\": \"R01:set_aside:org:wencor-m-sdn-bhd:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule 1.\"\n    },\n    {\n      \"claim_id\": \"R01:set_aside:org:flextronics-technology-penang-sdn:reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule 1.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"org:syarikat-sin-kwang-plastic-industri\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    },\n    {\n      \"unit_id\": \"org:v-s-industrial-berhad\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3sJwlq9lW6B0PPm29Cu3918QJBLXmPnMbAVlt88Pq0ENh4t9zPoUATRNL3nMuQ0vPF+/jZA62iQAM38L3zLGuVxOoNhWXwnA46MeUVH+VXbtn0Muyv828r9gEpn8JU4i4Kpw9LzjgokwlyHMCBiYZw4fZpwRVZkwmunJEYPPZuttGGIGxLwLHDeCf7RtLisJhX1u+AwWir6hU8vuK+EWmYiNMHw6Q=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4421,
+    "output_tokens": 647,
+    "total_tokens": 5068,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Accurately identifies that only two candidate suppliers have actual shipments and directly addresses the temporal constraint of the prompt with correct citation."
+    },
+    "claims": [
+     {
+      "claim_id": "R01:answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01:candidate:org:syarikat-sin-kwang-plastic-industri:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01:candidate:org:syarikat-sin-kwang-plastic-industri:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01:candidate:org:v-s-industrial-berhad:match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01:candidate:org:v-s-industrial-berhad:track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01:set_aside:org:kinpo-electronics-philippines-inc:reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule 1."
+     },
+     {
+      "claim_id": "R01:set_aside:org:wencor-m-sdn-bhd:reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule 1."
+     },
+     {
+      "claim_id": "R01:set_aside:org:flextronics-technology-penang-sdn:reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule 1."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "org:syarikat-sin-kwang-plastic-industri",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     },
+     {
+      "unit_id": "org:v-s-industrial-berhad",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R01:answer', 'R01:candidate:org:syarikat-sin-kwang-plastic-industri:match_reason', 'R01:candidate:org:syarikat-sin-kwang-plastic-industri:track_record', 'R01:candidate:org:v-s-industrial-berhad:match_reason', 'R01:candidate:org:v-s-industrial-berhad:track_record', 'R01:set_aside:org:flextronics-technology-penang-sdn:reason', 'R01:set_aside:org:kinpo-electronics-philippines-inc:reason', 'R01:set_aside:org:wencor-m-sdn-bhd:reason']",
+    "candidate ids not in the sheet: ['org:syarikat-sin-kwang-plastic-industri', 'org:v-s-industrial-berhad']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:31:08+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"Good handling of thin data, correctly noting that only two suppliers exist and neither is long-standing.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R01_claim_01\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_02\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_03\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_04\",\n      \"label\": \"partial\",\n      \"notes\": \"States track record decided because single shipment arrived earlier, but labelled deciding factor as 'match'.\"\n    },\n    {\n      \"claim_id\": \"R01_claim_05\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_06\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_07\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01_claim_08\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R01_claim_09\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    },\n    {\n      \"claim_id\": \"R01_claim_10\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R01_cand_01\",\n      \"factor_consistent\": \"no\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"Deciding factor is stated as 'match', but the deciding reason describes track record/first arrival recency separating them.\"\n    },\n    {\n      \"unit_id\": \"R01_cand_02\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "EqwBCqkBAVjVB3vjEZVnKJdr02zHH76AdoeID6YgZo7q9an6SzVvWfpGs8xGtTIj6rubVk+j9d4faIVcTruVKJdaUVl+fIGDmYf23QXLp9wvUWhmlPpLNfhm1mZF4lKnFjVe0g1TPIhVDQIZSXGAKPIhNXNs2pqXgyn2UIEKXMe0fl3H+oDiQ4CmU9SzEJ8rIWDCrobjymoHqYaIEUUHlrFRziIEFs8PNEcJapzp8A=="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4421,
+    "output_tokens": 635,
+    "total_tokens": 5056,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "Good handling of thin data, correctly noting that only two suppliers exist and neither is long-standing."
+    },
+    "claims": [
+     {
+      "claim_id": "R01_claim_01",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_02",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_03",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_04",
+      "label": "partial",
+      "notes": "States track record decided because single shipment arrived earlier, but labelled deciding factor as 'match'."
+     },
+     {
+      "claim_id": "R01_claim_05",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_06",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_07",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01_claim_08",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R01_claim_09",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     },
+     {
+      "claim_id": "R01_claim_10",
+      "label": "unsupported",
+      "notes": "No citation provided."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R01_cand_01",
+      "factor_consistent": "no",
+      "reason_cited": "yes",
+      "notes": "Deciding factor is stated as 'match', but the deciding reason describes track record/first arrival recency separating them."
+     },
+     {
+      "unit_id": "R01_cand_02",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R01_claim_01', 'R01_claim_02', 'R01_claim_03', 'R01_claim_04', 'R01_claim_05', 'R01_claim_06', 'R01_claim_07', 'R01_claim_08', 'R01_claim_09', 'R01_claim_10']",
+    "candidate ids not in the sheet: ['R01_cand_01', 'R01_cand_02']"
+   ]
+  },
+  {
+   "at": "2026-12-07T17:32:17+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 4,\n    \"relevance\": 5,\n    \"actionability\": 4,\n    \"clarity\": 5,\n    \"insightfulness\": 4,\n    \"notes\": \"The output accurately identifies that only two suppliers have shipped, correctly sets aside the rest, and notes that reliability data is absent due to lack of risk evidence.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"R01-item-1-answer\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-candidate-1-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-candidate-1-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-candidate-2-match_reason\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-candidate-2-track_record\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-1-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule.\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-2-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule.\"\n    },\n    {\n      \"claim_id\": \"R01-set_aside-3-reason\",\n      \"label\": \"unsupported\",\n      \"notes\": \"No citation provided as required by rule.\"\n    }\n  ],\n  \"candidates\": [\n    {\n      \"unit_id\": \"R01-item-1-candidate-1\",\n      \"factor_consistent\": \"no\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"The deciding factor states 'match' but the reason claims earlier first arrival distinguishes it while shipment volume is identical; however, recency/first arrival falls under track_record, not match.\"\n    },\n    {\n      \"unit_id\": \"R01-item-1-candidate-2\",\n      \"factor_consistent\": \"yes\",\n      \"reason_cited\": \"yes\",\n      \"notes\": \"\"\n    }\n  ]\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3suRNn3eznZUzx3dfy3ZiGfzeNFaIhPAy7Vf7sU84JBoImpMnAyfaAXtoY0mP+GoWv5XZryUoo0QLqgMjKDaJSLznHc//Jpp6tLfR0vvyTKywj7rLyuyXsSc/LcKIyRqnNtZUKukarev3QxIrGtthspuiME/9G96X7ppVHQGCt0czgtBExrI2GoNOWPTWR05gQVfdAuEUxRDSOJUebzVmy02izDrqA="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 4421,
+    "output_tokens": 608,
+    "total_tokens": 5029,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 4,
+     "relevance": 5,
+     "actionability": 4,
+     "clarity": 5,
+     "insightfulness": 4,
+     "notes": "The output accurately identifies that only two suppliers have shipped, correctly sets aside the rest, and notes that reliability data is absent due to lack of risk evidence."
+    },
+    "claims": [
+     {
+      "claim_id": "R01-item-1-answer",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-candidate-1-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-candidate-1-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-candidate-2-match_reason",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-candidate-2-track_record",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "R01-set_aside-1-reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule."
+     },
+     {
+      "claim_id": "R01-set_aside-2-reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule."
+     },
+     {
+      "claim_id": "R01-set_aside-3-reason",
+      "label": "unsupported",
+      "notes": "No citation provided as required by rule."
+     }
+    ],
+    "candidates": [
+     {
+      "unit_id": "R01-item-1-candidate-1",
+      "factor_consistent": "no",
+      "reason_cited": "yes",
+      "notes": "The deciding factor states 'match' but the reason claims earlier first arrival distinguishes it while shipment volume is identical; however, recency/first arrival falls under track_record, not match."
+     },
+     {
+      "unit_id": "R01-item-1-candidate-2",
+      "factor_consistent": "yes",
+      "reason_cited": "yes",
+      "notes": ""
+     }
+    ]
+   },
+   "problems": [
+    "claim ids not in the sheet: ['R01-candidate-1-match_reason', 'R01-candidate-1-track_record', 'R01-candidate-2-match_reason', 'R01-candidate-2-track_record', 'R01-item-1-answer', 'R01-set_aside-1-reason', 'R01-set_aside-2-reason', 'R01-set_aside-3-reason']",
+    "candidate ids not in the sheet: ['R01-item-1-candidate-1', 'R01-item-1-candidate-2']"
+   ]
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "e08a4e45ed2eb211058048d402e94b553cb37471c1410980b04fa6a62cb49b15",
+ "requested": {
+  "claims": [],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 4,
+   "relevance": 5,
+   "actionability": 4,
+   "clarity": 5,
+   "insightfulness": 4,
+   "notes": "The output accurately identifies that only two suppliers have shipped, correctly sets aside the rest, and notes that reliability data is absent due to lack of risk evidence."
+  },
+  "claims": {},
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}

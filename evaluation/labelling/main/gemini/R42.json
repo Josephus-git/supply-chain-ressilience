@@ -1,0 +1,126 @@
+{
+ "output": "R42",
+ "round": "main",
+ "rater": "GM",
+ "attempts": [
+  {
+   "at": "2026-12-07T18:13:29+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:13:59+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:15:03+00:00",
+   "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "problems": [
+    "call failed"
+   ]
+  },
+  {
+   "at": "2026-12-07T18:16:34+00:00",
+   "raw": [
+    {
+     "type": "text",
+     "text": "{\n  \"rubric\": {\n    \"completeness\": 5,\n    \"accuracy\": 5,\n    \"relevance\": 5,\n    \"actionability\": 5,\n    \"clarity\": 5,\n    \"insightfulness\": 5,\n    \"notes\": \"The output accurately extracts carrier information and shipment details from the provided graph data and correctly evaluates supplier fit and risks.\"\n  },\n  \"claims\": [\n    {\n      \"claim_id\": \"C010\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    },\n    {\n      \"claim_id\": \"C033\",\n      \"label\": \"supported\",\n      \"notes\": \"\"\n    }\n  ],\n  \"candidates\": []\n}",
+     "extras": {
+      "signature": "Eq0BCqoBAVjVB3sdHCX7QEaV8ybvXyAO9oE2Sq263IXqMwodn/SUHOR6uedTv5SmBMr5AkXPTrsbcJS9fXzpKKOg3wTS25yNnhLO6D8OTYRdX0cfq7QDLd2AFrrd6GLbx26q/I4jVQeUluDyTnZeLIu0N2DEl2TGL3rDPoKcpkIdvXO1ha0oy0BagmvQj2EF2Kkaq/wkJYR45xVojcTITyNJmGX0lY/CDnbXIDIwf2Y="
+     }
+    }
+   ],
+   "response_metadata": {
+    "finish_reason": "STOP",
+    "model_name": "gemini-3.6-flash",
+    "safety_ratings": [],
+    "model_provider": "google_genai"
+   },
+   "usage": {
+    "input_tokens": 9113,
+    "output_tokens": 175,
+    "total_tokens": 9288,
+    "input_token_details": {
+     "cache_read": 0
+    }
+   },
+   "model_reported": "gemini-3.6-flash",
+   "parsing_error": null,
+   "parsed": {
+    "rubric": {
+     "completeness": 5,
+     "accuracy": 5,
+     "relevance": 5,
+     "actionability": 5,
+     "clarity": 5,
+     "insightfulness": 5,
+     "notes": "The output accurately extracts carrier information and shipment details from the provided graph data and correctly evaluates supplier fit and risks."
+    },
+    "claims": [
+     {
+      "claim_id": "C010",
+      "label": "supported",
+      "notes": ""
+     },
+     {
+      "claim_id": "C033",
+      "label": "supported",
+      "notes": ""
+     }
+    ],
+    "candidates": []
+   },
+   "problems": []
+  }
+ ],
+ "model_requested": "gemini-3.6-flash",
+ "settings": {
+  "temperature": 1.0,
+  "temperature_set_by": "LangChain default for the model (not set here)",
+  "thinking_level": "low",
+  "max_output_tokens": 16000,
+  "timeout_s": 300,
+  "structured_output": "json_schema",
+  "langchain_google_genai": "4.2.1"
+ },
+ "instructions_sha256": "30f4312dd0fc1cb2916cb0e4429c7f5955f0539b65761628c23189072f315440",
+ "prompt_sha256": "cdb03098020c03b20ec42754210c425f5616574a41b2353a1b1030ac781de431",
+ "requested": {
+  "claims": [
+   "C010",
+   "C033"
+  ],
+  "candidates": []
+ },
+ "labels": {
+  "rubric": {
+   "completeness": 5,
+   "accuracy": 5,
+   "relevance": 5,
+   "actionability": 5,
+   "clarity": 5,
+   "insightfulness": 5,
+   "notes": "The output accurately extracts carrier information and shipment details from the provided graph data and correctly evaluates supplier fit and risks."
+  },
+  "claims": {
+   "C010": {
+    "claim_id": "C010",
+    "label": "supported",
+    "notes": ""
+   },
+   "C033": {
+    "claim_id": "C033",
+    "label": "supported",
+    "notes": ""
+   }
+  },
+  "candidates": {}
+ },
+ "unlabelled": [],
+ "status": "done"
+}
