@@ -1,4 +1,4 @@
-Query,Item,Products kept (judgement),Best accepted product in the top 3,Precision,Recall
+Query,Free-text part,Retained products (judgement),Best accepted product in top 3,Precision,Recall
 s08,hair curling tool,none,hs:851632 at 0.683,,0.0
 s11,cleaner head for a vacuum,"hs:850811 (accepted), hs:960390 (accepted), hs:850870 (accepted)",hs:850811 at 0.742,1.0,1.0
 s12,hair dryer spare parts,"hs:850870 (accepted), hs:851690 (accepted), hs:841490 (accepted)",hs:850870 at 0.753,1.0,1.0

@@ -1,0 +1,6 @@
+Measure,Units (n),Exact agreement (%),κ,Mean difference (human minus LLM)
+FC2 claim support,24,23 (96%),0.93 (weighted),Not applicable
+DP3 factor consistent,12,9 (75%),0.00,Not applicable
+DP3 rationale cited,12,11 (92%),0.00 (weighted),Not applicable
+"OU1 rubric, six criteria",95,32 to 55 (34-58%),0.04 to 0.53 (weighted),-0.43 to -0.91
+"OU2 no-graph rubric, five criteria",20,0 to 18 (0-90%),0.00 to 0.78 (weighted),-0.05 to -3.20

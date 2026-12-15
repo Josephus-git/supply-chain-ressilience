@@ -1,7 +1,7 @@
-Criterion,Outputs,Weighted κ,Same score,Mean difference (author − Gemini)
-Completeness,95,0.11,40 of 95,-0.64
-Accuracy,95,0.15,35 of 95,-0.91
-Relevance,95,0.04,55 of 95,-0.66
-Actionability,95,0.53,44 of 95,-0.63
-Clarity,95,0.09,55 of 95,-0.64
-Insightfulness,95,0.42,32 of 95,-0.43
+Criterion,Outputs,Exact agreement,Weighted κ,Mean difference (human − LLM)
+Completeness,95,40 of 95 (42%),0.11,-0.64
+Accuracy,95,35 of 95 (37%),0.15,-0.91
+Relevance,95,55 of 95 (58%),0.04,-0.66
+Actionability,95,44 of 95 (46%),0.53,-0.63
+Clarity,95,55 of 95 (58%),0.09,-0.64
+Insightfulness,95,32 of 95 (34%),0.42,-0.43

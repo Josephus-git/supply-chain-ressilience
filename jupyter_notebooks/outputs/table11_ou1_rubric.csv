@@ -1,4 +1,4 @@
-Criterion,M1,M2,M3
+Criterion,M1 (gpt-5.2),M2 (claude-sonnet-5-5),M3 (deepseek-v4-pro)
 Completeness,4 (3-5); 4.0 ± 1.0,4.5 (4-5); 4.3 ± 0.9,4 (4-5); 4.1 ± 0.9
 Accuracy,4 (3-4); 3.8 ± 0.8,4 (3-5); 4.0 ± 1.0,3 (3-4); 3.4 ± 0.8
 Relevance,5 (4-5); 4.4 ± 0.8,5 (4-5); 4.3 ± 1.1,5 (3-5); 4.2 ± 0.9

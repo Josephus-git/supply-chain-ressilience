@@ -1,4 +1,4 @@
-Model,Claims,Supported,Partial,Unsupported,FC1-FC2 gap
-M1,40,37/40 (92%; CI 80-97%),0,3,3/40 (8%; CI 3-20%)
-M2,38,35/38 (92%; CI 79-97%),0,3,2/37 (5%; CI 1-18%)
-M3,40,39/40 (98%; CI 87-100%),0,1,0/39 (0%; CI 0-9%)
+Model,Evaluated claims,"FC2 supported, SR [95% CI]",Partially supported,Unsupported,FC1-FC2 gap (G) [95% CI]
+M1 (gpt-5.2),40,37/40 (92%; CI 80-97%),0,3,3/40 (8%; CI 3-20%)
+M2 (claude-sonnet-5-5),38,35/38 (92%; CI 79-97%),0,3,2/37 (5%; CI 1-18%)
+M3 (deepseek-v4-pro),40,39/40 (98%; CI 87-100%),0,1,0/39 (0%; CI 0-9%)
