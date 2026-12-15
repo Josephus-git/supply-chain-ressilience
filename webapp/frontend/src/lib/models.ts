@@ -1,13 +1,13 @@
 /**
- * Model arms (EVALUATION_PLAN §2.11): M1 OpenAI gpt-5.2, M4 DeepSeek V4 Pro (replaced M2 Flash on 2 Dec),
- * M3 Claude Sonnet 5.5. The picker's choice is remembered per browser and sent
+ * Model arms (EVALUATION_PLAN §2.11): M1 OpenAI gpt-5.2, M2 Claude Sonnet 5.5, M3 DeepSeek V4 Pro
+ * (replaced DeepSeek Flash on 2 Dec; labels renumbered 13 Dec). The picker's choice is remembered per browser and sent
  * with each Risk Assessment and Ask the Graph request; every run records it.
  */
 import { useQuery } from '@tanstack/react-query'
 import { useCallback, useState } from 'react'
 import { getJson } from './api'
 
-export type ArmId = 'M1' | 'M3' | 'M4'
+export type ArmId = 'M1' | 'M2' | 'M3'
 
 export interface ArmInfo {
   name: ArmId
@@ -26,7 +26,7 @@ export const useModels = () =>
   })
 
 const KEY = 'model-arm'
-const isArm = (v: unknown): v is ArmId => v === 'M1' || v === 'M3' || v === 'M4'
+const isArm = (v: unknown): v is ArmId => v === 'M1' || v === 'M2' || v === 'M3'
 
 /** The chosen arm, remembered in this browser (falls back to M1 when storage is unavailable). */
 export function useArm(): [ArmId, (a: ArmId) => void] {
@@ -52,12 +52,12 @@ export function useArm(): [ArmId, (a: ArmId) => void] {
 /** Arm colours, shared by the picker, badges and the history page. */
 export const ARM_TONE: Record<ArmId, string> = {
   M1: 'border-emerald-500/40 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300',
-  M3: 'border-amber-500/40 bg-amber-500/10 text-amber-900 dark:text-amber-300',
-  M4: 'border-violet-500/40 bg-violet-500/10 text-violet-800 dark:text-violet-300',
+  M2: 'border-amber-500/40 bg-amber-500/10 text-amber-900 dark:text-amber-300',
+  M3: 'border-violet-500/40 bg-violet-500/10 text-violet-800 dark:text-violet-300',
 }
 
 export const ARM_FALLBACK_LABEL: Record<ArmId, string> = {
   M1: 'OpenAI gpt-5.2',
-  M3: 'Claude Sonnet 5.5',
-  M4: 'DeepSeek V4 Pro',
+  M2: 'Claude Sonnet 5.5',
+  M3: 'DeepSeek V4 Pro',
 }

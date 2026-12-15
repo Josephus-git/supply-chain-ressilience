@@ -86,7 +86,7 @@ def _raw_text(raw: Any) -> Any:
     if calls:
         return [{"name": c.get("name"), "args": c.get("args")} for c in calls]
     invalid = getattr(raw, "invalid_tool_calls", None)
-    if invalid:  # tool-call JSON LangChain could not parse: kept verbatim (M4 repair, failed runs)
+    if invalid:  # tool-call JSON LangChain could not parse: kept verbatim (M3 repair, failed runs)
         return [{"name": c.get("name"), "args": c.get("args"), "error": c.get("error")} for c in invalid]
     return getattr(raw, "content", raw)
 

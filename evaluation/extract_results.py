@@ -102,7 +102,7 @@ def run_row(m: dict[str, str], run: dict[str, Any]) -> dict[str, Any]:
         "forced_refusal": int(rep.get("source") == "pipeline"),
         "model_refusal": int(rep.get("source") == "llm" and bool(item_status) and all(s == "insufficient_data" for s in item_status)),
         "parsing_error": int(bool(rep.get("parsing_error"))),
-        # M4 only: the API's extra closing brace was removed before parsing (llm_factory.py).
+        # M3 only: the API's extra closing brace was removed before parsing (llm_factory.py).
         "report_repaired": int(bool(rep.get("repaired"))),
         "cypher_repaired": sum(1 for a in attempts if (a.get("generate") or {}).get("repaired")),
         "prompt_sha": _sha(rep.get("prompt")),

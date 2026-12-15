@@ -43,7 +43,7 @@ def assess_run(run_id, job, arm, *, status="answered", source="llm"):
     return {
         "run_id": run_id, "kind": "assess", "mode": job.mode, "items": items, "goal": job.goal,
         "as_of_date": job.as_of_date, "status": status, "error": "ValueError: unreadable" if status == "failed" else None,
-        "models": {"report": {"M1": "gpt-5.2", "M2": "deepseek-flash", "M3": "claude-sonnet-5-5"}[arm]},
+        "models": {"report": {"M1": "gpt-5.2", "M2": "claude-sonnet-5-5", "M3": "deepseek-v4-pro"}[arm]},
         "report": None if status == "failed" else {"source": source, "prompt": "ITEMS ... SUPPLIERS ... (the model's input)", "parsed": parsed},
         "citations": {"checks": [{"path": "items.0.candidates.0.risks.0", "citation": "PORT-1", "status": "not_found", "note": None}]},
         "candidates": {"by_item": {"1": [{"supplier_id": "org:s0", "supplier_name": "Supplier Zero"}]}},
@@ -154,14 +154,14 @@ class GeneratorTests(unittest.TestCase):
         self.assertTrue(all(r["citation_flags"] == "" for r in others))
 
     def test_failed_and_pipeline_runs(self):
-        failed = {("main", "s04", "M2")}
+        failed = {("main", "s04", "M3")}
         pipeline = {("main", "d01", "M1")}
         fx = Fixture(self.root, failed=failed, pipeline=pipeline)
         info = fx.make(["main"])
         d = fx.out / "main"
         self.assertEqual(info["counts"]["runs"], 95)
         ex = read(d / "excluded.csv")
-        self.assertEqual([(r["query_id"], r["arm"]) for r in ex], [("s04", "M2")])
+        self.assertEqual([(r["query_id"], r["arm"]) for r in ex], [("s04", "M3")])
         bm = {(r["query_id"], r["arm"]): r["blind_id"] for r in read(d / "blind_map.csv")}
         pipe_blind = bm[("d01", "M1")]
         self.assertIn(pipe_blind, {r["run_id"] for r in read(d / "rubric_AU.csv")})  # scored on its merits
@@ -171,11 +171,11 @@ class GeneratorTests(unittest.TestCase):
     def test_missing_runs_and_rounds(self):
         fx = Fixture(self.root)
         lines = (fx.runs / "manifest.csv").read_text().splitlines()
-        (fx.runs / "manifest.csv").write_text("\n".join(l for l in lines if ",main,s06,parts,items_question,M3," not in l) + "\n")
+        (fx.runs / "manifest.csv").write_text("\n".join(l for l in lines if ",main,s06,parts,items_question,M2," not in l) + "\n")
         with self.assertRaises(SystemExit):
             fx.make(["main"])
         info = fx.make(["main"], allow_missing=True)
-        self.assertEqual(info["missing"], ["main/s06/M3/0"])
+        self.assertEqual(info["missing"], ["main/s06/M2/0"])
         with self.assertRaises(SystemExit):  # never overwritten
             fx.make(["main"], allow_missing=True)
         go = fx.make(["graph_off"])

@@ -28,11 +28,12 @@ class Arm:
 
 ARMS: dict[str, Arm] = {
     "M1": Arm("M1", "openai", "gpt-5.2", "OPENAI_API_KEY", "OpenAI gpt-5.2", "Baseline: the model the app was built with."),
-    "M3": Arm("M3", "anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY", "Claude Sonnet 5.5",
+    "M2": Arm("M2", "anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY", "Claude Sonnet 5.5",
               "Anthropic's API; thinking off; JSON-schema structured output."),
-    # Added 2 Dec after the M1-M3 runs (author): DeepSeek's larger tier. It replaced M2
-    # (deepseek-flash, archived in runs/evaluation/archive_m2_flash/) the same day.
-    "M4": Arm("M4", "deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY", "DeepSeek V4 Pro",
+    # Added 2 Dec after the first runs (author): DeepSeek's larger tier. It replaced deepseek-flash
+    # (archived in runs/evaluation/archive_deepseek_flash/, arm `flash`) the same day.
+    # Relabelled 13 Dec: Claude was M3 and V4 Pro was M4 before; M2 was deepseek-flash.
+    "M3": Arm("M3", "deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY", "DeepSeek V4 Pro",
               "Thinking off; one extra closing brace removed from the API's tool-call JSON."),
 }
 DEFAULT_ARM = "M1"
@@ -75,9 +76,9 @@ def arm_of_models(*names: str | None) -> str | None:
             if n and (n == arm.model or n.startswith(arm.model)):
                 return arm.name
         if n.startswith("deepseek"):
-            return "M2"
+            return "flash"  # deepseek-flash, archived
         if n.startswith("claude"):
-            return "M3"
+            return "M2"
         if n.startswith("gpt"):
             return "M1"
     return None

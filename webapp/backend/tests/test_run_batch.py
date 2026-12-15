@@ -113,17 +113,17 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(tuple(parts + typed), rb.GRAPH_OFF_QUERIES)
 
     def test_arms(self):
-        m1, m3, m4 = rb.arm_for("M1"), rb.arm_for("M3"), rb.arm_for("M4")
+        m1, m2, m3 = rb.arm_for("M1"), rb.arm_for("M2"), rb.arm_for("M3")
         self.assertEqual((m1.provider, m1.model, m1.key_env), ("openai", "gpt-5.2", "OPENAI_API_KEY"))
-        self.assertEqual((m3.provider, m3.model, m3.key_env), ("anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY"))
-        self.assertEqual((m4.provider, m4.model, m4.key_env), ("deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY"))
-        for gone in ("M2", "M9"):  # M2 (deepseek-flash) archived 2 Dec
+        self.assertEqual((m2.provider, m2.model, m2.key_env), ("anthropic", "claude-sonnet-5-5", "ANTHROPIC_API_KEY"))
+        self.assertEqual((m3.provider, m3.model, m3.key_env), ("deepseek", "deepseek-v4-pro", "DEEPSEEK_API_KEY"))
+        for gone in ("flash", "M4", "M9"):  # deepseek-flash archived 2 Dec; M4 unused since the 13 Dec relabel
             with self.assertRaises(SystemExit):
                 rb.arm_for(gone)
 
     def test_graph_off_is_m1_only(self):
         with self.assertRaises(SystemExit):
-            rb.main(["--arm", "M3", "--set", "graph_off", "--dry-run"])
+            rb.main(["--arm", "M2", "--set", "graph_off", "--dry-run"])
 
 
 class ManifestTests(unittest.TestCase):
@@ -321,7 +321,7 @@ if __name__ == "__main__":
 
 
 class TrailingBraceRepairTests(unittest.TestCase):
-    """M4 (DeepSeek V4 Pro): only one extra closing brace is ever removed (llm_factory.py)."""
+    """M3 (DeepSeek V4 Pro): only one extra closing brace is ever removed (llm_factory.py)."""
 
     def _out(self, args: str):
         from types import SimpleNamespace
@@ -355,4 +355,4 @@ class TrailingBraceRepairTests(unittest.TestCase):
         from webapp.backend.arms import ARMS
         from webapp.backend.llm_factory import TRAILING_BRACE_MODELS
 
-        self.assertEqual({a.name for a in ARMS.values() if a.model in TRAILING_BRACE_MODELS}, {"M4"})
+        self.assertEqual({a.name for a in ARMS.values() if a.model in TRAILING_BRACE_MODELS}, {"M3"})
