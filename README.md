@@ -1,133 +1,222 @@
-# Knowledge graph and LLM decision support for supply-chain resilience
+<p align="center">
+  <img src="assets/hero_banner.jpg" alt="Supply-Chain Resilience GraphRAG Hero Banner" width="100%" />
+</p>
 
-MSc project: a Dyson case study. US customs records of Dyson's inbound shipments are loaded into a Neo4j knowledge graph. A curated, dated store of supply-chain risk evidence sits beside it. A web app lets a user explore the graph, ask it questions in plain English, and get supplier recommendations for a parts list on a chosen date, with every claim cited to a graph figure or an evidence record.
+<h1 align="center">Knowledge Graph &amp; LLM Decision Support for Supply-Chain Resilience</h1>
 
-The research question is how such GraphRAG recommendations can be evaluated for **factual precision**, **decision provenance** and **operational utility**.
+<p align="center">
+  <em>Evaluating GraphRAG supplier recommendations for <strong>factual precision</strong>, <strong>decision provenance</strong>, and <strong>operational utility</strong> — an MSc research case study on Dyson's US inbound supply chain.</em>
+</p>
 
-## How it fits together
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.13" />
+  <img src="https://img.shields.io/badge/Neo4j-5%2B-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j 5+" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React%2019-TypeScript%20%2B%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/LLMs-GPT--5.2%20%7C%20Claude%20Sonnet%205.5%20%7C%20DeepSeek%20V4%20Pro-6D28D9?style=flat-square" alt="Evaluated Models" />
+</p>
 
-```
-ImportYeti customs data ──► notebooks (clean, combine) ──► combined.csv ──► Neo4j knowledge graph
-                                                                              │  + parent companies (manual)
-                                                                              │  + product embeddings
-                                                                              ▼
-Risk evidence store (dated JSON) ──► risk evidence engine ──►  web app backend (FastAPI)  ◄── LLMs (OpenAI by default)
-                                                                 │  Ask the Graph: question → Cypher → answer
-                                                                 │  Risk Assessment: parts list + date → cited recommendation
-                                                                 ▼
-                                                         runs/  (every run saved as JSON)
-                                                                 ▼
-                                                 evaluation notebook (reads saved runs only)
-```
+---
 
-- **Knowledge graph.** Suppliers, shipments, products (HS codes), exit and entry ports, carriers, vessels, buyers and parent companies. About 478 shipments, 2 Jan 2025 to 28 Sep 2026. All app access is read-only.
-- **Risk evidence engine** (`supplier_risk_engine/`). A file-based store of about 110 dated evidence records in 18 risk types: tariffs, port disruption, natural hazards, financial distress and so on. Each record carries its source and limitations. The engine links records to suppliers by country, parent company, ports, carriers and other keys, and only returns what was known by the requested date. It makes no LLM calls.
-- **Ask the Graph.** Text-to-Cypher: an LLM writes a Cypher query from the question. The query is checked to be read-only and valid against the schema, then run, with one automatic retry. A second call writes the answer from the returned rows only.
-- **Risk Assessment.** For a parts list and an `as_of_date`, the system finds candidate suppliers in the graph and builds their exposure profiles from fixed, date-filtered queries. It fetches the evidence that applies to them from the engine. A risk LLM then ranks the candidates and must cite an evidence id or graph figure for every claim; otherwise it answers "I don't have enough data to support that". Citations are checked and flagged, never corrected, so mistakes stay visible for evaluation.
+## Overview
 
-## Repository layout
+Supply-chain procurement teams increasingly look to Large Language Models (LLMs) to synthesise disruption risks across multi-tier supplier networks. Without structured grounding, however, LLMs struggle with temporal cutoffs, entity relationships, and verifiable citations.
 
-| Path | What it holds |
+This project pairs a **Neo4j knowledge graph** of US customs shipment records (478 inbound Dyson shipments spanning January 2025 to September 2026) with a **deterministic, point-in-time risk evidence engine** (110 curated, dated evidence records across 18 risk categories). A full-stack web application allows analysts to explore the network, query it in plain English (**Ask the Graph**), and generate cited supplier recommendations for a parts list or procurement question on any historical **as-of date** (**Risk Assessment**). Every claim must cite a graph figure or evidence ID; citations are verified automatically and flagged—never silently corrected—so model failures remain transparent for evaluation.
+
+---
+
+## System Architecture
+
+<p align="center">
+  <img src="assets/architecture_diagram.jpg" alt="GraphRAG Supply-Chain Decision Support Architecture" width="100%" />
+</p>
+
+| Component | Role |
 |---|---|
-| `data/` | Raw ImportYeti responses, per-supplier CSVs, cleaned CSVs, and `processed/combined/combined.csv` (the graph's source) |
-| `jupyter_notebooks/` | `01_data_preparation` (raw ImportYeti JSON → cleaned CSVs → `combined.csv`), `02_data_exploration` (the supplier base described from `combined.csv`), `03_llm_judge` (Gemini, the second rater, labels the blind run outputs; every reply is saved and never sent again), `04_evaluation` (scores the saved evaluation runs and the labels). Run with the `.venv` kernel; they never run the app |
-| `neo4j_base/` | How the graph was built: Data Importer model, database dump, embeddings script. See [neo4j_base/README.md](neo4j_base/README.md) |
-| `supplier_risk_engine/` | Risk evidence engine, its evidence database (`risk_evidence/database/`), CLI, example payloads and tests. See [risk_evidence/README.md](supplier_risk_engine/risk_evidence/README.md) |
-| `webapp/backend/` | FastAPI app: graph, home, evidence and product APIs; `ask/` (Ask the Graph); `pipeline/` (Risk Assessment); `reference/` (map locations, product catalogue); tests |
-| `webapp/frontend/` | React, Vite and TypeScript front end (Tailwind, shadcn/ui, Cytoscape for the graph) |
-| `evaluation/` | Evaluation inputs and helper scripts (see [Evaluation](#evaluation)) |
-| `runs/` | Saved Ask and Risk Assessment runs (git-ignored until curated for the evaluation) |
-| `langchain/` | Early prototypes (`cypher_qa.py`, `simple_agent.py`); not used by the app |
-| `WEB_APP_PLAN.md` | Design and build log of the web app |
+| **Neo4j Knowledge Graph** | Read-only graph of suppliers, parent companies, shipments, HS-code products (with 1536-dim OpenAI embeddings), exit/entry ports, carriers, vessels, and buyers. |
+| **Risk Evidence Engine** (`supplier_risk_engine/`) | Deterministic, zero-LLM store of ~110 dated evidence records across 18 risk types (tariffs, port disruption, natural hazards, financial distress, chokepoints, etc.). Matches records to suppliers by country, parent company, ports, and carriers, returning only what was known on or before the requested `as_of_date`. |
+| **Ask the Graph** | Text-to-Cypher pipeline: generates a Cypher query, enforces read-only and schema safety checks, executes with one automatic retry, and synthesises an answer strictly from returned rows. |
+| **Risk Assessment** | Two-stage GraphRAG pipeline: retrieves candidate suppliers via vector search (for parts lists) or validated Cypher (for natural-language queries), builds date-filtered exposure profiles, fetches point-in-time risk evidence, and produces a cited, ranked supplier recommendation. |
+| **Reproducible Evaluation** | Every run saves a full JSON trace (prompts, raw/parsed outputs, citation checks, retries, token usage) consumed offline by the evaluation notebooks. |
 
-## Setup
+---
 
-**Requirements:** Python 3.13, Node.js (for the front end), Neo4j 5 or later, and an OpenAI API key.
+## Case Study & Knowledge Graph
 
+The case study models Dyson's top 10 US-bound manufacturing suppliers across Malaysia and the Philippines, consolidating them into 8 parent corporate groups (revealing hidden concentration such as **HI-P International** and **V.S. Industry Berhad** operating multiple plants).
+
+<p align="center">
+  <img src="jupyter_notebooks/images/top_10_dyson_suppliers.jpeg" alt="Dyson Top 10 Suppliers and Parent Companies" width="100%" />
+</p>
+
+### Graph Schema & Sample Subgraph
+
+Each customs shipment connects a supplier (and its parent company) to its buyer, HS-code product, departure and arrival ports, ocean carrier, and vessel.
+
+<table>
+  <tr>
+    <td width="46%" align="center">
+      <img src="jupyter_notebooks/images/graph_scheme.jpeg" alt="Neo4j Knowledge Graph Schema" width="100%" />
+      <br /><sub><strong>Graph Schema:</strong> 9 node types and 8 directed relationship types.</sub>
+    </td>
+    <td width="54%" align="center">
+      <img src="jupyter_notebooks/images/dyson_graph.png" alt="Live Neo4j Subgraph Example" width="100%" />
+      <br /><sub><strong>Sample Subgraph:</strong> A single shipment linking Flextronics (FLEX LTD.), Port Klang, Los Angeles, DHL Express, CMA CGM Amazon, HS 850870, and Dyson Inc.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Interactive Web Application
+
+Built with **FastAPI** and **React 19 + TypeScript + Tailwind + ECharts + Cytoscape.js**, the interface exposes five views:
+
+- **Home:** Headline KPIs, interactive Pacific-centred shipping route map (toggleable between direct supplier arcs and port-to-port sea lanes), and monthly shipment volumes.
+- **Graph Explorer:** Interactive Cytoscape.js graph centred on Dyson's suppliers with on-demand neighbour expansion, date/node-type filters, and shareable URL state.
+- **Ask the Graph:** Plain-English Q&A streaming each pipeline stage (generated Cypher, safety check, retry, returned rows, and grounded answer).
+- **Risk Assessment:** Parts-list or natural-language risk evaluation with an as-of date picker, model arm selector, citation verification badges, and run history.
+- **Risk Library:** Searchable, filterable drill-down across all 18 risk categories and dated evidence records.
+
+<p align="center">
+  <img src="jupyter_notebooks/images/ports.png" alt="Interactive Web App Pacific Shipping Routes Map" width="100%" />
+  <br /><sub><strong>Home View:</strong> Pacific-centred maritime route map and supplier shipment breakdown.</sub>
+</p>
+
+---
+
+## Two-Path GraphRAG Retrieval Pipeline
+
+To support both structured procurement bills of materials and open-ended analyst questions without leaking future information, Stage 1 routes inputs through two deterministic, date-filtered paths before Stage 2 risk ranking:
+
+<p align="center">
+  <img src="jupyter_notebooks/images/risk_assessment.jpeg" alt="Two-Path Stage 1 Retrieval Engine" width="100%" />
+</p>
+
+For free-text part descriptions, OpenAI `text-embedding-3-small` vectors are scored against Neo4j `Product` nodes using scaled cosine similarity $(1 + \cos \theta)/2$ with a calibrated threshold gate of `>= 0.69` (calibrated on 27 non-evaluation phrases). Items below threshold abstain cleanly with no LLM call.
+
+<p align="center">
+  <img src="jupyter_notebooks/images/retrieval_parts.jpeg" alt="Vector Embedding and Cosine Similarity Threshold Gate" width="100%" />
+</p>
+
+---
+
+## Evaluation Framework & Key Results
+
+<p align="center">
+  <img src="assets/evaluation_framework.jpg" alt="Three-Dimension GraphRAG Evaluation Framework" width="100%" />
+</p>
+
+Three frontier model arms—**M1** (`gpt-5.2`), **M2** (`claude-sonnet-5-5`, thinking off, JSON-schema structured output), and **M3** (`deepseek-v4-pro`, thinking off)—were evaluated across **45 gold-set queries** (32 in-scope: 12 parts-list + 20 natural-language questions; 13 out-of-scope refusal tests), plus a 20-query **Graph-On vs. Graph-Off ablation** on M1. Blind outputs (`R01`–`R115`) were scored by a human rater and an independent blind LLM second rater (`gemini-3.6-flash`).
+
+### 1. Factual Precision & Decision Provenance Summary
+
+| Dimension & Metric | M1 (`gpt-5.2`) | M2 (`claude-sonnet-5-5`) | M3 (`deepseek-v4-pro`) |
+|---|---|---|---|
+| **FC1** Pooled verified citations *(runs with 0 fabricated IDs)* | **99.0%** *(27/31)* | 97.6% *(24/31)* | 98.9% *(26/29)* |
+| **FC2** Claim-to-source support *(human sample, n=38–40)* | 92% *(37/40)* | 92% *(35/38)* | **98%** *(39/40)* |
+| **FC3** Out-of-scope refusal rate *(n=13)* | **85%** *(11/13)* | 69% *(9/13)* | **85%** *(11/13)* |
+| **DP1** Text-to-Cypher exact match after retry *(n=20)* | 50% *(10/20)* | **70%** *(14/20)* | 60% *(12/20)* |
+| **DP2** Uncited claims *(pooled)* / Wrong-scope citations | 0.5% / 2.8% | **0.0%** / 1.7% | 7.2% / **0.4%** |
+| **DP3** Ranking deciding-factor consistency *(n=20)* | 70% *(14/20)* | **85%** *(17/20)* | **85%** *(17/20)* |
+| **OU1** Blind usefulness: Completeness / Accuracy / Insightfulness *(1–5 mean)* | 4.0 / 3.8 / 3.3 | **4.3 / 4.0 / 3.9** | 4.1 / 3.4 / 3.1 |
+
+> **Vector retrieval (DP1, parts list):** At the `>= 0.69` gate, free-text part matching achieved **80% precision** (8/10) and **42% recall** (8/19), with 3/8 colloquial phrases abstaining cleanly rather than forcing spurious matches.
+
+<p align="center">
+  <img src="jupyter_notebooks/outputs/fig04_dp1_cypher_accuracy.png" alt="DP1 Text-to-Cypher Exact Execution Accuracy" width="90%" />
+  <br /><sub><strong>Figure — DP1 Cypher Accuracy:</strong> Exact supplier-set match rate on 20 natural-language procurement questions (first attempt vs. after one automatic retry, 95% Wilson CI).</sub>
+</p>
+
+### 2. Knowledge Graph Grounding Ablation (OU2) & Rater Agreement
+
+Switching off the knowledge graph (`ASSESS_GRAPH_OFF=1`, giving the LLM only country-level risk evidence) reveals large, statistically significant gains from graph grounding on **Relevance (+2.90)**, **Completeness (+2.50)**, **Actionability (+2.45)**, and **Insightfulness (+2.15)** (all $p < 0.001$), with no loss in accuracy ($p = 0.218$).
+
+<p align="center">
+  <img src="jupyter_notebooks/outputs/fig08_ou2_and_agreement.png" alt="OU2 Knowledge Graph Grounding Effect and Human vs LLM Agreement" width="100%" />
+  <br /><sub><strong>Figure — OU2 &amp; Rater Agreement:</strong> (A) Paired difference between Graph-On and Graph-Off on M1 (n=20, 95% t-interval). (B) Exact agreement and weighted κ between the human rater and blind LLM second rater (<code>gemini-3.6-flash</code>): strong on evidence-bound claim verification (96%, κ<sub>w</sub> = 0.93), weaker on holistic rubric criteria (34–58%).</sub>
+</p>
+
+---
+
+## Repository Layout
+
+| Path | Description |
+|---|---|
+| `assets/` | Architecture, evaluation framework, and hero illustrations for this README |
+| `jupyter_notebooks/` | End-to-end research notebooks: `01_data_preparation.ipynb`, `02_data_exploration.ipynb`, `03_llm_judge.ipynb`, `04_evaluation.ipynb`, plus `images/` and final `outputs/` tables/figures |
+| `neo4j_base/` | Neo4j database dump (`neo4j-2026-10-29T13-08-21.dump`), Data Importer blueprint, and `update_embeddings.py` |
+| `supplier_risk_engine/` | Point-in-time risk evidence engine, 18-category dated JSON evidence database (`risk_evidence/database/`), CLI, example payloads, and unit tests |
+| `webapp/backend/` | FastAPI server: graph/home/evidence/product APIs, `ask/` (Text-to-Cypher SSE pipeline), `pipeline/` (Risk Assessment GraphRAG pipeline), `reference/` (map coordinates & product catalogue), and tests |
+| `webapp/frontend/` | React 19 + Vite + TypeScript UI (Tailwind v4, shadcn/ui, ECharts, Cytoscape.js) |
+| `evaluation/` | Gold-set CSVs (`assess_sample.csv`, `expected_products.csv`, `embedding_calibration.csv`), batch evaluation runner, blind labelling sheet generator, and `labelling/` artefacts |
+| `langchain/` | Early exploratory prototypes (not used by the web app) |
+
+> **Note on raw data & run traces:** `data/` (raw/processed ImportYeti customs CSVs/JSONs) and `runs/` (saved assessment JSON traces) are git-ignored and kept locally. The Neo4j dump in `neo4j_base/` provides the complete graph needed to run the application.
+
+---
+
+## Setup & Quickstart
+
+### Prerequisites
+- **Python 3.13**, **Node.js 20+**, **Neo4j 5+**, and an **OpenAI API key** (plus optional Anthropic / DeepSeek keys for multi-arm evaluation).
+
+### 1. Install dependencies
 ```bash
 python3.13 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 cd webapp/frontend && npm install
 ```
 
-**Graph.** Restore `neo4j_base/neo4j-2026-10-29T13-08-21.dump` into Neo4j, then run `.venv/bin/python neo4j_base/update_embeddings.py` to fill any missing product embeddings. See [neo4j_base/README.md](neo4j_base/README.md).
+### 2. Configure `.env`
+Create a `.env` file in the repository root:
 
-**`.env`** in the repository root:
-
-| Variable | Needed for |
+| Variable | Purpose |
 |---|---|
-| `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE` | Everything that reads the graph |
-| `OPENAI_API_KEY` | LLM calls and embeddings |
-| `ASK_CYPHER_PROVIDER`, `ASK_CYPHER_MODEL`, `REPORT_PROVIDER`, `REPORT_MODEL` | Optional: change the model for the Cypher step or the risk LLM (providers `openai`, `deepseek`, `anthropic`, `ollama`; default `openai` with `gpt-5.2`). `deepseek` also needs `DEEPSEEK_API_KEY` and `anthropic` needs `ANTHROPIC_API_KEY`; `ollama` needs a local Ollama server (`OLLAMA_NUM_CTX` sets its context window, default 16384) |
-| `ASSESS_GRAPH_OFF=1` | Optional: no-graph baseline for the evaluation, where the risk LLM gets only country-level evidence. Default off |
+| `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE` | Read-only connection to the Neo4j graph |
+| `OPENAI_API_KEY` | Default LLM calls (`gpt-5.2`) and `text-embedding-3-small` product embeddings |
+| `ANTHROPIC_API_KEY`, `DEEPSEEK_API_KEY` | Optional: required when running M2 (`claude-sonnet-5-5`) or M3 (`deepseek-v4-pro`) |
+| `ASK_CYPHER_PROVIDER`, `ASK_CYPHER_MODEL`, `REPORT_PROVIDER`, `REPORT_MODEL` | Optional overrides for provider (`openai`, `anthropic`, `deepseek`, `ollama`) and model |
+| `ASSESS_GRAPH_OFF=1` | Optional: disables Neo4j grounding for the country-only baseline ablation |
 
-## Running the app
-
+### 3. Restore Neo4j & embeddings
+1. Restore `neo4j_base/neo4j-2026-10-29T13-08-21.dump` into your Neo4j 5+ instance (includes manually curated `ParentCompany` nodes and `SUBSIDIARY_OF` links).
+2. Populate any missing `Product.embedding` vectors (`text-embedding-3-small`, 1536-dim cosine):
 ```bash
-cd webapp/backend && npm start     # API on http://localhost:8000 (docs at /docs)
-cd webapp/frontend && npm run dev  # app on http://localhost:5173
+.venv/bin/python neo4j_base/update_embeddings.py
 ```
 
-For a single-process demo, run `npm run build` in `webapp/frontend` once. The backend then serves the app at http://localhost:8000; restart it after the first build. More detail is in [webapp/README.md](webapp/README.md).
-
-**Pages**
-- **Home:** headline figures, a map of supplier-to-Dyson routes, and monthly shipments for the top suppliers.
-- **Graph Explorer:** the graph centred on Dyson's suppliers, expandable on demand, with filters for date and node type.
-- **Ask the Graph:** a question in plain English, with every step shown: the generated Cypher, the safety check, the rows and the answer.
-- **Risk Assessment:** a parts list (picked from the product catalogue or typed), a goal and an as-of date, chosen or random. Returns ranked suppliers per item with cited claims, the deciding factor and country notes, and keeps a history of past runs.
-- **Risk Library:** browse and inspect the risk evidence records.
-
-Each Ask or Risk Assessment run is saved to `runs/ask/` or `runs/assess/` as JSON. A run file holds the full trace: the prompts, raw and parsed model output, citation checks, retries, token usage, models used and dates. Only one assessment runs at a time, and a warning appears near the daily token allowance.
-
-## Risk evidence engine on its own
-
+### 4. Run the web application
 ```bash
+# Terminal 1 — FastAPI backend (http://localhost:8000, OpenAPI docs at /docs)
+cd webapp/backend && npm start
+
+# Terminal 2 — React frontend dev server (http://localhost:5173)
+cd webapp/frontend && npm run dev
+```
+For a single-process demo, build the frontend once (`cd webapp/frontend && npm run build`) and restart the backend; FastAPI then serves the compiled UI directly at `http://localhost:8000`.
+
+### 5. Run the Risk Evidence Engine CLI, Evaluation, & Tests
+```bash
+# Standalone risk evidence engine
 .venv/bin/python -m supplier_risk_engine describe
 .venv/bin/python -m supplier_risk_engine query supplier_risk_engine/examples/payloads/<payload>.json
-.venv/bin/python -m supplier_risk_engine run-all supplier_risk_engine/examples/payloads --out <dir> \
-    --expected supplier_risk_engine/examples/expected_ids.json
-```
 
-## Evaluation
-
-The evaluation scores the app's saved outputs; it does not re-run the app. The pipeline runs here, against Neo4j and the LLM APIs, and stores everything the evaluation needs in the run files. The evaluation notebook then reads only those files and the labelling sheets, and produces every figure, table and statistic.
-
-| File | Purpose |
-|---|---|
-| `evaluation/assess_sample.csv` | **The gold set** (Risk Assessment only). 32 in-scope queries: 12 with items (catalogue and typed items), each with the buyer's question about them, and 20 typed questions, each with a reference Cypher query and the suppliers it should find. Plus 13 out-of-scope queries for refusal tests (8 with items and a question, 5 typed). A parts list always comes with a question, in the gold set and in the app. Dates are random or chosen after known events |
-| `evaluation/ask_gold_set.csv` | The earlier Ask the Graph questions. Not run: the typed questions in the gold set were adapted from them (`origin` names the source) |
-| `evaluation/expected_products.csv` | Accepted products for each typed item, for scoring candidate retrieval |
-| `evaluation/embedding_calibration.csv` | Similarity scores used to set the minimum score for product matching |
-| `evaluation/check_gold_set.py` | Runs every typed question's reference query against the graph, checks its suppliers equal the expected ones, and reports failures |
-| `evaluation/calibrate_embedding_threshold.py` | Produces the calibration scores |
-| `evaluation/run_batch.py` | Runs a set of evaluation inputs through the app for one model arm and writes `runs/evaluation/` with a manifest |
-| `evaluation/make_labelling_sheets.py` | Builds one blind labelling round from the finished runs: rater sheets, one readable output per run, and the key that maps blind ids back to runs |
-
-```bash
+# Evaluation verification & batch runner
 .venv/bin/python -m evaluation.check_gold_set
-.venv/bin/python -m evaluation.calibrate_embedding_threshold
-.venv/bin/python -m evaluation.run_batch --arm M1 --set main --dry-run   # list what would run
-.venv/bin/python -m evaluation.run_batch --arm M1 --set main --limit 5
-.venv/bin/python -m evaluation.make_labelling_sheets --sets main --author AA --classmate BB   # after all main runs
+.venv/bin/python -m evaluation.run_batch --arm M1 --set main --dry-run
+
+# Unit tests (no paid LLM calls; graph tests skip gracefully if Neo4j is unreachable)
+.venv/bin/python -m unittest discover -s webapp/backend/tests -t .
+.venv/bin/python -m unittest discover -s supplier_risk_engine/tests -t .
 ```
 
-Arms (the models compared in the evaluation): `M1` is OpenAI gpt-5.2, `M2` Anthropic claude-sonnet-5-5 with thinking off and JSON-schema structured output (needs `ANTHROPIC_API_KEY`), and `M3` DeepSeek `deepseek-v4-pro` with thinking off (needs `DEEPSEEK_API_KEY`). DeepSeek `deepseek-flash` was trialled first and replaced by `deepseek-v4-pro` on 2 Dec; its runs are archived in `runs/evaluation/archive_deepseek_flash` (arm `flash`) and are not reported. The labels were renumbered on 13 Dec (Claude was `M3` and DeepSeek V4 Pro `M4` before); every run record was relabelled to match. Every arm uses the OpenAI embedding model for parts-list candidates, so every run with items also needs `OPENAI_API_KEY`. Typed questions find candidates with the arm's own Cypher model, and each such run also stores the reference query's rows. Sets: `main`, `out_of_scope`, `stability` and `graph_off` (M1 only; 10 queries with items and 10 typed questions). A run already in the manifest is never repeated; a run that failed because the service could not be used stops the batch and runs again next time. The runner refuses uncommitted changes unless `--allow-dirty`.
+---
 
-**Status (2 Dec 2026):** one gold set, for Risk Assessment in both modes (items and typed questions). Ask the Graph is no longer evaluated on its own; its Cypher skill is scored as the Cypher stage of the typed questions. Embedding-based candidate retrieval for items is built (top 3 products per typed item, minimum score 0.69). The batch runner and the labelling-sheet generator are built. Still to build: the notebook (`jupyter_notebooks/evaluation.ipynb`).
+## Known Data Limitations
 
-## Tests
-
-```bash
-.venv/bin/python -m unittest discover -s webapp/backend/tests -t .          # backend (graph tests skip if Neo4j is unreachable)
-.venv/bin/python -m unittest discover -s supplier_risk_engine/tests -t .    # engine
-```
-
-The tests make no paid LLM calls.
-
-## Known data limitations
-
-- **Track record means volume and recency only.** Customs records are completed arrivals, so there is no data on late, failed or rejected deliveries.
-- **HS codes are sometimes misdeclared** (e.g. vacuum parts declared as clothing or dog food), and product descriptions are noisy. Product nodes are HS codes, so one node can cover many different goods.
-- **Entity resolution is left as it is in the source data.** For example, one Hi-P plant appears under two supplier names.
-- **The reported supplier country can differ from the address country.**
-- **Risk evidence is not linked to suppliers by id**, only by country, parent company, ports and similar keys, so country-level links are broad.
+- **Track record reflects volume and recency only:** US customs manifests capture completed arrivals; late, partial, or rejected deliveries are not observed.
+- **Noisy HS-code declarations:** Customs HS codes are occasionally misdeclared and product descriptions vary in specificity; each `Product` node aggregates by HS code.
+- **Source entity resolution preserved:** Supplier names follow customs filings as reported (e.g. one Hi-P facility appears under two spelling variants, unified at the `ParentCompany` level).
+- **Country-level evidence granularity:** Risk evidence records link to suppliers by country, parent company, ports, and carriers rather than internal supplier IDs, so country-wide events remain intentionally broad.
