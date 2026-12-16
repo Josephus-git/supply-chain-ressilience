@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/React%2019-TypeScript%20%2B%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/LLMs-GPT--5.2%20%7C%20Claude%20Sonnet%205.5%20%7C%20DeepSeek%20V4%20Pro-6D28D9?style=flat-square" alt="Evaluated Models" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="MIT License" /></a>
 </p>
 
 ---
@@ -220,3 +221,9 @@ For a single-process demo, build the frontend once (`cd webapp/frontend && npm r
 - **Noisy HS-code declarations:** Customs HS codes are occasionally misdeclared and product descriptions vary in specificity; each `Product` node aggregates by HS code.
 - **Source entity resolution preserved:** Supplier names follow customs filings as reported (e.g. one Hi-P facility appears under two spelling variants, unified at the `ParentCompany` level).
 - **Country-level evidence granularity:** Risk evidence records link to suppliers by country, parent company, ports, and carriers rather than internal supplier IDs, so country-wide events remain intentionally broad.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
