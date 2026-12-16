@@ -94,7 +94,7 @@ const same = (a: string[], b: string[]) => a.length === b.length && [...a].sort(
 const differs = (a: Editable, b: Editable) => EDITABLE.some((k) => (k === 'expected_supplier_ids' ? !same(a[k], b[k]) : a[k] !== b[k]))
 const itemsText = (q: GoldQuery) => q.items.map((i) => i.item_text).join(' · ')
 const label = (q: GoldQuery, d?: Partial<Editable>) =>
-  q.kind === 'typed' ? (d?.question ?? q.question) : `${d?.goal ?? q.goal} — ${itemsText(q)}`
+  q.kind === 'typed' ? (d?.question ?? q.question) : `${d?.goal ?? q.goal} - ${itemsText(q)}`
 
 /** The unsaved new typed question. It gets the next free id (d21, o14, …) on save. */
 const NEW = '__new__'
@@ -573,7 +573,7 @@ export default function Gold() {
                             <td className="px-2 py-1.5 font-mono text-xs">{it.n}</td>
                             <td className="px-2 py-1.5">{it.item_text}</td>
                             <td className="px-2 py-1.5 text-xs">{it.source}</td>
-                            <td className="px-2 py-1.5 font-mono text-xs">{it.product_id || '—'}</td>
+                            <td className="px-2 py-1.5 font-mono text-xs">{it.product_id || '-'}</td>
                             <td className="px-2 py-1.5 text-xs">{it.in_scope}</td>
                             <td className="px-2 py-1.5 text-xs text-muted-foreground">{it.n === '1' ? '' : it.notes}</td>
                           </tr>

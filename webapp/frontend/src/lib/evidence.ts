@@ -129,7 +129,7 @@ export const FAMILY_LABEL: Record<DateFamily, string> = {
 
 /** "official_cbp_guidance_reviewed" -> "Official cbp guidance reviewed" */
 export function humanise(s: string | null | undefined): string {
-  if (!s) return '—'
+  if (!s) return '-'
   const t = s.replace(/_/g, ' ')
   return t.charAt(0).toUpperCase() + t.slice(1)
 }

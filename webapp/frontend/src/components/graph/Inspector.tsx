@@ -22,7 +22,7 @@ function copy(text: string) {
 }
 
 function fmtValue(v: unknown): string {
-  if (v == null) return '—'
+  if (v == null) return '-'
   if (Array.isArray(v)) return v.join(', ')
   if (typeof v === 'object') return JSON.stringify(v)
   return String(v)

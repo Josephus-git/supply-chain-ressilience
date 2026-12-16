@@ -148,7 +148,7 @@ def _title(risk_type: str, record: dict[str, Any]) -> str:
             parts.append(value)
         if len(parts) == 2:
             break
-    return " — ".join(parts) or RISK_LABELS.get(risk_type, risk_type)
+    return " - ".join(parts) or RISK_LABELS.get(risk_type, risk_type)
 
 
 def _description(record: dict[str, Any]) -> str | None:

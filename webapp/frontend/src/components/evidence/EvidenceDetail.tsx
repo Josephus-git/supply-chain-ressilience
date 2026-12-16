@@ -205,13 +205,13 @@ function DetailBody({ data, search }: { data: Detail; search: string }) {
       <Section title="Source">
         <dl className="grid grid-cols-[minmax(0,8rem)_1fr] gap-x-3 gap-y-1 text-sm">
           <dt className="text-muted-foreground">Publisher</dt>
-          <dd>{source.publisher ?? '—'}</dd>
+          <dd>{source.publisher ?? '-'}</dd>
           <dt className="text-muted-foreground">Published</dt>
           <dd>{dateLabel(source.published_at)}</dd>
           <dt className="text-muted-foreground">Retrieved</dt>
           <dd>{dateLabel(source.retrieved_at)}</dd>
           <dt className="text-muted-foreground">Licence</dt>
-          <dd className="text-muted-foreground">{source.licence_notes ?? '—'}</dd>
+          <dd className="text-muted-foreground">{source.licence_notes ?? '-'}</dd>
         </dl>
         {source.url && (
           <a href={source.url} target="_blank" rel="noreferrer noopener" className="inline-flex max-w-full items-center gap-1.5 text-sm text-primary hover:underline">

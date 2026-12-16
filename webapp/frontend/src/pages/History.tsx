@@ -75,7 +75,7 @@ const useHistory = () =>
     refetchInterval: 30_000,
   })
 
-const pct = (n: number, d: number) => (d ? `${Math.round((100 * n) / d)}%` : '—')
+const pct = (n: number, d: number) => (d ? `${Math.round((100 * n) / d)}%` : '-')
 const mean = (xs: number[]) => (xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : null)
 const href = (r: RunRow) => (r.kind === 'ask' ? `/ask?run=${encodeURIComponent(r.run_id)}` : `/assess?run=${encodeURIComponent(r.run_id)}`)
 const queryKey = (r: RunRow) => r.query_id ? `${r.kind}:${r.query_id}` : `${r.kind}:${(r.title ?? '').toLowerCase()}|${r.as_of_date ?? ''}`
@@ -108,7 +108,7 @@ const ASSESS_MEASURES: Measure[] = [
   { label: 'Cited but never given', hint: 'Citation ids the model was not given (flagged not_found)', value: (rs) => fmt(rs.reduce((a, r) => a + (r.citations?.not_found ?? 0), 0)) },
   { label: 'Wrong scope (C1)', hint: 'Given to the model, but for another supplier, item or country (R18)', value: (rs) => fmt(rs.reduce((a, r) => a + (r.citations?.with_note ?? 0), 0)) },
   { label: 'Claims without a citation (C1)', hint: 'Claims with no citation at all', value: (rs) => fmt(rs.reduce((a, r) => a + (r.citations?.uncited ?? 0), 0)) },
-  { label: 'Ranked per item (mean)', hint: 'Candidates the model ranked, per answered item', value: (rs) => { const xs = rs.flatMap((r) => r.ranked ?? []); return xs.length ? (xs.reduce((a, b) => a + b, 0) / xs.length).toFixed(1) : '—' } },
+  { label: 'Ranked per item (mean)', hint: 'Candidates the model ranked, per answered item', value: (rs) => { const xs = rs.flatMap((r) => r.ranked ?? []); return xs.length ? (xs.reduce((a, b) => a + b, 0) / xs.length).toFixed(1) : '-' } },
   { label: 'Tokens per run (mean)', hint: 'Model calls only; runs answered by the pipeline use none', value: (rs) => fmt(mean(rs.map((r) => r.tokens ?? 0))) },
 ]
 
@@ -117,7 +117,7 @@ const ASK_MEASURES: Measure[] = [
   { label: 'Answered', hint: 'The query ran and returned rows', value: (rs) => fmt(rs.filter((r) => r.status === 'answered').length) },
   { label: 'No rows / failed', hint: 'No rows after the retry, or no valid query', value: (rs) => `${rs.filter((r) => r.status === 'no_rows').length} / ${rs.filter((r) => r.status === 'failed').length}` },
   { label: 'Needed the retry', hint: 'Second attempt used (A4)', value: (rs) => fmt(rs.filter((r) => (r.attempts ?? 0) > 1).length) },
-  { label: 'Same row count as gold', hint: 'Gold-set runs only. Indicative: execution accuracy compares the rows themselves, in the notebook', value: (rs) => { const g = rs.filter((r) => r.gold_rows != null && r.gold_compare !== 'refusal'); return g.length ? `${g.filter((r) => r.rows === r.gold_rows).length} of ${g.length}` : '—' } },
+  { label: 'Same row count as gold', hint: 'Gold-set runs only. Indicative: execution accuracy compares the rows themselves, in the notebook', value: (rs) => { const g = rs.filter((r) => r.gold_rows != null && r.gold_compare !== 'refusal'); return g.length ? `${g.filter((r) => r.rows === r.gold_rows).length} of ${g.length}` : '-' } },
   { label: 'Tokens per run (mean)', hint: 'Both calls: Cypher and answer', value: (rs) => fmt(mean(rs.map((r) => r.tokens ?? 0))) },
 ]
 
@@ -140,7 +140,7 @@ function MeasuresTable({ runs, kind, arms }: { runs: RunRow[]; kind: Kind; arms:
                 <div>{m.label}</div>
                 <div className="text-[10.5px] text-muted-foreground">{m.hint}</div>
               </td>
-              {arms.map((a) => <td key={a} className="px-3 py-1.5 text-right tabular">{byArm[a].length ? m.value(byArm[a]) : '—'}</td>)}
+              {arms.map((a) => <td key={a} className="px-3 py-1.5 text-right tabular">{byArm[a].length ? m.value(byArm[a]) : '-'}</td>)}
             </tr>
           ))}
         </tbody>
@@ -235,7 +235,7 @@ function RunsTable({ runs }: { runs: RunRow[] }) {
           <tbody>
             {runs.slice(0, shown).map((r) => (
               <tr key={`${r.source}:${r.run_id}`} className="border-t hover:bg-muted/30">
-                <td className="px-3 py-1.5 text-xs whitespace-nowrap text-muted-foreground tabular">{r.started_at ? new Date(r.started_at).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '—'}</td>
+                <td className="px-3 py-1.5 text-xs whitespace-nowrap text-muted-foreground tabular">{r.started_at ? new Date(r.started_at).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '-'}</td>
                 <td className="px-3 py-1.5"><ArmBadge arm={r.arm} model={r.model} /></td>
                 <td className="px-3 py-1.5 text-xs">
                   {SOURCE_LABEL[r.source]}
@@ -252,7 +252,7 @@ function RunsTable({ runs }: { runs: RunRow[] }) {
                   {r.as_of_date && <div className="text-[11px] text-muted-foreground">as of {dateLabel(r.as_of_date)}{r.graph_off ? ' · graph off' : ''}</div>}
                 </td>
                 <td className="px-3 py-1.5"><RunStatusBadge r={r} /></td>
-                <td className="px-3 py-1.5 text-right text-xs tabular">{r.citations && r.citations.total ? `${r.citations.verified}/${r.citations.total}` : '—'}</td>
+                <td className="px-3 py-1.5 text-right text-xs tabular">{r.citations && r.citations.total ? `${r.citations.verified}/${r.citations.total}` : '-'}</td>
                 <td className="px-3 py-1.5 text-right text-xs tabular">{fmt(r.tokens)}</td>
               </tr>
             ))}

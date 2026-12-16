@@ -97,8 +97,8 @@ export function WorldMap({ network, companies, companyOfSupplier, view, mode, se
         [
           ['Shipments', fmt(c.shipments)],
           ['Location', `${c.location.label ?? ''}${c.location.country_code ? `, ${c.location.country_code}` : ''}`],
-          ['Reported country', c.reportedCountries.join(', ') || '—'],
-          ['Parent', c.parent ?? '—'],
+          ['Reported country', c.reportedCountries.join(', ') || '-'],
+          ['Parent', c.parent ?? '-'],
         ],
         'Click for products, ports and carriers',
       ),
@@ -111,7 +111,7 @@ export function WorldMap({ network, companies, companyOfSupplier, view, mode, se
         value: [...toMap(b.location!.lon, b.location!.lat), b.shipments],
         tip: tooltipBox(b.name, [
           ['Shipments received', fmt(b.shipments)],
-          ['Site', b.location!.label ?? '—'],
+          ['Site', b.location!.label ?? '-'],
         ], 'Dyson site (consignee)'),
       }))
 

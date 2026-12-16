@@ -91,7 +91,7 @@ def fmt(v, ind: int = 0) -> str:
             if isinstance(x, (dict, list)) and x:
                 lines.append(f"{pad}{k}:\n{fmt(x, ind + 1)}")
             else:
-                lines.append(f"{pad}{k}: {'—' if x in (None, '', [], {}) else x}")
+                lines.append(f"{pad}{k}: {'-' if x in (None, '', [], {}) else x}")
         return "\n".join(lines)
     if isinstance(v, list):
         if all(not isinstance(x, (dict, list)) for x in v):
@@ -114,7 +114,7 @@ def resolve(cite: str, subject: str, d: dict) -> dict:
                         return {"id": cite, "kind": "Product match", "missing":
                                 f"This citation id was not given to the model. Item {n} lists the supplier only with the note: "
                                 f"\"{c.get('note', 'no matched products')}\"."}
-                    out = {"id": cite, "kind": f"Products matched for item {n} — {c.get('supplier_name', sid)}",
+                    out = {"id": cite, "kind": f"Products matched for item {n} - {c.get('supplier_name', sid)}",
                            "text": fmt(mp.get("products"))}
                     if subject and sid != subject:
                         out["warn"] = f"Wrong supplier: this match is for {sid}, but the claim is about {subject}."
@@ -127,7 +127,7 @@ def resolve(cite: str, subject: str, d: dict) -> dict:
         s = suppliers.get(m.group(1))
         if s and cite in s.get("figures", {}):
             v = s["figures"][cite]
-            out = {"id": cite, "kind": f"Graph figure — {s.get('supplier_name', m.group(1))}",
+            out = {"id": cite, "kind": f"Graph figure - {s.get('supplier_name', m.group(1))}",
                    "text": f"{m.group(2).replace('_', ' ')}: " + (", ".join(map(str, v)) if isinstance(v, list) else str(v))}
             if subject and m.group(1) != subject:
                 out["warn"] = f"Different supplier: this figure is for {m.group(1)}, but the claim is about {subject}."
@@ -153,7 +153,7 @@ def resolve(cite: str, subject: str, d: dict) -> dict:
                 how = f"country-level lookup for {ctry.get('country')}"
                 break
     body = {k: v for k, v in rec.items() if k != "evidence_id"}
-    out = {"id": cite, "kind": f"Evidence record — {rec.get('risk_type', '')}", "text": fmt(body)}
+    out = {"id": cite, "kind": f"Evidence record - {rec.get('risk_type', '')}", "text": fmt(body)}
     if link:
         out["link"] = f"How it is linked ({how}): " + ", ".join(
             f"{k.replace('_', ' ')} {', '.join(v) if isinstance(v, list) else v}" for k, v in link.items() if k not in ("evidence_id", "risk_type"))

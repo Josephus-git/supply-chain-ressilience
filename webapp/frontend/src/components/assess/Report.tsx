@@ -222,7 +222,7 @@ export function Report({ run }: { run: AssessRun }) {
                     <TableRow className="cursor-pointer align-top" onClick={() => toggle(i)} data-state={isOpen ? 'open' : 'closed'}>
                       <TableCell className="pt-3"><ChevronRight className={cn('size-4 text-muted-foreground transition-transform', isOpen && 'rotate-90')} /></TableCell>
                       <TableCell className="whitespace-normal">
-                        <div className="font-medium">{item.item}. {it?.text ?? '—'}</div>
+                        <div className="font-medium">{item.item}. {it?.text ?? '-'}</div>
                         <div className="mt-0.5 flex gap-1.5">
                           {it && <SourceBadge source={it.source} />}
                           {item.status !== 'answered' && <span className="rounded border border-amber-500/40 px-1 text-[10px] text-amber-800 dark:text-amber-300">{ITEM_STATUS[item.status]}</span>}
@@ -232,12 +232,12 @@ export function Report({ run }: { run: AssessRun }) {
                         {best ? <SupplierLink run={run} sid={best.supplier_id} /> : <NoSupport>{item.status === 'country_level' ? 'Country level only' : 'Not enough data'}</NoSupport>}
                       </TableCell>
                       <TableCell className="whitespace-normal" onClick={(e) => e.stopPropagation()}>
-                        {alt ? <SupplierLink run={run} sid={alt.supplier_id} /> : <span className="text-muted-foreground">—</span>}
+                        {alt ? <SupplierLink run={run} sid={alt.supplier_id} /> : <span className="text-muted-foreground">-</span>}
                       </TableCell>
                       <TableCell className="whitespace-normal" onClick={(e) => e.stopPropagation()}>
-                        {best?.risks[0] ? <ClaimText claim={best.risks[0]} path={`items.${i}.candidates.0.risks.0`} /> : best ? <span className="text-muted-foreground">None linked</span> : <span className="text-muted-foreground">—</span>}
+                        {best?.risks[0] ? <ClaimText claim={best.risks[0]} path={`items.${i}.candidates.0.risks.0`} /> : best ? <span className="text-muted-foreground">None linked</span> : <span className="text-muted-foreground">-</span>}
                       </TableCell>
-                      <TableCell>{best ? <FactorBadge factor={best.deciding_factor} /> : <span className="text-muted-foreground">—</span>}</TableCell>
+                      <TableCell>{best ? <FactorBadge factor={best.deciding_factor} /> : <span className="text-muted-foreground">-</span>}</TableCell>
                     </TableRow>
                     {isOpen && (
                       <TableRow className="bg-muted/20 hover:bg-muted/20">

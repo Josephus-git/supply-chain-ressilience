@@ -1,7 +1,7 @@
 {
   "description": "Hand-reviewed map coordinates for graph nodes that have no lat/lon. City-level only, read from the address stored on each node. No external geocoding service was used and the graph is not changed. Coordinates are approximate city/town centres (about 4 decimal places) and are for map display only; the engine never reads this file.",
   "reviewed": "2026-11-15",
-  "review_status": "draft — please check each entry against the stored address",
+  "review_status": "draft - please check each entry against the stored address",
   "suppliers": {
     "org:flextronics-shah-alam": {
       "city": "Gelang Patah", "region": "Johor", "country_code": "MY",
