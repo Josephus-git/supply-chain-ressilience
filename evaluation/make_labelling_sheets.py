@@ -1,4 +1,4 @@
-"""Seeded labelling-sheet generator (EVALUATION_PLAN §2.4, §2.9, §2.15; LABELLING_INSTRUCTIONS).
+"""Seeded labelling-sheet generator.
 
 Reads only the finished evaluation runs (runs/evaluation/manifest.csv and the run files)
 and writes one labelling round to evaluation/labelling/<round>/:
@@ -18,7 +18,7 @@ and writes one labelling round to evaluation/labelling/<round>/:
     .venv/bin/python -m evaluation.make_labelling_sheets --sets main --author JO --classmate AB
     .venv/bin/python -m evaluation.make_labelling_sheets --sets graph_off --author JO --classmate AB
 
-Runs come from the single gold set (EVALUATION_PLAN §2.17): queries with items (with the
+Runs come from the single gold set: queries with items (with the
 default goal, or with the buyer's own question) and typed questions. A typed question's file
 shows the question where an items run shows its list; an items run with a question shows it
 as "Question" instead of "Goal".
@@ -26,22 +26,22 @@ as "Question" instead of "Goal".
 Rules:
 - Seeded (SEED): the same runs always give the same sheets.
 - Raters must not open blind_map.csv, units_map.csv or round.json. blind_map is committed
-  only after both raters finish (§2.9).
+  only after both raters finish.
 - A round is never overwritten. Blind ids continue across rounds (R61 follows R60), so
   every id is unique.
 - Every expected run must be in the manifest (all queries x arms of the chosen sets),
   unless --allow-missing; missing runs are listed in round.json.
-- Units, per arm (§2.11, §2.15): 40 claims and 20 ranked candidates from the main runs,
+- Units, per arm: 40 claims and 20 ranked candidates from the main runs,
   drawn at random; the classmate double-labels 20% of each (8 claims and 4 candidates
   per arm, 24 and 12 in all), the same units as the author. Graph-off runs get the
   rubric only. Both raters score every rubric output.
 - Claims are every claim the citation check counts (R8): summary (skipped when empty),
   each item's answer, each ranked candidate's match_reason, risks and track_record, each
   set-aside reason and each country note. Refusal sentences stay in the pool; raters mark
-  them `refusal` (instructions §2). Reports fixed by the pipeline (R7, no model call) give
+  them `refusal`. Reports fixed by the pipeline (no model call) give
   no claim or candidate units, but are scored on the rubric on their merits.
 - Runs with no readable answer (status failed) cannot be shown to raters; they are listed
-  in excluded.csv and reported, not re-run (§2.5).
+  in excluded.csv and reported, not re-run.
 """
 
 from __future__ import annotations
@@ -69,7 +69,7 @@ CLAIMS_PER_ARM = 40
 CANDIDATES_PER_ARM = 20
 DOUBLE_SHARE = 0.20
 RUBRIC_CRITERIA = ("completeness", "accuracy", "relevance", "actionability", "clarity", "insightfulness")
-SETS_WITH_UNITS = ("main",)  # B2 and C2 come from the main runs only (§2.15)
+SETS_WITH_UNITS = ("main",)  # B2 and C2 come from the main runs only
 ASSESS_SETS = ("main", "graph_off")
 
 
@@ -176,7 +176,7 @@ def candidate_units(ref: RunRef) -> list[dict[str, Any]]:
     for i, item in enumerate(report.get("items") or []):
         cands = item.get("candidates") or []
         if len(cands) < 2:
-            continue  # nothing to rank against (instructions §3)
+            continue  # nothing to rank against
         for j, c in enumerate(cands):
             units.append({
                 "path": f"items.{i}.candidates.{j}",
@@ -242,7 +242,7 @@ def render_assess(blind: str, run: dict[str, Any]) -> str:
         # A typed question (describe mode): one item, whose text is the question; no goal.
         lines.append(f"- **Question:** {(run.get('items') or [{}])[0].get('text', '')}")
     else:
-        # items_question (§2.17): the goal is the buyer's own question about these items.
+        # items_question: the goal is the buyer's own question about these items.
         asked = (run.get("eval") or {}).get("kind") == "items_question"
         lines += [f"- **{'Question' if asked else 'Goal'}:** {run.get('goal')}", "- **Items:**"]
         for it in run.get("items") or []:
@@ -337,7 +337,7 @@ def make_round(
 
     rng = random.Random(f"{seed}:{round_name}")
     order = list(refs)
-    rng.shuffle(order)  # mixes models and graph settings (instructions §6)
+    rng.shuffle(order)  # mixes models and graph settings
     blind: dict[tuple, str] = {}
     counter = existing_max_blind(out, "R")
     for ref in order:

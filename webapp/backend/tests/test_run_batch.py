@@ -31,7 +31,7 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(sizes, {"main": 32, "out_of_scope": 13, "stability": 12, "graph_off": 20})
 
     def test_modes_match_the_plan(self):
-        """§2.17: 12 queries with items and 20 typed questions in scope; 8 + 5 out of scope."""
+        """12 queries with items and 20 typed questions in scope; 8 + 5 out of scope."""
         modes = lambda s: sorted(j.mode for j in rb.plan_jobs(s, SAMPLE))  # noqa: E731
         self.assertEqual(modes("main"), ["describe"] * 20 + ["parts"] * 12)
         self.assertEqual(modes("out_of_scope"), ["describe"] * 5 + ["parts"] * 8)

@@ -1,5 +1,5 @@
 /**
- * Run History: every saved run, compared by model arm (EVALUATION_PLAN §2.2, §2.11, §4).
+ * Run History: every saved run, compared by model arm.
  *
  * Shows only the automatic measures that each run file already records: status, refusals
  * forced by the pipeline (R7) versus by the model (R6), the citation check (B1 verified
@@ -96,7 +96,7 @@ const ASSESS_MEASURES: Measure[] = [
   { label: 'Country level', hint: 'No supplier ranked; country-level evidence only (R4)', value: (rs) => fmt(rs.filter((r) => r.status === 'country_level').length) },
   { label: 'Not enough data: pipeline', hint: 'Nothing relevant found, so the fixed answer was returned and no model was called (R7)', value: (rs) => fmt(rs.filter((r) => r.status === 'insufficient_data' && r.answered_by === 'pipeline').length) },
   { label: 'Not enough data: model', hint: 'The model itself declined (R6)', value: (rs) => fmt(rs.filter((r) => r.status === 'insufficient_data' && r.answered_by === 'llm').length) },
-  { label: 'Failed', hint: 'No readable answer (kept and reported, §2.5)', value: (rs) => fmt(rs.filter((r) => r.status === 'failed').length) },
+  { label: 'Failed', hint: 'No readable answer (kept and reported)', value: (rs) => fmt(rs.filter((r) => r.status === 'failed').length) },
   {
     label: 'Citations verified (B1)', hint: 'Cited ids that were given to the model, out of all citations',
     value: (rs) => {
@@ -341,7 +341,7 @@ export default function History() {
             <section className="space-y-2">
               <h3 className="text-sm font-medium">Automatic measures by model</h3>
               <p className="max-w-3xl text-xs text-muted-foreground">
-                What each run already records (evaluation plan §2.2). Hover a measure for its definition. Human judgements (claim
+                What each run already records. Hover a measure for its definition. Human judgements (claim
                 support, deciding factor, usefulness) come from the labelling sheets and are not shown here.
               </p>
               <MeasuresTable runs={runs} kind={kind} arms={shownArms} />

@@ -1,4 +1,4 @@
-"""Local web page for filling in the author's labelling sheets (LABELLING_INSTRUCTIONS §2-§5).
+"""Local web page for filling in the author's labelling sheets.
 
 One guided list of the four sheets notebook 03 reads, in this order:
   1. main/claims_JO.csv      B2 claim support      (Table 5)

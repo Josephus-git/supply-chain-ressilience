@@ -1,7 +1,7 @@
 /**
  * Gold Set: read, check and edit the gold set (evaluation/assess_sample.csv).
  *
- * The gold set is the Risk Assessment sample (EVALUATION_PLAN §2.17): queries with items
+ * The gold set is the Risk Assessment sample: queries with items
  * and the buyer's question (parts mode; R28) and typed questions (describe mode). A typed question has a reference
  * query and the suppliers it should find; the query can be run through the same check as
  * `python -m evaluation.check_gold_set`, its rows read in full, and its suppliers taken as

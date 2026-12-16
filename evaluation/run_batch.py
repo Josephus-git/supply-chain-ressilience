@@ -1,11 +1,11 @@
 """Evaluation batch runner: runs the fixed evaluation inputs through the app's own
-pipelines and stores each run with an `eval` block (EVALUATION_PLAN §2.9, §2.11).
+pipelines and stores each run with an `eval` block.
 
     .venv/bin/python -m evaluation.run_batch --arm M1 --set main --dry-run
     .venv/bin/python -m evaluation.run_batch --arm M1 --set main --limit 5
     .venv/bin/python -m evaluation.run_batch --arm M3 --set main --only d01,d02
 
-The input is the single gold set, evaluation/assess_sample.csv (EVALUATION_PLAN §2.17).
+The input is the single gold set, evaluation/assess_sample.csv.
 Two kinds of query (R28: a parts list always comes with the buyer's question):
     items_question  a parts list with the buyer's own question as the goal (mode parts)
     typed           a typed question, no items (mode describe)
@@ -21,7 +21,7 @@ Sets:
 For a typed question the run also stores `gold`: its reference query's rows and supplier
 ids, run at run time through the same check as check_gold_set, and the expected suppliers.
 
-Arms (§2.11; METHODOLOGY_NOTES M1-M3). The same model plays both LLM roles:
+Arms. The same model plays both LLM roles:
     M1  openai     gpt-5.2
     M2  anthropic  claude-sonnet-5-5, thinking off; structured output by JSON schema
     M3  deepseek   deepseek-v4-pro, thinking off; added 2 Dec after the first runs, replacing
@@ -33,7 +33,7 @@ questions find candidates with the arm's own Cypher LLM (R3).
 Output: runs/evaluation/assess/ and runs/evaluation/manifest.csv.
 
 Rules:
-- A run is never repeated to get a better answer (§2.5). A (set, query, arm, repeat)
+- A run is never repeated to get a better answer. A (set, query, arm, repeat)
   already in the manifest is skipped, whatever its status, so the batch can be resumed
   across days.
 - Exception: a run that failed because the service could not be used (bad key, rate
@@ -84,7 +84,7 @@ STABILITY_REPEATS = (1, 2, 3)
 KINDS = {"items_question": "parts", "typed": "describe"}  # kind -> pipeline mode
 # The generic goal the 27 Nov sample used; a gold-set query must ask its own question (R28).
 DEFAULT_GOAL = "Best supplier per item"
-# D2 (§2.17): 10 queries with items and 10 typed questions, drawn once from the 32 in-scope
+# Graph-off ablation: 10 queries with items and 10 typed questions, drawn once from the 32 in-scope
 # queries: random.Random(20261202).sample(sorted parts ids, 10), then .sample(sorted describe ids, 10).
 GRAPH_OFF_QUERIES = (
     "c01", "c02", "c03", "c05", "c06", "s04", "s08", "s11", "s12", "s14",
@@ -127,7 +127,7 @@ class Job:
     as_of_date: str | None = None
     date_mode: str | None = None
     mode: str = "parts"  # "describe": a typed question, items[0]["text"]
-    kind: str = "items_question"  # items_question or typed (§2.17)
+    kind: str = "items_question"  # items_question or typed
     reference: dict[str, Any] | None = None  # describe: reference_cypher, compare, expected_supplier_ids
 
 
@@ -441,7 +441,7 @@ def main(argv: list[str] | None = None) -> int:
 
     arm = arm_for(args.arm)
     if args.set_name == "graph_off" and arm.name != "M1":
-        raise SystemExit("graph_off (D2) is run with M1 only (EVALUATION_PLAN §2.10)")
+        raise SystemExit("graph_off (D2) is run with M1 only")
     jobs = plan_jobs(args.set_name, read_sample())
     if args.only:
         wanted = {x.strip() for x in args.only.split(",") if x.strip()}

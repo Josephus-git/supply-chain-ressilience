@@ -1,6 +1,6 @@
 """Prompts and the structured output schema for Risk Assessment.
 
-Two LLMs (R1 in METHODOLOGY_NOTES.md):
+Two LLMs:
 - the **Cypher LLM** finds candidate products and suppliers (one call for the
   whole list, plus at most one retry) and may add labelled country
   suggestions for the risk engine (R4a);

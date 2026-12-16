@@ -1,4 +1,4 @@
-"""Supplier risk evidence engine (SUPPLIER_RISK_EVIDENCE_ENGINE_PLAN.md).
+"""Supplier risk evidence engine.
 
 Pure retrieval over records passed in by the caller: no file access, no LLM,
 no MCP, and no Neo4j. Adapters (loader, CLI, MCP server) wrap these

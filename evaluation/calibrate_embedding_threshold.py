@@ -1,6 +1,6 @@
 """Calibrate the minimum similarity score for embedding-based candidate retrieval.
 
-EVALUATION_PLAN §2.14 / METHODOLOGY_NOTES R27. Vector search always returns the
+Vector search always returns the
 nearest products, even for things Dyson never ships. A minimum score turns
 "nothing close enough" into no candidates, so the existing R7 path answers
 "I don't have enough data to support that". This script measures where that
@@ -115,7 +115,7 @@ def main() -> None:
     low_in, high_out = min(top_in), max(top_out)
     if low_in > high_out:
         print(f"\nThe groups separate: any threshold between {high_out:.3f} and {low_in:.3f} splits them.")
-        print(f"Midpoint: {(low_in + high_out) / 2:.3f}. Record the chosen value and this output in METHODOLOGY_NOTES R27.")
+        print(f"Midpoint: {(low_in + high_out) / 2:.3f}.")
     else:
         print(f"\nThe groups OVERLAP (lowest in-scope {low_in:.3f} <= highest out-of-scope {high_out:.3f}).")
         print("No threshold separates them cleanly. Look at the overlapping queries in the CSV and decide")

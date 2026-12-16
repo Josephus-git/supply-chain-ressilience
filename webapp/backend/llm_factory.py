@@ -11,7 +11,7 @@ mapped per provider here:
     ollama:            num_predict (= max_tokens), client timeout, num_ctx; no retry
                        (a local server; a failed call is recorded as it is)
 
-DeepSeek (deepseek-flash in METHODOLOGY_NOTES): thinking mode is on by default, and in thinking
+DeepSeek (deepseek-flash): thinking mode is on by default, and in thinking
 mode the API rejects a forced, named tool choice with a 400 error. LangChain's
 structured output (`with_structured_output`, method "function_calling") forces exactly
 that, so every risk-LLM call would fail. Thinking is switched off, which also matches
@@ -25,7 +25,7 @@ rejects a forced tool choice with a 400, so its structured output uses LangChain
 schema-enforced like M1's OpenAI default. `structured()` picks the method; every other
 provider keeps its LangChain default, unchanged.
 
-DeepSeek V4 Pro (M3, added 2 Dec after the first runs; METHODOLOGY_NOTES M3): its API
+DeepSeek V4 Pro (M3): its API
 returns tool-call JSON with one extra closing brace at the end (27 Nov and 2 Dec trials,
 seen in the raw reply), so LangChain can never parse it. For that model only,
 `structured()` removes exactly one trailing "}" when that alone makes the JSON valid,

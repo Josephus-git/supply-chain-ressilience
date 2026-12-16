@@ -100,7 +100,7 @@ class GeneratorTests(unittest.TestCase):
         fx = Fixture(self.root)
         info = fx.make(["main"])
         d = fx.out / "main"
-        self.assertEqual(info["counts"]["runs"], 96)  # 32 in-scope queries x 3 arms (§2.17)
+        self.assertEqual(info["counts"]["runs"], 96)  # 32 in-scope queries x 3 arms
         au_c, cm_c = read(d / "claims_AU.csv"), read(d / "claims_CM.csv")
         au_f, cm_f = read(d / "factor_AU.csv"), read(d / "factor_CM.csv")
         self.assertEqual((len(au_c), len(cm_c), len(au_f), len(cm_f)), (120, 24, 60, 12))

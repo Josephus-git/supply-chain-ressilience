@@ -1,4 +1,4 @@
-"""The model arms of the evaluation (EVALUATION_PLAN §2.11; METHODOLOGY_NOTES M1-M3).
+"""The model arms of the evaluation.
 
 One list, used by the web app (the model picker on Risk Assessment and Ask the Graph)
 and by the evaluation runner, so both build each arm the same way: through

@@ -10,7 +10,7 @@
                        `current_pipeline` is false for Risk Assessment parts-list runs
                        saved before candidate retrieval by embeddings (R26, 27 Nov).
 
-The summaries hold only what the run files already record (EVALUATION_PLAN §2.2):
+The summaries hold only what the run files already record:
 status, refusals forced by the pipeline (R7) versus by the model, citation checks
 (B1: verified share; C1: not found, wrong scope, uncited claims), ranked candidates,
 tokens and calls. Human labels (B2, C2, D1) are not shown: they come from the

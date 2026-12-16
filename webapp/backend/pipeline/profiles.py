@@ -2,8 +2,8 @@
 
 The queries are fixed (not LLM-written) so the no-look-ahead rule
 (`arrival_date <= as_of_date`) and the engine's payload format never depend on
-an LLM (R2 in METHODOLOGY_NOTES.md). The shape follows
-SUPPLIER_RISK_EVIDENCE_ENGINE_PLAN.md section 6.1 and the fixture builder in
+an LLM. The shape follows
+the supplier risk engine payload schema and the fixture builder in
 supplier_risk_engine/examples/build_payloads.py, but reads Neo4j instead of
 the processed CSVs. With `as_of_date` at the end of the study window the
 profiles equal the fixture payloads (tested).

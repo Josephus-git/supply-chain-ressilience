@@ -47,7 +47,7 @@ class GoldApiTests(unittest.TestCase):
     def test_lists_every_query_grouped(self):
         d = self.data()
         qs = d["queries"]
-        self.assertEqual(len(qs), 45)  # 32 in scope + 13 out of scope (§2.17)
+        self.assertEqual(len(qs), 45)  # 32 in scope + 13 out of scope
         self.assertEqual(sum(q["mode"] == "describe" for q in qs if q["set"] == "main"), 20)
         self.assertEqual(sum(q["mode"] == "parts" for q in qs if q["set"] == "main"), 12)
         c02 = next(q for q in qs if q["id"] == "c02")

@@ -1,6 +1,6 @@
 """Gold Set page: read, check and edit the gold set (evaluation/assess_sample.csv).
 
-The gold set is the Risk Assessment sample (EVALUATION_PLAN §2.17), two kinds of query:
+The gold set is the Risk Assessment sample, two kinds of query:
 `items_question` (mode parts, one CSV row per item, the buyer's question as the goal; R28)
 and `typed` (mode describe, one row, with a reference query and the suppliers it should find).
 
@@ -18,7 +18,7 @@ Editing is for the author's review before the evaluation runs. The CSV keeps its
 order, quoting and line endings, so `git diff` shows exactly what changed. Existing ids,
 `origin` and the order of rows are never changed here; new questions go at the end. Once
 evaluation runs have used the file (runs/evaluation/manifest.csv), saving is refused:
-those runs stored the file's hash (EVALUATION_PLAN §2.9), so it must not move under them.
+those runs stored the file's hash, so it must not move under them.
 """
 
 from __future__ import annotations

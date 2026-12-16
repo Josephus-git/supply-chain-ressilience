@@ -1,4 +1,4 @@
-"""Check the gold set (assess_sample.csv) against the live graph (EVALUATION_PLAN §2.17).
+"""Check the gold set (assess_sample.csv) against the live graph.
 
 The gold set is the Risk Assessment sample. Queries with items (parts mode) have no
 reference query: their retrieval is scored from expected_products.csv. Every typed

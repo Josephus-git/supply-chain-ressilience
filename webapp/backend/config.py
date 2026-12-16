@@ -23,7 +23,7 @@ from supplier_risk_engine.engine.reference import STUDY_END, STUDY_START  # noqa
 EMBEDDING_MODEL = "text-embedding-3-small"
 VECTOR_INDEX = "embedding"
 CHAT_MODEL = "gpt-5.2"
-# R26/R27 (METHODOLOGY_NOTES.md): parts-list candidates come from vector search.
+# parts-list candidates come from vector search.
 # Fixed values, not read from .env, so every evaluation run uses the same settings.
 CANDIDATE_TOP_K = 3
 CANDIDATE_MIN_SCORE = 0.69  # R27, chosen 27 Nov 2026 from evaluation/calibrate_embedding_threshold.py
@@ -34,7 +34,7 @@ load_dotenv(REPO_ROOT / ".env")
 ASK_CYPHER_MODEL = os.getenv("ASK_CYPHER_MODEL") or CHAT_MODEL
 REPORT_MODEL = os.getenv("REPORT_MODEL") or CHAT_MODEL
 # LangChain provider for each model (e.g. "openai", "anthropic", "deepseek", "ollama"). Changing a
-# model's provider is a methodology change: see METHODOLOGY_NOTES.md (M1-M3).
+# Changing a model's provider alters evaluation arm comparability.
 ASK_CYPHER_PROVIDER = os.getenv("ASK_CYPHER_PROVIDER") or "openai"
 REPORT_PROVIDER = os.getenv("REPORT_PROVIDER") or "openai"
 # D11 no-graph baseline. "1" makes Risk Assessment skip the Cypher LLM and graph profiles by default.
@@ -60,7 +60,7 @@ def _float_env(name: str, default: float) -> float:
         return default
 
 
-# API credit safety (C1, C2 in METHODOLOGY_NOTES.md). Every LLM call has an
+# API credit safety. Every LLM call has an
 # output cap (reasoning tokens included), a timeout and one retry at most.
 CYPHER_MAX_TOKENS = _int_env("CYPHER_MAX_TOKENS", 6_000)
 CYPHER_TIMEOUT_S = _float_env("CYPHER_TIMEOUT_S", 120)

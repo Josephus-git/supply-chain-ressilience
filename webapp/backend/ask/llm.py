@@ -6,7 +6,7 @@ models (`ASK_CYPHER_MODEL` and `REPORT_MODEL` in .env, both defaulting to
 gpt-5.2). It is built on first use, so the app starts (and the tests run)
 without an OpenAI key.
 
-Cost controls (C1 in METHODOLOGY_NOTES.md): an output-token cap, a timeout and
+Cost controls: an output-token cap, a timeout and
 at most one retry. `stream_usage=True` makes streamed answers report their
 token usage too, so every run can record it (C2).
 """

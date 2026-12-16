@@ -1,4 +1,4 @@
-"""Parts-list candidate retrieval without an LLM (R26, R27 in METHODOLOGY_NOTES.md).
+"""Parts-list candidate retrieval without an LLM.
 
     catalogue item -> its own product_id (no keywords, no embedding)
     typed item     -> vector search over Product.embedding: the top CANDIDATE_TOP_K

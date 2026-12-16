@@ -1,4 +1,4 @@
-"""Phase 4 tests (SUPPLIER_RISK_EVIDENCE_ENGINE_PLAN.md, section 9, step 4).
+"""Unit and regression tests for the supplier risk evidence engine.
 
 Standard library only. Run from the repository root with either:
 

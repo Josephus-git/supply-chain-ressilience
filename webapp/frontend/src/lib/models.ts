@@ -1,5 +1,5 @@
 /**
- * Model arms (EVALUATION_PLAN §2.11): M1 OpenAI gpt-5.2, M2 Claude Sonnet 5.5, M3 DeepSeek V4 Pro
+ * Model arms: M1 OpenAI gpt-5.2, M2 Claude Sonnet 5.5, M3 DeepSeek V4 Pro
  * (replaced DeepSeek Flash on 2 Dec; labels renumbered 13 Dec). The picker's choice is remembered per browser and sent
  * with each Risk Assessment and Ask the Graph request; every run records it.
  */

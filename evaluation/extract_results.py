@@ -1,4 +1,4 @@
-"""Flatten the evaluation runs into CSV tables for the notebook (EVALUATION_PLAN §2.9, §4).
+"""Flatten the evaluation runs into CSV tables for the notebook.
 
 Reads runs/evaluation/manifest.csv and each run file it lists, joins the gold set
 (evaluation/assess_sample.csv), and writes runs/evaluation/results/:
@@ -16,7 +16,7 @@ Reads runs/evaluation/manifest.csv and each run file it lists, joins the gold se
     retrieval.csv    queries with items: one row per vector-search result (A, parts mode)
 
 Nothing is scored or dropped here: failed runs, infra-error runs and every attempt are kept,
-with flags, so the notebook decides what counts (§2.5). Runs listed with an infra_error and
+with flags, so the notebook decides what counts. Runs listed with an infra_error and
 later re-run appear twice; `superseded` = 1 marks the earlier one.
 
     .venv/bin/python -m evaluation.extract_results
